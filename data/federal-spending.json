@@ -1,0 +1,5735 @@
+[
+ {
+  "group": "all",
+  "name": "All federal agencies",
+  "fiscal_year": 2020,
+  "purchases": 1216,
+  "total_usd": 144199959
+ },
+ {
+  "group": "all",
+  "name": "All federal agencies",
+  "fiscal_year": 2021,
+  "purchases": 1210,
+  "total_usd": 152113512
+ },
+ {
+  "group": "all",
+  "name": "All federal agencies",
+  "fiscal_year": 2022,
+  "purchases": 1098,
+  "total_usd": 122175328
+ },
+ {
+  "group": "all",
+  "name": "All federal agencies",
+  "fiscal_year": 2023,
+  "purchases": 1121,
+  "total_usd": 160863826
+ },
+ {
+  "group": "all",
+  "name": "All federal agencies",
+  "fiscal_year": 2024,
+  "purchases": 956,
+  "total_usd": 133433176
+ },
+ {
+  "group": "all",
+  "name": "All federal agencies",
+  "fiscal_year": 2025,
+  "purchases": 673,
+  "total_usd": 86514724
+ },
+ {
+  "group": "all",
+  "name": "All federal agencies",
+  "fiscal_year": 2026,
+  "purchases": 916,
+  "total_usd": 139058565
+ },
+ {
+  "group": "quarter",
+  "name": "October to December",
+  "fiscal_year": 2023,
+  "purchases": 48,
+  "total_usd": 3488897
+ },
+ {
+  "group": "quarter",
+  "name": "October to December",
+  "fiscal_year": 2024,
+  "purchases": 80,
+  "total_usd": 18628127
+ },
+ {
+  "group": "quarter",
+  "name": "October to December",
+  "fiscal_year": 2025,
+  "purchases": 80,
+  "total_usd": 10545788
+ },
+ {
+  "group": "quarter",
+  "name": "October to December",
+  "fiscal_year": 2026,
+  "purchases": 18,
+  "total_usd": 2456189
+ },
+ {
+  "group": "quarter",
+  "name": "January to March",
+  "fiscal_year": 2023,
+  "purchases": 113,
+  "total_usd": 17220971
+ },
+ {
+  "group": "quarter",
+  "name": "January to March",
+  "fiscal_year": 2024,
+  "purchases": 126,
+  "total_usd": 13329454
+ },
+ {
+  "group": "quarter",
+  "name": "January to March",
+  "fiscal_year": 2025,
+  "purchases": 72,
+  "total_usd": 7141691
+ },
+ {
+  "group": "quarter",
+  "name": "January to March",
+  "fiscal_year": 2026,
+  "purchases": 79,
+  "total_usd": 9304760
+ },
+ {
+  "group": "quarter",
+  "name": "April to June",
+  "fiscal_year": 2023,
+  "purchases": 258,
+  "total_usd": 36071303
+ },
+ {
+  "group": "quarter",
+  "name": "April to June",
+  "fiscal_year": 2024,
+  "purchases": 170,
+  "total_usd": 21299812
+ },
+ {
+  "group": "quarter",
+  "name": "April to June",
+  "fiscal_year": 2025,
+  "purchases": 113,
+  "total_usd": 15919084
+ },
+ {
+  "group": "quarter",
+  "name": "April to June",
+  "fiscal_year": 2026,
+  "purchases": 198,
+  "total_usd": 27372861
+ },
+ {
+  "group": "quarter",
+  "name": "July to September",
+  "fiscal_year": 2023,
+  "purchases": 702,
+  "total_usd": 104082655
+ },
+ {
+  "group": "quarter",
+  "name": "July to September",
+  "fiscal_year": 2024,
+  "purchases": 580,
+  "total_usd": 80175783
+ },
+ {
+  "group": "quarter",
+  "name": "July to September",
+  "fiscal_year": 2025,
+  "purchases": 408,
+  "total_usd": 52908161
+ },
+ {
+  "group": "quarter",
+  "name": "July to September",
+  "fiscal_year": 2026,
+  "purchases": 621,
+  "total_usd": 99924755
+ },
+ {
+  "group": "agency",
+  "name": "National Institutes of Health",
+  "fiscal_year": 2023,
+  "purchases": 257,
+  "total_usd": 41167360
+ },
+ {
+  "group": "agency",
+  "name": "National Institutes of Health",
+  "fiscal_year": 2024,
+  "purchases": 191,
+  "total_usd": 35714394
+ },
+ {
+  "group": "agency",
+  "name": "National Institutes of Health",
+  "fiscal_year": 2025,
+  "purchases": 95,
+  "total_usd": 18171489
+ },
+ {
+  "group": "agency",
+  "name": "National Institutes of Health",
+  "fiscal_year": 2026,
+  "purchases": 111,
+  "total_usd": 24528097
+ },
+ {
+  "group": "agency",
+  "name": "Agricultural Research Service",
+  "fiscal_year": 2023,
+  "purchases": 191,
+  "total_usd": 14852214
+ },
+ {
+  "group": "agency",
+  "name": "Agricultural Research Service",
+  "fiscal_year": 2024,
+  "purchases": 181,
+  "total_usd": 12925205
+ },
+ {
+  "group": "agency",
+  "name": "Agricultural Research Service",
+  "fiscal_year": 2025,
+  "purchases": 94,
+  "total_usd": 8312830
+ },
+ {
+  "group": "agency",
+  "name": "Agricultural Research Service",
+  "fiscal_year": 2026,
+  "purchases": 125,
+  "total_usd": 9797152
+ },
+ {
+  "group": "agency",
+  "name": "Defense Logistics Agency",
+  "fiscal_year": 2023,
+  "purchases": 80,
+  "total_usd": 5974140
+ },
+ {
+  "group": "agency",
+  "name": "Defense Logistics Agency",
+  "fiscal_year": 2024,
+  "purchases": 77,
+  "total_usd": 6079958
+ },
+ {
+  "group": "agency",
+  "name": "Defense Logistics Agency",
+  "fiscal_year": 2025,
+  "purchases": 161,
+  "total_usd": 18345316
+ },
+ {
+  "group": "agency",
+  "name": "Defense Logistics Agency",
+  "fiscal_year": 2026,
+  "purchases": 241,
+  "total_usd": 32420032
+ },
+ {
+  "group": "agency",
+  "name": "Department of Veterans Affairs",
+  "fiscal_year": 2023,
+  "purchases": 115,
+  "total_usd": 15485360
+ },
+ {
+  "group": "agency",
+  "name": "Department of Veterans Affairs",
+  "fiscal_year": 2024,
+  "purchases": 60,
+  "total_usd": 6255184
+ },
+ {
+  "group": "agency",
+  "name": "Department of Veterans Affairs",
+  "fiscal_year": 2025,
+  "purchases": 47,
+  "total_usd": 4064858
+ },
+ {
+  "group": "agency",
+  "name": "Department of Veterans Affairs",
+  "fiscal_year": 2026,
+  "purchases": 46,
+  "total_usd": 6118850
+ },
+ {
+  "group": "agency",
+  "name": "Food and Drug Administration",
+  "fiscal_year": 2023,
+  "purchases": 86,
+  "total_usd": 17216123
+ },
+ {
+  "group": "agency",
+  "name": "Food and Drug Administration",
+  "fiscal_year": 2024,
+  "purchases": 61,
+  "total_usd": 9333032
+ },
+ {
+  "group": "agency",
+  "name": "Food and Drug Administration",
+  "fiscal_year": 2025,
+  "purchases": 20,
+  "total_usd": 3146815
+ },
+ {
+  "group": "agency",
+  "name": "Food and Drug Administration",
+  "fiscal_year": 2026,
+  "purchases": 74,
+  "total_usd": 13515213
+ },
+ {
+  "group": "agency",
+  "name": "Environmental Protection Agency",
+  "fiscal_year": 2023,
+  "purchases": 62,
+  "total_usd": 7702559
+ },
+ {
+  "group": "agency",
+  "name": "Environmental Protection Agency",
+  "fiscal_year": 2024,
+  "purchases": 62,
+  "total_usd": 7067212
+ },
+ {
+  "group": "agency",
+  "name": "Environmental Protection Agency",
+  "fiscal_year": 2025,
+  "purchases": 35,
+  "total_usd": 3650062
+ },
+ {
+  "group": "agency",
+  "name": "Environmental Protection Agency",
+  "fiscal_year": 2026,
+  "purchases": 48,
+  "total_usd": 7669689
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Navy",
+  "fiscal_year": 2023,
+  "purchases": 27,
+  "total_usd": 6582965
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Navy",
+  "fiscal_year": 2024,
+  "purchases": 50,
+  "total_usd": 7575142
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Navy",
+  "fiscal_year": 2025,
+  "purchases": 36,
+  "total_usd": 7829533
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Navy",
+  "fiscal_year": 2026,
+  "purchases": 39,
+  "total_usd": 5614954
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Army",
+  "fiscal_year": 2023,
+  "purchases": 30,
+  "total_usd": 3813107
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Army",
+  "fiscal_year": 2024,
+  "purchases": 45,
+  "total_usd": 5799933
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Army",
+  "fiscal_year": 2025,
+  "purchases": 25,
+  "total_usd": 4444423
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Army",
+  "fiscal_year": 2026,
+  "purchases": 18,
+  "total_usd": 5399511
+ },
+ {
+  "group": "agency",
+  "name": "Centers for Disease Control and Prevention",
+  "fiscal_year": 2023,
+  "purchases": 59,
+  "total_usd": 8819489
+ },
+ {
+  "group": "agency",
+  "name": "Centers for Disease Control and Prevention",
+  "fiscal_year": 2024,
+  "purchases": 23,
+  "total_usd": 2423882
+ },
+ {
+  "group": "agency",
+  "name": "Centers for Disease Control and Prevention",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Centers for Disease Control and Prevention",
+  "fiscal_year": 2026,
+  "purchases": 11,
+  "total_usd": 1507063
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Geological Survey",
+  "fiscal_year": 2023,
+  "purchases": 28,
+  "total_usd": 2593324
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Geological Survey",
+  "fiscal_year": 2024,
+  "purchases": 24,
+  "total_usd": 2354066
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Geological Survey",
+  "fiscal_year": 2025,
+  "purchases": 24,
+  "total_usd": 2725910
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Geological Survey",
+  "fiscal_year": 2026,
+  "purchases": 15,
+  "total_usd": 1068783
+ },
+ {
+  "group": "agency",
+  "name": "National Institute of Standards and Technology",
+  "fiscal_year": 2023,
+  "purchases": 26,
+  "total_usd": 10233619
+ },
+ {
+  "group": "agency",
+  "name": "National Institute of Standards and Technology",
+  "fiscal_year": 2024,
+  "purchases": 19,
+  "total_usd": 13964898
+ },
+ {
+  "group": "agency",
+  "name": "National Institute of Standards and Technology",
+  "fiscal_year": 2025,
+  "purchases": 24,
+  "total_usd": 4677064
+ },
+ {
+  "group": "agency",
+  "name": "National Institute of Standards and Technology",
+  "fiscal_year": 2026,
+  "purchases": 18,
+  "total_usd": 5638298
+ },
+ {
+  "group": "agency",
+  "name": "Animal and Plant Health Inspection Service",
+  "fiscal_year": 2023,
+  "purchases": 31,
+  "total_usd": 3841078
+ },
+ {
+  "group": "agency",
+  "name": "Animal and Plant Health Inspection Service",
+  "fiscal_year": 2024,
+  "purchases": 26,
+  "total_usd": 2762276
+ },
+ {
+  "group": "agency",
+  "name": "Animal and Plant Health Inspection Service",
+  "fiscal_year": 2025,
+  "purchases": 11,
+  "total_usd": 747586
+ },
+ {
+  "group": "agency",
+  "name": "Animal and Plant Health Inspection Service",
+  "fiscal_year": 2026,
+  "purchases": 18,
+  "total_usd": 1495782
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Air Force",
+  "fiscal_year": 2023,
+  "purchases": 29,
+  "total_usd": 8669814
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Air Force",
+  "fiscal_year": 2024,
+  "purchases": 18,
+  "total_usd": 3818758
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Air Force",
+  "fiscal_year": 2025,
+  "purchases": 13,
+  "total_usd": 1639276
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Air Force",
+  "fiscal_year": 2026,
+  "purchases": 15,
+  "total_usd": 4595195
+ },
+ {
+  "group": "agency",
+  "name": "Forest Service",
+  "fiscal_year": 2023,
+  "purchases": 12,
+  "total_usd": 845072
+ },
+ {
+  "group": "agency",
+  "name": "Forest Service",
+  "fiscal_year": 2024,
+  "purchases": 15,
+  "total_usd": 756140
+ },
+ {
+  "group": "agency",
+  "name": "Forest Service",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Forest Service",
+  "fiscal_year": 2026,
+  "purchases": 17,
+  "total_usd": 1435057
+ },
+ {
+  "group": "agency",
+  "name": "National Oceanic and Atmospheric Administration",
+  "fiscal_year": 2023,
+  "purchases": 4,
+  "total_usd": 408207
+ },
+ {
+  "group": "agency",
+  "name": "National Oceanic and Atmospheric Administration",
+  "fiscal_year": 2024,
+  "purchases": 12,
+  "total_usd": 640106
+ },
+ {
+  "group": "agency",
+  "name": "National Oceanic and Atmospheric Administration",
+  "fiscal_year": 2025,
+  "purchases": 9,
+  "total_usd": 528753
+ },
+ {
+  "group": "agency",
+  "name": "National Oceanic and Atmospheric Administration",
+  "fiscal_year": 2026,
+  "purchases": 16,
+  "total_usd": 1407862
+ },
+ {
+  "group": "agency",
+  "name": "National Aeronautics and Space Administration",
+  "fiscal_year": 2023,
+  "purchases": 14,
+  "total_usd": 1788649
+ },
+ {
+  "group": "agency",
+  "name": "National Aeronautics and Space Administration",
+  "fiscal_year": 2024,
+  "purchases": 10,
+  "total_usd": 1236001
+ },
+ {
+  "group": "agency",
+  "name": "National Aeronautics and Space Administration",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 167494
+ },
+ {
+  "group": "agency",
+  "name": "National Aeronautics and Space Administration",
+  "fiscal_year": 2026,
+  "purchases": 10,
+  "total_usd": 999029
+ },
+ {
+  "group": "agency",
+  "name": "Defense Health Agency",
+  "fiscal_year": 2023,
+  "purchases": 11,
+  "total_usd": 2263405
+ },
+ {
+  "group": "agency",
+  "name": "Defense Health Agency",
+  "fiscal_year": 2024,
+  "purchases": 12,
+  "total_usd": 2373660
+ },
+ {
+  "group": "agency",
+  "name": "Defense Health Agency",
+  "fiscal_year": 2025,
+  "purchases": 4,
+  "total_usd": 1297423
+ },
+ {
+  "group": "agency",
+  "name": "Defense Health Agency",
+  "fiscal_year": 2026,
+  "purchases": 8,
+  "total_usd": 1008475
+ },
+ {
+  "group": "agency",
+  "name": "Food Safety and Inspection Service",
+  "fiscal_year": 2023,
+  "purchases": 5,
+  "total_usd": 1851371
+ },
+ {
+  "group": "agency",
+  "name": "Food Safety and Inspection Service",
+  "fiscal_year": 2024,
+  "purchases": 7,
+  "total_usd": 590052
+ },
+ {
+  "group": "agency",
+  "name": "Food Safety and Inspection Service",
+  "fiscal_year": 2025,
+  "purchases": 5,
+  "total_usd": 339223
+ },
+ {
+  "group": "agency",
+  "name": "Food Safety and Inspection Service",
+  "fiscal_year": 2026,
+  "purchases": 17,
+  "total_usd": 3152281
+ },
+ {
+  "group": "agency",
+  "name": "Department of Energy",
+  "fiscal_year": 2023,
+  "purchases": 3,
+  "total_usd": 157607
+ },
+ {
+  "group": "agency",
+  "name": "Department of Energy",
+  "fiscal_year": 2024,
+  "purchases": 10,
+  "total_usd": 1775037
+ },
+ {
+  "group": "agency",
+  "name": "Department of Energy",
+  "fiscal_year": 2025,
+  "purchases": 4,
+  "total_usd": 516625
+ },
+ {
+  "group": "agency",
+  "name": "Department of Energy",
+  "fiscal_year": 2026,
+  "purchases": 11,
+  "total_usd": 3264442
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Fish and Wildlife Service",
+  "fiscal_year": 2023,
+  "purchases": 10,
+  "total_usd": 565585
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Fish and Wildlife Service",
+  "fiscal_year": 2024,
+  "purchases": 4,
+  "total_usd": 399817
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Fish and Wildlife Service",
+  "fiscal_year": 2025,
+  "purchases": 7,
+  "total_usd": 689193
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Fish and Wildlife Service",
+  "fiscal_year": 2026,
+  "purchases": 7,
+  "total_usd": 761187
+ },
+ {
+  "group": "agency",
+  "name": "Department of State",
+  "fiscal_year": 2023,
+  "purchases": 3,
+  "total_usd": 307777
+ },
+ {
+  "group": "agency",
+  "name": "Department of State",
+  "fiscal_year": 2024,
+  "purchases": 3,
+  "total_usd": 548308
+ },
+ {
+  "group": "agency",
+  "name": "Department of State",
+  "fiscal_year": 2025,
+  "purchases": 13,
+  "total_usd": 1076924
+ },
+ {
+  "group": "agency",
+  "name": "Department of State",
+  "fiscal_year": 2026,
+  "purchases": 7,
+  "total_usd": 504356
+ },
+ {
+  "group": "agency",
+  "name": "Uniformed Services University of the Health Sciences",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 89854
+ },
+ {
+  "group": "agency",
+  "name": "Uniformed Services University of the Health Sciences",
+  "fiscal_year": 2024,
+  "purchases": 6,
+  "total_usd": 2720702
+ },
+ {
+  "group": "agency",
+  "name": "Uniformed Services University of the Health Sciences",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 267240
+ },
+ {
+  "group": "agency",
+  "name": "Uniformed Services University of the Health Sciences",
+  "fiscal_year": 2026,
+  "purchases": 6,
+  "total_usd": 350478
+ },
+ {
+  "group": "agency",
+  "name": "Smithsonian Institution",
+  "fiscal_year": 2023,
+  "purchases": 3,
+  "total_usd": 386307
+ },
+ {
+  "group": "agency",
+  "name": "Smithsonian Institution",
+  "fiscal_year": 2024,
+  "purchases": 7,
+  "total_usd": 753551
+ },
+ {
+  "group": "agency",
+  "name": "Smithsonian Institution",
+  "fiscal_year": 2025,
+  "purchases": 4,
+  "total_usd": 126470
+ },
+ {
+  "group": "agency",
+  "name": "Smithsonian Institution",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 20625
+ },
+ {
+  "group": "agency",
+  "name": "Drug Enforcement Administration",
+  "fiscal_year": 2023,
+  "purchases": 3,
+  "total_usd": 186592
+ },
+ {
+  "group": "agency",
+  "name": "Drug Enforcement Administration",
+  "fiscal_year": 2024,
+  "purchases": 3,
+  "total_usd": 331157
+ },
+ {
+  "group": "agency",
+  "name": "Drug Enforcement Administration",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 21767
+ },
+ {
+  "group": "agency",
+  "name": "Drug Enforcement Administration",
+  "fiscal_year": 2026,
+  "purchases": 3,
+  "total_usd": 292039
+ },
+ {
+  "group": "agency",
+  "name": "Bureau of Engraving and Printing",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 172620
+ },
+ {
+  "group": "agency",
+  "name": "Bureau of Engraving and Printing",
+  "fiscal_year": 2024,
+  "purchases": 2,
+  "total_usd": 536637
+ },
+ {
+  "group": "agency",
+  "name": "Bureau of Engraving and Printing",
+  "fiscal_year": 2025,
+  "purchases": 5,
+  "total_usd": 573757
+ },
+ {
+  "group": "agency",
+  "name": "Bureau of Engraving and Printing",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 251414
+ },
+ {
+  "group": "agency",
+  "name": "Bureau of Reclamation",
+  "fiscal_year": 2023,
+  "purchases": 3,
+  "total_usd": 329784
+ },
+ {
+  "group": "agency",
+  "name": "Bureau of Reclamation",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Bureau of Reclamation",
+  "fiscal_year": 2025,
+  "purchases": 2,
+  "total_usd": 108100
+ },
+ {
+  "group": "agency",
+  "name": "Bureau of Reclamation",
+  "fiscal_year": 2026,
+  "purchases": 4,
+  "total_usd": 231912
+ },
+ {
+  "group": "agency",
+  "name": "Consumer Product Safety Commission",
+  "fiscal_year": 2023,
+  "purchases": 2,
+  "total_usd": 227707
+ },
+ {
+  "group": "agency",
+  "name": "Consumer Product Safety Commission",
+  "fiscal_year": 2024,
+  "purchases": 3,
+  "total_usd": 175293
+ },
+ {
+  "group": "agency",
+  "name": "Consumer Product Safety Commission",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 100103
+ },
+ {
+  "group": "agency",
+  "name": "Consumer Product Safety Commission",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 28163
+ },
+ {
+  "group": "agency",
+  "name": "Federal Acquisition Service",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 156757
+ },
+ {
+  "group": "agency",
+  "name": "Federal Acquisition Service",
+  "fiscal_year": 2024,
+  "purchases": 4,
+  "total_usd": 421032
+ },
+ {
+  "group": "agency",
+  "name": "Federal Acquisition Service",
+  "fiscal_year": 2025,
+  "purchases": 2,
+  "total_usd": 117906
+ },
+ {
+  "group": "agency",
+  "name": "Federal Acquisition Service",
+  "fiscal_year": 2026,
+  "purchases": 2,
+  "total_usd": 170305
+ },
+ {
+  "group": "agency",
+  "name": "Department of Agriculture",
+  "fiscal_year": 2023,
+  "purchases": 3,
+  "total_usd": 278505
+ },
+ {
+  "group": "agency",
+  "name": "Department of Agriculture",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Department of Agriculture",
+  "fiscal_year": 2025,
+  "purchases": 5,
+  "total_usd": 283465
+ },
+ {
+  "group": "agency",
+  "name": "Department of Agriculture",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Federal Bureau of Investigation",
+  "fiscal_year": 2023,
+  "purchases": 3,
+  "total_usd": 265979
+ },
+ {
+  "group": "agency",
+  "name": "Federal Bureau of Investigation",
+  "fiscal_year": 2024,
+  "purchases": 2,
+  "total_usd": 508750
+ },
+ {
+  "group": "agency",
+  "name": "Federal Bureau of Investigation",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 568447
+ },
+ {
+  "group": "agency",
+  "name": "Federal Bureau of Investigation",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Under Secretary for Farm and Foreign Agricultural Services",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Under Secretary for Farm and Foreign Agricultural Services",
+  "fiscal_year": 2024,
+  "purchases": 5,
+  "total_usd": 324829
+ },
+ {
+  "group": "agency",
+  "name": "Under Secretary for Farm and Foreign Agricultural Services",
+  "fiscal_year": 2025,
+  "purchases": 2,
+  "total_usd": 281957
+ },
+ {
+  "group": "agency",
+  "name": "Under Secretary for Farm and Foreign Agricultural Services",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 261863
+ },
+ {
+  "group": "agency",
+  "name": "United States Mint",
+  "fiscal_year": 2023,
+  "purchases": 4,
+  "total_usd": 495767
+ },
+ {
+  "group": "agency",
+  "name": "United States Mint",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "United States Mint",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 452897
+ },
+ {
+  "group": "agency",
+  "name": "United States Mint",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 313077
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Interior",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 125119
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Interior",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Interior",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Interior",
+  "fiscal_year": 2026,
+  "purchases": 6,
+  "total_usd": 2287532
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Customs and Border Protection",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Customs and Border Protection",
+  "fiscal_year": 2024,
+  "purchases": 5,
+  "total_usd": 1168820
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Customs and Border Protection",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 21922
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Customs and Border Protection",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 89112
+ },
+ {
+  "group": "agency",
+  "name": "Rural Housing Service",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Rural Housing Service",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Rural Housing Service",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Rural Housing Service",
+  "fiscal_year": 2026,
+  "purchases": 6,
+  "total_usd": 198036
+ },
+ {
+  "group": "agency",
+  "name": "Department of Health and Human Services",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 35912
+ },
+ {
+  "group": "agency",
+  "name": "Department of Health and Human Services",
+  "fiscal_year": 2024,
+  "purchases": 1,
+  "total_usd": 35242
+ },
+ {
+  "group": "agency",
+  "name": "Department of Health and Human Services",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Department of Health and Human Services",
+  "fiscal_year": 2026,
+  "purchases": 3,
+  "total_usd": 1047355
+ },
+ {
+  "group": "agency",
+  "name": "Bureau of the Fiscal Service",
+  "fiscal_year": 2023,
+  "purchases": 2,
+  "total_usd": 157009
+ },
+ {
+  "group": "agency",
+  "name": "Bureau of the Fiscal Service",
+  "fiscal_year": 2024,
+  "purchases": 1,
+  "total_usd": 39958
+ },
+ {
+  "group": "agency",
+  "name": "Bureau of the Fiscal Service",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 68791
+ },
+ {
+  "group": "agency",
+  "name": "Bureau of the Fiscal Service",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Department of Homeland Security",
+  "fiscal_year": 2023,
+  "purchases": 3,
+  "total_usd": 781880
+ },
+ {
+  "group": "agency",
+  "name": "Department of Homeland Security",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Department of Homeland Security",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Department of Homeland Security",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 603557
+ },
+ {
+  "group": "agency",
+  "name": "Department of Labor",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Department of Labor",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Department of Labor",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 89399
+ },
+ {
+  "group": "agency",
+  "name": "Department of Labor",
+  "fiscal_year": 2026,
+  "purchases": 3,
+  "total_usd": 739447
+ },
+ {
+  "group": "agency",
+  "name": "Health Resources and Services Administration",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 60618
+ },
+ {
+  "group": "agency",
+  "name": "Health Resources and Services Administration",
+  "fiscal_year": 2024,
+  "purchases": 1,
+  "total_usd": 46411
+ },
+ {
+  "group": "agency",
+  "name": "Health Resources and Services Administration",
+  "fiscal_year": 2025,
+  "purchases": 2,
+  "total_usd": 233023
+ },
+ {
+  "group": "agency",
+  "name": "Health Resources and Services Administration",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Treasury",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Treasury",
+  "fiscal_year": 2024,
+  "purchases": 1,
+  "total_usd": 20122
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Treasury",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 491384
+ },
+ {
+  "group": "agency",
+  "name": "Department of the Treasury",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 72252
+ },
+ {
+  "group": "agency",
+  "name": "Federal Aviation Administration",
+  "fiscal_year": 2023,
+  "purchases": 3,
+  "total_usd": 1541508
+ },
+ {
+  "group": "agency",
+  "name": "Federal Aviation Administration",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Federal Aviation Administration",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Federal Aviation Administration",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Food and Nutrition Service",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Food and Nutrition Service",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Food and Nutrition Service",
+  "fiscal_year": 2025,
+  "purchases": 2,
+  "total_usd": 68831
+ },
+ {
+  "group": "agency",
+  "name": "Food and Nutrition Service",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 62758
+ },
+ {
+  "group": "agency",
+  "name": "Federal Highway Administration",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 35361
+ },
+ {
+  "group": "agency",
+  "name": "Federal Highway Administration",
+  "fiscal_year": 2024,
+  "purchases": 1,
+  "total_usd": 34213
+ },
+ {
+  "group": "agency",
+  "name": "Federal Highway Administration",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Federal Highway Administration",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "National Transportation Safety Board",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "National Transportation Safety Board",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "National Transportation Safety Board",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 187546
+ },
+ {
+  "group": "agency",
+  "name": "National Transportation Safety Board",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 47984
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Secret Service",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Secret Service",
+  "fiscal_year": 2024,
+  "purchases": 2,
+  "total_usd": 727693
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Secret Service",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Secret Service",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Bureau of Land Management",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Bureau of Land Management",
+  "fiscal_year": 2024,
+  "purchases": 1,
+  "total_usd": 80000
+ },
+ {
+  "group": "agency",
+  "name": "Bureau of Land Management",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Bureau of Land Management",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Internal Revenue Service",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Internal Revenue Service",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Internal Revenue Service",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Internal Revenue Service",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 89348
+ },
+ {
+  "group": "agency",
+  "name": "National Gallery of Art",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 375609
+ },
+ {
+  "group": "agency",
+  "name": "National Gallery of Art",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "National Gallery of Art",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "National Gallery of Art",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "National Park Service",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 22113
+ },
+ {
+  "group": "agency",
+  "name": "National Park Service",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "National Park Service",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "National Park Service",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Immigration and Customs Enforcement",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Immigration and Customs Enforcement",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Immigration and Customs Enforcement",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 80922
+ },
+ {
+  "group": "agency",
+  "name": "U.S. Immigration and Customs Enforcement",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Washington Headquarters Services",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Washington Headquarters Services",
+  "fiscal_year": 2024,
+  "purchases": 1,
+  "total_usd": 1115705
+ },
+ {
+  "group": "agency",
+  "name": "Washington Headquarters Services",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "agency",
+  "name": "Washington Headquarters Services",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Real-time PCR system",
+  "fiscal_year": 2023,
+  "purchases": 61,
+  "total_usd": 3050502
+ },
+ {
+  "group": "instrument",
+  "name": "Real-time PCR system",
+  "fiscal_year": 2024,
+  "purchases": 57,
+  "total_usd": 2667751
+ },
+ {
+  "group": "instrument",
+  "name": "Real-time PCR system",
+  "fiscal_year": 2025,
+  "purchases": 33,
+  "total_usd": 1692927
+ },
+ {
+  "group": "instrument",
+  "name": "Real-time PCR system",
+  "fiscal_year": 2026,
+  "purchases": 41,
+  "total_usd": 2282102
+ },
+ {
+  "group": "instrument",
+  "name": "Plate reader",
+  "fiscal_year": 2023,
+  "purchases": 61,
+  "total_usd": 2713395
+ },
+ {
+  "group": "instrument",
+  "name": "Plate reader",
+  "fiscal_year": 2024,
+  "purchases": 41,
+  "total_usd": 1753920
+ },
+ {
+  "group": "instrument",
+  "name": "Plate reader",
+  "fiscal_year": 2025,
+  "purchases": 29,
+  "total_usd": 1220184
+ },
+ {
+  "group": "instrument",
+  "name": "Plate reader",
+  "fiscal_year": 2026,
+  "purchases": 44,
+  "total_usd": 1967875
+ },
+ {
+  "group": "instrument",
+  "name": "Short-read sequencer",
+  "fiscal_year": 2023,
+  "purchases": 27,
+  "total_usd": 10254186
+ },
+ {
+  "group": "instrument",
+  "name": "Short-read sequencer",
+  "fiscal_year": 2024,
+  "purchases": 22,
+  "total_usd": 4993478
+ },
+ {
+  "group": "instrument",
+  "name": "Short-read sequencer",
+  "fiscal_year": 2025,
+  "purchases": 55,
+  "total_usd": 10206616
+ },
+ {
+  "group": "instrument",
+  "name": "Short-read sequencer",
+  "fiscal_year": 2026,
+  "purchases": 53,
+  "total_usd": 11553533
+ },
+ {
+  "group": "instrument",
+  "name": "Growth or climate chamber",
+  "fiscal_year": 2023,
+  "purchases": 38,
+  "total_usd": 3304872
+ },
+ {
+  "group": "instrument",
+  "name": "Growth or climate chamber",
+  "fiscal_year": 2024,
+  "purchases": 37,
+  "total_usd": 1939447
+ },
+ {
+  "group": "instrument",
+  "name": "Growth or climate chamber",
+  "fiscal_year": 2025,
+  "purchases": 19,
+  "total_usd": 936641
+ },
+ {
+  "group": "instrument",
+  "name": "Growth or climate chamber",
+  "fiscal_year": 2026,
+  "purchases": 25,
+  "total_usd": 1270539
+ },
+ {
+  "group": "instrument",
+  "name": "Fluorescence microscope",
+  "fiscal_year": 2023,
+  "purchases": 44,
+  "total_usd": 3067644
+ },
+ {
+  "group": "instrument",
+  "name": "Fluorescence microscope",
+  "fiscal_year": 2024,
+  "purchases": 31,
+  "total_usd": 2344502
+ },
+ {
+  "group": "instrument",
+  "name": "Fluorescence microscope",
+  "fiscal_year": 2025,
+  "purchases": 25,
+  "total_usd": 1322488
+ },
+ {
+  "group": "instrument",
+  "name": "Fluorescence microscope",
+  "fiscal_year": 2026,
+  "purchases": 16,
+  "total_usd": 1135759
+ },
+ {
+  "group": "instrument",
+  "name": "GC-MS system",
+  "fiscal_year": 2023,
+  "purchases": 32,
+  "total_usd": 5035924
+ },
+ {
+  "group": "instrument",
+  "name": "GC-MS system",
+  "fiscal_year": 2024,
+  "purchases": 32,
+  "total_usd": 5295094
+ },
+ {
+  "group": "instrument",
+  "name": "GC-MS system",
+  "fiscal_year": 2025,
+  "purchases": 20,
+  "total_usd": 3081061
+ },
+ {
+  "group": "instrument",
+  "name": "GC-MS system",
+  "fiscal_year": 2026,
+  "purchases": 29,
+  "total_usd": 5529922
+ },
+ {
+  "group": "instrument",
+  "name": "Gel and blot imager",
+  "fiscal_year": 2023,
+  "purchases": 25,
+  "total_usd": 1294327
+ },
+ {
+  "group": "instrument",
+  "name": "Gel and blot imager",
+  "fiscal_year": 2024,
+  "purchases": 29,
+  "total_usd": 1182711
+ },
+ {
+  "group": "instrument",
+  "name": "Gel and blot imager",
+  "fiscal_year": 2025,
+  "purchases": 13,
+  "total_usd": 498933
+ },
+ {
+  "group": "instrument",
+  "name": "Gel and blot imager",
+  "fiscal_year": 2026,
+  "purchases": 45,
+  "total_usd": 2297955
+ },
+ {
+  "group": "instrument",
+  "name": "HPLC system",
+  "fiscal_year": 2023,
+  "purchases": 34,
+  "total_usd": 3658444
+ },
+ {
+  "group": "instrument",
+  "name": "HPLC system",
+  "fiscal_year": 2024,
+  "purchases": 31,
+  "total_usd": 2664803
+ },
+ {
+  "group": "instrument",
+  "name": "HPLC system",
+  "fiscal_year": 2025,
+  "purchases": 13,
+  "total_usd": 1148857
+ },
+ {
+  "group": "instrument",
+  "name": "HPLC system",
+  "fiscal_year": 2026,
+  "purchases": 23,
+  "total_usd": 2161495
+ },
+ {
+  "group": "instrument",
+  "name": "Centrifuge",
+  "fiscal_year": 2023,
+  "purchases": 30,
+  "total_usd": 1189260
+ },
+ {
+  "group": "instrument",
+  "name": "Centrifuge",
+  "fiscal_year": 2024,
+  "purchases": 22,
+  "total_usd": 973874
+ },
+ {
+  "group": "instrument",
+  "name": "Centrifuge",
+  "fiscal_year": 2025,
+  "purchases": 17,
+  "total_usd": 602622
+ },
+ {
+  "group": "instrument",
+  "name": "Centrifuge",
+  "fiscal_year": 2026,
+  "purchases": 29,
+  "total_usd": 1174215
+ },
+ {
+  "group": "instrument",
+  "name": "Autoclave",
+  "fiscal_year": 2023,
+  "purchases": 27,
+  "total_usd": 1622593
+ },
+ {
+  "group": "instrument",
+  "name": "Autoclave",
+  "fiscal_year": 2024,
+  "purchases": 19,
+  "total_usd": 1781818
+ },
+ {
+  "group": "instrument",
+  "name": "Autoclave",
+  "fiscal_year": 2025,
+  "purchases": 18,
+  "total_usd": 835408
+ },
+ {
+  "group": "instrument",
+  "name": "Autoclave",
+  "fiscal_year": 2026,
+  "purchases": 21,
+  "total_usd": 1391213
+ },
+ {
+  "group": "instrument",
+  "name": "Liquid handling robot",
+  "fiscal_year": 2023,
+  "purchases": 28,
+  "total_usd": 3858129
+ },
+ {
+  "group": "instrument",
+  "name": "Liquid handling robot",
+  "fiscal_year": 2024,
+  "purchases": 18,
+  "total_usd": 2828516
+ },
+ {
+  "group": "instrument",
+  "name": "Liquid handling robot",
+  "fiscal_year": 2025,
+  "purchases": 10,
+  "total_usd": 1289087
+ },
+ {
+  "group": "instrument",
+  "name": "Liquid handling robot",
+  "fiscal_year": 2026,
+  "purchases": 27,
+  "total_usd": 5133424
+ },
+ {
+  "group": "instrument",
+  "name": "Automated DNA and RNA extractor",
+  "fiscal_year": 2023,
+  "purchases": 28,
+  "total_usd": 1600490
+ },
+ {
+  "group": "instrument",
+  "name": "Automated DNA and RNA extractor",
+  "fiscal_year": 2024,
+  "purchases": 22,
+  "total_usd": 1452690
+ },
+ {
+  "group": "instrument",
+  "name": "Automated DNA and RNA extractor",
+  "fiscal_year": 2025,
+  "purchases": 19,
+  "total_usd": 1320581
+ },
+ {
+  "group": "instrument",
+  "name": "Automated DNA and RNA extractor",
+  "fiscal_year": 2026,
+  "purchases": 6,
+  "total_usd": 389582
+ },
+ {
+  "group": "instrument",
+  "name": "Ultra-low (-80) freezer",
+  "fiscal_year": 2023,
+  "purchases": 19,
+  "total_usd": 1062355
+ },
+ {
+  "group": "instrument",
+  "name": "Ultra-low (-80) freezer",
+  "fiscal_year": 2024,
+  "purchases": 17,
+  "total_usd": 955971
+ },
+ {
+  "group": "instrument",
+  "name": "Ultra-low (-80) freezer",
+  "fiscal_year": 2025,
+  "purchases": 23,
+  "total_usd": 792346
+ },
+ {
+  "group": "instrument",
+  "name": "Ultra-low (-80) freezer",
+  "fiscal_year": 2026,
+  "purchases": 16,
+  "total_usd": 660331
+ },
+ {
+  "group": "instrument",
+  "name": "Gas chromatograph",
+  "fiscal_year": 2023,
+  "purchases": 18,
+  "total_usd": 1019070
+ },
+ {
+  "group": "instrument",
+  "name": "Gas chromatograph",
+  "fiscal_year": 2024,
+  "purchases": 26,
+  "total_usd": 1884196
+ },
+ {
+  "group": "instrument",
+  "name": "Gas chromatograph",
+  "fiscal_year": 2025,
+  "purchases": 11,
+  "total_usd": 858519
+ },
+ {
+  "group": "instrument",
+  "name": "Gas chromatograph",
+  "fiscal_year": 2026,
+  "purchases": 18,
+  "total_usd": 1479867
+ },
+ {
+  "group": "instrument",
+  "name": "Triple quadrupole mass spectrometer",
+  "fiscal_year": 2023,
+  "purchases": 22,
+  "total_usd": 10180320
+ },
+ {
+  "group": "instrument",
+  "name": "Triple quadrupole mass spectrometer",
+  "fiscal_year": 2024,
+  "purchases": 12,
+  "total_usd": 4554254
+ },
+ {
+  "group": "instrument",
+  "name": "Triple quadrupole mass spectrometer",
+  "fiscal_year": 2025,
+  "purchases": 10,
+  "total_usd": 3372802
+ },
+ {
+  "group": "instrument",
+  "name": "Triple quadrupole mass spectrometer",
+  "fiscal_year": 2026,
+  "purchases": 19,
+  "total_usd": 10850182
+ },
+ {
+  "group": "instrument",
+  "name": "Cryostat",
+  "fiscal_year": 2023,
+  "purchases": 29,
+  "total_usd": 1319123
+ },
+ {
+  "group": "instrument",
+  "name": "Cryostat",
+  "fiscal_year": 2024,
+  "purchases": 13,
+  "total_usd": 574954
+ },
+ {
+  "group": "instrument",
+  "name": "Cryostat",
+  "fiscal_year": 2025,
+  "purchases": 7,
+  "total_usd": 288373
+ },
+ {
+  "group": "instrument",
+  "name": "Cryostat",
+  "fiscal_year": 2026,
+  "purchases": 11,
+  "total_usd": 464363
+ },
+ {
+  "group": "instrument",
+  "name": "Digital PCR system",
+  "fiscal_year": 2023,
+  "purchases": 14,
+  "total_usd": 1593799
+ },
+ {
+  "group": "instrument",
+  "name": "Digital PCR system",
+  "fiscal_year": 2024,
+  "purchases": 12,
+  "total_usd": 1283795
+ },
+ {
+  "group": "instrument",
+  "name": "Digital PCR system",
+  "fiscal_year": 2025,
+  "purchases": 12,
+  "total_usd": 1204656
+ },
+ {
+  "group": "instrument",
+  "name": "Digital PCR system",
+  "fiscal_year": 2026,
+  "purchases": 19,
+  "total_usd": 1213868
+ },
+ {
+  "group": "instrument",
+  "name": "Multiplex immunoassay reader",
+  "fiscal_year": 2023,
+  "purchases": 18,
+  "total_usd": 1370711
+ },
+ {
+  "group": "instrument",
+  "name": "Multiplex immunoassay reader",
+  "fiscal_year": 2024,
+  "purchases": 12,
+  "total_usd": 890223
+ },
+ {
+  "group": "instrument",
+  "name": "Multiplex immunoassay reader",
+  "fiscal_year": 2025,
+  "purchases": 11,
+  "total_usd": 1454161
+ },
+ {
+  "group": "instrument",
+  "name": "Multiplex immunoassay reader",
+  "fiscal_year": 2026,
+  "purchases": 15,
+  "total_usd": 1701124
+ },
+ {
+  "group": "instrument",
+  "name": "Flow cytometer",
+  "fiscal_year": 2023,
+  "purchases": 20,
+  "total_usd": 6461432
+ },
+ {
+  "group": "instrument",
+  "name": "Flow cytometer",
+  "fiscal_year": 2024,
+  "purchases": 13,
+  "total_usd": 7274337
+ },
+ {
+  "group": "instrument",
+  "name": "Flow cytometer",
+  "fiscal_year": 2025,
+  "purchases": 4,
+  "total_usd": 1738448
+ },
+ {
+  "group": "instrument",
+  "name": "Flow cytometer",
+  "fiscal_year": 2026,
+  "purchases": 15,
+  "total_usd": 3916972
+ },
+ {
+  "group": "instrument",
+  "name": "Protein purification system",
+  "fiscal_year": 2023,
+  "purchases": 24,
+  "total_usd": 1873463
+ },
+ {
+  "group": "instrument",
+  "name": "Protein purification system",
+  "fiscal_year": 2024,
+  "purchases": 11,
+  "total_usd": 1145628
+ },
+ {
+  "group": "instrument",
+  "name": "Protein purification system",
+  "fiscal_year": 2025,
+  "purchases": 10,
+  "total_usd": 874688
+ },
+ {
+  "group": "instrument",
+  "name": "Protein purification system",
+  "fiscal_year": 2026,
+  "purchases": 7,
+  "total_usd": 738862
+ },
+ {
+  "group": "instrument",
+  "name": "Tissue processor",
+  "fiscal_year": 2023,
+  "purchases": 14,
+  "total_usd": 1580729
+ },
+ {
+  "group": "instrument",
+  "name": "Tissue processor",
+  "fiscal_year": 2024,
+  "purchases": 13,
+  "total_usd": 1781967
+ },
+ {
+  "group": "instrument",
+  "name": "Tissue processor",
+  "fiscal_year": 2025,
+  "purchases": 12,
+  "total_usd": 1838256
+ },
+ {
+  "group": "instrument",
+  "name": "Tissue processor",
+  "fiscal_year": 2026,
+  "purchases": 13,
+  "total_usd": 1355622
+ },
+ {
+  "group": "instrument",
+  "name": "DNA and RNA fragment analyzer",
+  "fiscal_year": 2023,
+  "purchases": 17,
+  "total_usd": 920695
+ },
+ {
+  "group": "instrument",
+  "name": "DNA and RNA fragment analyzer",
+  "fiscal_year": 2024,
+  "purchases": 11,
+  "total_usd": 570030
+ },
+ {
+  "group": "instrument",
+  "name": "DNA and RNA fragment analyzer",
+  "fiscal_year": 2025,
+  "purchases": 10,
+  "total_usd": 514058
+ },
+ {
+  "group": "instrument",
+  "name": "DNA and RNA fragment analyzer",
+  "fiscal_year": 2026,
+  "purchases": 13,
+  "total_usd": 612352
+ },
+ {
+  "group": "instrument",
+  "name": "FTIR spectrometer",
+  "fiscal_year": 2023,
+  "purchases": 9,
+  "total_usd": 690890
+ },
+ {
+  "group": "instrument",
+  "name": "FTIR spectrometer",
+  "fiscal_year": 2024,
+  "purchases": 14,
+  "total_usd": 1435561
+ },
+ {
+  "group": "instrument",
+  "name": "FTIR spectrometer",
+  "fiscal_year": 2025,
+  "purchases": 10,
+  "total_usd": 1105729
+ },
+ {
+  "group": "instrument",
+  "name": "FTIR spectrometer",
+  "fiscal_year": 2026,
+  "purchases": 15,
+  "total_usd": 1262011
+ },
+ {
+  "group": "instrument",
+  "name": "Long-read sequencer",
+  "fiscal_year": 2023,
+  "purchases": 3,
+  "total_usd": 881554
+ },
+ {
+  "group": "instrument",
+  "name": "Long-read sequencer",
+  "fiscal_year": 2024,
+  "purchases": 19,
+  "total_usd": 1769715
+ },
+ {
+  "group": "instrument",
+  "name": "Long-read sequencer",
+  "fiscal_year": 2025,
+  "purchases": 15,
+  "total_usd": 1288728
+ },
+ {
+  "group": "instrument",
+  "name": "Long-read sequencer",
+  "fiscal_year": 2026,
+  "purchases": 9,
+  "total_usd": 567851
+ },
+ {
+  "group": "instrument",
+  "name": "Biosafety cabinet",
+  "fiscal_year": 2023,
+  "purchases": 15,
+  "total_usd": 609112
+ },
+ {
+  "group": "instrument",
+  "name": "Biosafety cabinet",
+  "fiscal_year": 2024,
+  "purchases": 15,
+  "total_usd": 965014
+ },
+ {
+  "group": "instrument",
+  "name": "Biosafety cabinet",
+  "fiscal_year": 2025,
+  "purchases": 10,
+  "total_usd": 305531
+ },
+ {
+  "group": "instrument",
+  "name": "Biosafety cabinet",
+  "fiscal_year": 2026,
+  "purchases": 5,
+  "total_usd": 142134
+ },
+ {
+  "group": "instrument",
+  "name": "Elemental analyzer",
+  "fiscal_year": 2023,
+  "purchases": 12,
+  "total_usd": 921183
+ },
+ {
+  "group": "instrument",
+  "name": "Elemental analyzer",
+  "fiscal_year": 2024,
+  "purchases": 8,
+  "total_usd": 493600
+ },
+ {
+  "group": "instrument",
+  "name": "Elemental analyzer",
+  "fiscal_year": 2025,
+  "purchases": 9,
+  "total_usd": 754602
+ },
+ {
+  "group": "instrument",
+  "name": "Elemental analyzer",
+  "fiscal_year": 2026,
+  "purchases": 15,
+  "total_usd": 1415390
+ },
+ {
+  "group": "instrument",
+  "name": "Microtome",
+  "fiscal_year": 2023,
+  "purchases": 14,
+  "total_usd": 501001
+ },
+ {
+  "group": "instrument",
+  "name": "Microtome",
+  "fiscal_year": 2024,
+  "purchases": 14,
+  "total_usd": 414492
+ },
+ {
+  "group": "instrument",
+  "name": "Microtome",
+  "fiscal_year": 2025,
+  "purchases": 8,
+  "total_usd": 245944
+ },
+ {
+  "group": "instrument",
+  "name": "Microtome",
+  "fiscal_year": 2026,
+  "purchases": 7,
+  "total_usd": 209060
+ },
+ {
+  "group": "instrument",
+  "name": "Freeze dryer",
+  "fiscal_year": 2023,
+  "purchases": 14,
+  "total_usd": 625336
+ },
+ {
+  "group": "instrument",
+  "name": "Freeze dryer",
+  "fiscal_year": 2024,
+  "purchases": 9,
+  "total_usd": 369083
+ },
+ {
+  "group": "instrument",
+  "name": "Freeze dryer",
+  "fiscal_year": 2025,
+  "purchases": 8,
+  "total_usd": 359017
+ },
+ {
+  "group": "instrument",
+  "name": "Freeze dryer",
+  "fiscal_year": 2026,
+  "purchases": 10,
+  "total_usd": 340266
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory gas generator",
+  "fiscal_year": 2023,
+  "purchases": 8,
+  "total_usd": 300335
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory gas generator",
+  "fiscal_year": 2024,
+  "purchases": 12,
+  "total_usd": 458762
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory gas generator",
+  "fiscal_year": 2025,
+  "purchases": 10,
+  "total_usd": 294604
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory gas generator",
+  "fiscal_year": 2026,
+  "purchases": 10,
+  "total_usd": 309093
+ },
+ {
+  "group": "instrument",
+  "name": "ICP-MS system",
+  "fiscal_year": 2023,
+  "purchases": 14,
+  "total_usd": 4454014
+ },
+ {
+  "group": "instrument",
+  "name": "ICP-MS system",
+  "fiscal_year": 2024,
+  "purchases": 8,
+  "total_usd": 3513437
+ },
+ {
+  "group": "instrument",
+  "name": "ICP-MS system",
+  "fiscal_year": 2025,
+  "purchases": 7,
+  "total_usd": 2548015
+ },
+ {
+  "group": "instrument",
+  "name": "ICP-MS system",
+  "fiscal_year": 2026,
+  "purchases": 11,
+  "total_usd": 3152259
+ },
+ {
+  "group": "instrument",
+  "name": "Particle size analyzer",
+  "fiscal_year": 2023,
+  "purchases": 13,
+  "total_usd": 1255821
+ },
+ {
+  "group": "instrument",
+  "name": "Particle size analyzer",
+  "fiscal_year": 2024,
+  "purchases": 14,
+  "total_usd": 1401163
+ },
+ {
+  "group": "instrument",
+  "name": "Particle size analyzer",
+  "fiscal_year": 2025,
+  "purchases": 4,
+  "total_usd": 463978
+ },
+ {
+  "group": "instrument",
+  "name": "Particle size analyzer",
+  "fiscal_year": 2026,
+  "purchases": 9,
+  "total_usd": 1093547
+ },
+ {
+  "group": "instrument",
+  "name": "Scanning electron microscope",
+  "fiscal_year": 2023,
+  "purchases": 14,
+  "total_usd": 4220810
+ },
+ {
+  "group": "instrument",
+  "name": "Scanning electron microscope",
+  "fiscal_year": 2024,
+  "purchases": 10,
+  "total_usd": 4347747
+ },
+ {
+  "group": "instrument",
+  "name": "Scanning electron microscope",
+  "fiscal_year": 2025,
+  "purchases": 8,
+  "total_usd": 2320313
+ },
+ {
+  "group": "instrument",
+  "name": "Scanning electron microscope",
+  "fiscal_year": 2026,
+  "purchases": 8,
+  "total_usd": 4283722
+ },
+ {
+  "group": "instrument",
+  "name": "Thermal analyzer (DSC, TGA)",
+  "fiscal_year": 2023,
+  "purchases": 12,
+  "total_usd": 1478878
+ },
+ {
+  "group": "instrument",
+  "name": "Thermal analyzer (DSC, TGA)",
+  "fiscal_year": 2024,
+  "purchases": 16,
+  "total_usd": 1566892
+ },
+ {
+  "group": "instrument",
+  "name": "Thermal analyzer (DSC, TGA)",
+  "fiscal_year": 2025,
+  "purchases": 7,
+  "total_usd": 669482
+ },
+ {
+  "group": "instrument",
+  "name": "Thermal analyzer (DSC, TGA)",
+  "fiscal_year": 2026,
+  "purchases": 5,
+  "total_usd": 577000
+ },
+ {
+  "group": "instrument",
+  "name": "Ion chromatograph",
+  "fiscal_year": 2023,
+  "purchases": 11,
+  "total_usd": 1340294
+ },
+ {
+  "group": "instrument",
+  "name": "Ion chromatograph",
+  "fiscal_year": 2024,
+  "purchases": 7,
+  "total_usd": 903911
+ },
+ {
+  "group": "instrument",
+  "name": "Ion chromatograph",
+  "fiscal_year": 2025,
+  "purchases": 8,
+  "total_usd": 646847
+ },
+ {
+  "group": "instrument",
+  "name": "Ion chromatograph",
+  "fiscal_year": 2026,
+  "purchases": 13,
+  "total_usd": 1411013
+ },
+ {
+  "group": "instrument",
+  "name": "Ultracentrifuge",
+  "fiscal_year": 2023,
+  "purchases": 6,
+  "total_usd": 424385
+ },
+ {
+  "group": "instrument",
+  "name": "Ultracentrifuge",
+  "fiscal_year": 2024,
+  "purchases": 9,
+  "total_usd": 554641
+ },
+ {
+  "group": "instrument",
+  "name": "Ultracentrifuge",
+  "fiscal_year": 2025,
+  "purchases": 6,
+  "total_usd": 417846
+ },
+ {
+  "group": "instrument",
+  "name": "Ultracentrifuge",
+  "fiscal_year": 2026,
+  "purchases": 18,
+  "total_usd": 1469837
+ },
+ {
+  "group": "instrument",
+  "name": "Lab water purification system",
+  "fiscal_year": 2023,
+  "purchases": 10,
+  "total_usd": 299109
+ },
+ {
+  "group": "instrument",
+  "name": "Lab water purification system",
+  "fiscal_year": 2024,
+  "purchases": 14,
+  "total_usd": 432592
+ },
+ {
+  "group": "instrument",
+  "name": "Lab water purification system",
+  "fiscal_year": 2025,
+  "purchases": 5,
+  "total_usd": 317723
+ },
+ {
+  "group": "instrument",
+  "name": "Lab water purification system",
+  "fiscal_year": 2026,
+  "purchases": 8,
+  "total_usd": 321605
+ },
+ {
+  "group": "instrument",
+  "name": "Shaking incubator",
+  "fiscal_year": 2023,
+  "purchases": 11,
+  "total_usd": 335953
+ },
+ {
+  "group": "instrument",
+  "name": "Shaking incubator",
+  "fiscal_year": 2024,
+  "purchases": 10,
+  "total_usd": 381512
+ },
+ {
+  "group": "instrument",
+  "name": "Shaking incubator",
+  "fiscal_year": 2025,
+  "purchases": 5,
+  "total_usd": 251956
+ },
+ {
+  "group": "instrument",
+  "name": "Shaking incubator",
+  "fiscal_year": 2026,
+  "purchases": 10,
+  "total_usd": 650802
+ },
+ {
+  "group": "instrument",
+  "name": "Liquid nitrogen storage freezer",
+  "fiscal_year": 2023,
+  "purchases": 14,
+  "total_usd": 564483
+ },
+ {
+  "group": "instrument",
+  "name": "Liquid nitrogen storage freezer",
+  "fiscal_year": 2024,
+  "purchases": 5,
+  "total_usd": 153486
+ },
+ {
+  "group": "instrument",
+  "name": "Liquid nitrogen storage freezer",
+  "fiscal_year": 2025,
+  "purchases": 6,
+  "total_usd": 210985
+ },
+ {
+  "group": "instrument",
+  "name": "Liquid nitrogen storage freezer",
+  "fiscal_year": 2026,
+  "purchases": 8,
+  "total_usd": 269046
+ },
+ {
+  "group": "instrument",
+  "name": "Automated slide stainer",
+  "fiscal_year": 2023,
+  "purchases": 13,
+  "total_usd": 1931096
+ },
+ {
+  "group": "instrument",
+  "name": "Automated slide stainer",
+  "fiscal_year": 2024,
+  "purchases": 9,
+  "total_usd": 1007920
+ },
+ {
+  "group": "instrument",
+  "name": "Automated slide stainer",
+  "fiscal_year": 2025,
+  "purchases": 6,
+  "total_usd": 507164
+ },
+ {
+  "group": "instrument",
+  "name": "Automated slide stainer",
+  "fiscal_year": 2026,
+  "purchases": 5,
+  "total_usd": 571798
+ },
+ {
+  "group": "instrument",
+  "name": "Slide scanner",
+  "fiscal_year": 2023,
+  "purchases": 10,
+  "total_usd": 2917272
+ },
+ {
+  "group": "instrument",
+  "name": "Slide scanner",
+  "fiscal_year": 2024,
+  "purchases": 9,
+  "total_usd": 1543860
+ },
+ {
+  "group": "instrument",
+  "name": "Slide scanner",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 480084
+ },
+ {
+  "group": "instrument",
+  "name": "Slide scanner",
+  "fiscal_year": 2026,
+  "purchases": 7,
+  "total_usd": 1238371
+ },
+ {
+  "group": "instrument",
+  "name": "Cell sorter",
+  "fiscal_year": 2023,
+  "purchases": 12,
+  "total_usd": 5838566
+ },
+ {
+  "group": "instrument",
+  "name": "Cell sorter",
+  "fiscal_year": 2024,
+  "purchases": 6,
+  "total_usd": 1997989
+ },
+ {
+  "group": "instrument",
+  "name": "Cell sorter",
+  "fiscal_year": 2025,
+  "purchases": 4,
+  "total_usd": 1359723
+ },
+ {
+  "group": "instrument",
+  "name": "Cell sorter",
+  "fiscal_year": 2026,
+  "purchases": 6,
+  "total_usd": 2512767
+ },
+ {
+  "group": "instrument",
+  "name": "MALDI-TOF mass spectrometer",
+  "fiscal_year": 2023,
+  "purchases": 4,
+  "total_usd": 950752
+ },
+ {
+  "group": "instrument",
+  "name": "MALDI-TOF mass spectrometer",
+  "fiscal_year": 2024,
+  "purchases": 9,
+  "total_usd": 2303533
+ },
+ {
+  "group": "instrument",
+  "name": "MALDI-TOF mass spectrometer",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 724588
+ },
+ {
+  "group": "instrument",
+  "name": "MALDI-TOF mass spectrometer",
+  "fiscal_year": 2026,
+  "purchases": 11,
+  "total_usd": 2776766
+ },
+ {
+  "group": "instrument",
+  "name": "ICP-OES system",
+  "fiscal_year": 2023,
+  "purchases": 7,
+  "total_usd": 890911
+ },
+ {
+  "group": "instrument",
+  "name": "ICP-OES system",
+  "fiscal_year": 2024,
+  "purchases": 6,
+  "total_usd": 779014
+ },
+ {
+  "group": "instrument",
+  "name": "ICP-OES system",
+  "fiscal_year": 2025,
+  "purchases": 5,
+  "total_usd": 524832
+ },
+ {
+  "group": "instrument",
+  "name": "ICP-OES system",
+  "fiscal_year": 2026,
+  "purchases": 8,
+  "total_usd": 901881
+ },
+ {
+  "group": "instrument",
+  "name": "Titrator",
+  "fiscal_year": 2023,
+  "purchases": 5,
+  "total_usd": 318597
+ },
+ {
+  "group": "instrument",
+  "name": "Titrator",
+  "fiscal_year": 2024,
+  "purchases": 8,
+  "total_usd": 470398
+ },
+ {
+  "group": "instrument",
+  "name": "Titrator",
+  "fiscal_year": 2025,
+  "purchases": 4,
+  "total_usd": 202342
+ },
+ {
+  "group": "instrument",
+  "name": "Titrator",
+  "fiscal_year": 2026,
+  "purchases": 9,
+  "total_usd": 607396
+ },
+ {
+  "group": "instrument",
+  "name": "Tissue homogenizer",
+  "fiscal_year": 2023,
+  "purchases": 9,
+  "total_usd": 459026
+ },
+ {
+  "group": "instrument",
+  "name": "Tissue homogenizer",
+  "fiscal_year": 2024,
+  "purchases": 8,
+  "total_usd": 511618
+ },
+ {
+  "group": "instrument",
+  "name": "Tissue homogenizer",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 24994
+ },
+ {
+  "group": "instrument",
+  "name": "Tissue homogenizer",
+  "fiscal_year": 2026,
+  "purchases": 7,
+  "total_usd": 357715
+ },
+ {
+  "group": "instrument",
+  "name": "Cell imaging reader",
+  "fiscal_year": 2023,
+  "purchases": 6,
+  "total_usd": 644761
+ },
+ {
+  "group": "instrument",
+  "name": "Cell imaging reader",
+  "fiscal_year": 2024,
+  "purchases": 3,
+  "total_usd": 332647
+ },
+ {
+  "group": "instrument",
+  "name": "Cell imaging reader",
+  "fiscal_year": 2025,
+  "purchases": 4,
+  "total_usd": 410395
+ },
+ {
+  "group": "instrument",
+  "name": "Cell imaging reader",
+  "fiscal_year": 2026,
+  "purchases": 11,
+  "total_usd": 1503722
+ },
+ {
+  "group": "instrument",
+  "name": "CO2 incubator",
+  "fiscal_year": 2023,
+  "purchases": 6,
+  "total_usd": 176235
+ },
+ {
+  "group": "instrument",
+  "name": "CO2 incubator",
+  "fiscal_year": 2024,
+  "purchases": 5,
+  "total_usd": 140555
+ },
+ {
+  "group": "instrument",
+  "name": "CO2 incubator",
+  "fiscal_year": 2025,
+  "purchases": 8,
+  "total_usd": 470107
+ },
+ {
+  "group": "instrument",
+  "name": "CO2 incubator",
+  "fiscal_year": 2026,
+  "purchases": 5,
+  "total_usd": 138676
+ },
+ {
+  "group": "instrument",
+  "name": "Microwave digestion system",
+  "fiscal_year": 2023,
+  "purchases": 8,
+  "total_usd": 478271
+ },
+ {
+  "group": "instrument",
+  "name": "Microwave digestion system",
+  "fiscal_year": 2024,
+  "purchases": 9,
+  "total_usd": 610766
+ },
+ {
+  "group": "instrument",
+  "name": "Microwave digestion system",
+  "fiscal_year": 2025,
+  "purchases": 4,
+  "total_usd": 235955
+ },
+ {
+  "group": "instrument",
+  "name": "Microwave digestion system",
+  "fiscal_year": 2026,
+  "purchases": 3,
+  "total_usd": 301778
+ },
+ {
+  "group": "instrument",
+  "name": "X-ray fluorescence spectrometer",
+  "fiscal_year": 2023,
+  "purchases": 7,
+  "total_usd": 1508907
+ },
+ {
+  "group": "instrument",
+  "name": "X-ray fluorescence spectrometer",
+  "fiscal_year": 2024,
+  "purchases": 10,
+  "total_usd": 2835057
+ },
+ {
+  "group": "instrument",
+  "name": "X-ray fluorescence spectrometer",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 381980
+ },
+ {
+  "group": "instrument",
+  "name": "X-ray fluorescence spectrometer",
+  "fiscal_year": 2026,
+  "purchases": 4,
+  "total_usd": 1128059
+ },
+ {
+  "group": "instrument",
+  "name": "Confocal microscope",
+  "fiscal_year": 2023,
+  "purchases": 4,
+  "total_usd": 2628525
+ },
+ {
+  "group": "instrument",
+  "name": "Confocal microscope",
+  "fiscal_year": 2024,
+  "purchases": 6,
+  "total_usd": 3671688
+ },
+ {
+  "group": "instrument",
+  "name": "Confocal microscope",
+  "fiscal_year": 2025,
+  "purchases": 2,
+  "total_usd": 870070
+ },
+ {
+  "group": "instrument",
+  "name": "Confocal microscope",
+  "fiscal_year": 2026,
+  "purchases": 11,
+  "total_usd": 9022547
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory glassware washer",
+  "fiscal_year": 2023,
+  "purchases": 7,
+  "total_usd": 433116
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory glassware washer",
+  "fiscal_year": 2024,
+  "purchases": 7,
+  "total_usd": 392661
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory glassware washer",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 21939
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory glassware washer",
+  "fiscal_year": 2026,
+  "purchases": 8,
+  "total_usd": 362176
+ },
+ {
+  "group": "instrument",
+  "name": "Total organic carbon analyzer",
+  "fiscal_year": 2023,
+  "purchases": 9,
+  "total_usd": 445139
+ },
+ {
+  "group": "instrument",
+  "name": "Total organic carbon analyzer",
+  "fiscal_year": 2024,
+  "purchases": 4,
+  "total_usd": 199524
+ },
+ {
+  "group": "instrument",
+  "name": "Total organic carbon analyzer",
+  "fiscal_year": 2025,
+  "purchases": 4,
+  "total_usd": 294161
+ },
+ {
+  "group": "instrument",
+  "name": "Total organic carbon analyzer",
+  "fiscal_year": 2026,
+  "purchases": 6,
+  "total_usd": 322044
+ },
+ {
+  "group": "instrument",
+  "name": "Mercury analyzer",
+  "fiscal_year": 2023,
+  "purchases": 5,
+  "total_usd": 221554
+ },
+ {
+  "group": "instrument",
+  "name": "Mercury analyzer",
+  "fiscal_year": 2024,
+  "purchases": 5,
+  "total_usd": 215140
+ },
+ {
+  "group": "instrument",
+  "name": "Mercury analyzer",
+  "fiscal_year": 2025,
+  "purchases": 6,
+  "total_usd": 273569
+ },
+ {
+  "group": "instrument",
+  "name": "Mercury analyzer",
+  "fiscal_year": 2026,
+  "purchases": 5,
+  "total_usd": 194975
+ },
+ {
+  "group": "instrument",
+  "name": "Spatial biology system",
+  "fiscal_year": 2023,
+  "purchases": 11,
+  "total_usd": 2610917
+ },
+ {
+  "group": "instrument",
+  "name": "Spatial biology system",
+  "fiscal_year": 2024,
+  "purchases": 5,
+  "total_usd": 1339660
+ },
+ {
+  "group": "instrument",
+  "name": "Spatial biology system",
+  "fiscal_year": 2025,
+  "purchases": 2,
+  "total_usd": 234975
+ },
+ {
+  "group": "instrument",
+  "name": "Spatial biology system",
+  "fiscal_year": 2026,
+  "purchases": 3,
+  "total_usd": 1051723
+ },
+ {
+  "group": "instrument",
+  "name": "UV-Vis spectrophotometer",
+  "fiscal_year": 2023,
+  "purchases": 10,
+  "total_usd": 505118
+ },
+ {
+  "group": "instrument",
+  "name": "UV-Vis spectrophotometer",
+  "fiscal_year": 2024,
+  "purchases": 4,
+  "total_usd": 269367
+ },
+ {
+  "group": "instrument",
+  "name": "UV-Vis spectrophotometer",
+  "fiscal_year": 2025,
+  "purchases": 6,
+  "total_usd": 514308
+ },
+ {
+  "group": "instrument",
+  "name": "UV-Vis spectrophotometer",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory refrigerator or -20 freezer",
+  "fiscal_year": 2023,
+  "purchases": 9,
+  "total_usd": 236912
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory refrigerator or -20 freezer",
+  "fiscal_year": 2024,
+  "purchases": 4,
+  "total_usd": 96123
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory refrigerator or -20 freezer",
+  "fiscal_year": 2025,
+  "purchases": 5,
+  "total_usd": 170804
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory refrigerator or -20 freezer",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 48019
+ },
+ {
+  "group": "instrument",
+  "name": "Cell metabolism analyzer",
+  "fiscal_year": 2023,
+  "purchases": 8,
+  "total_usd": 1173297
+ },
+ {
+  "group": "instrument",
+  "name": "Cell metabolism analyzer",
+  "fiscal_year": 2024,
+  "purchases": 5,
+  "total_usd": 605301
+ },
+ {
+  "group": "instrument",
+  "name": "Cell metabolism analyzer",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 198759
+ },
+ {
+  "group": "instrument",
+  "name": "Cell metabolism analyzer",
+  "fiscal_year": 2026,
+  "purchases": 5,
+  "total_usd": 1137960
+ },
+ {
+  "group": "instrument",
+  "name": "Stereo microscope",
+  "fiscal_year": 2023,
+  "purchases": 5,
+  "total_usd": 116602
+ },
+ {
+  "group": "instrument",
+  "name": "Stereo microscope",
+  "fiscal_year": 2024,
+  "purchases": 4,
+  "total_usd": 220855
+ },
+ {
+  "group": "instrument",
+  "name": "Stereo microscope",
+  "fiscal_year": 2025,
+  "purchases": 4,
+  "total_usd": 194284
+ },
+ {
+  "group": "instrument",
+  "name": "Stereo microscope",
+  "fiscal_year": 2026,
+  "purchases": 6,
+  "total_usd": 219058
+ },
+ {
+  "group": "instrument",
+  "name": "Bioreactor",
+  "fiscal_year": 2023,
+  "purchases": 2,
+  "total_usd": 290974
+ },
+ {
+  "group": "instrument",
+  "name": "Bioreactor",
+  "fiscal_year": 2024,
+  "purchases": 7,
+  "total_usd": 6193116
+ },
+ {
+  "group": "instrument",
+  "name": "Bioreactor",
+  "fiscal_year": 2025,
+  "purchases": 7,
+  "total_usd": 1876874
+ },
+ {
+  "group": "instrument",
+  "name": "Bioreactor",
+  "fiscal_year": 2026,
+  "purchases": 2,
+  "total_usd": 305087
+ },
+ {
+  "group": "instrument",
+  "name": "X-ray diffractometer",
+  "fiscal_year": 2023,
+  "purchases": 6,
+  "total_usd": 1975383
+ },
+ {
+  "group": "instrument",
+  "name": "X-ray diffractometer",
+  "fiscal_year": 2024,
+  "purchases": 6,
+  "total_usd": 1235189
+ },
+ {
+  "group": "instrument",
+  "name": "X-ray diffractometer",
+  "fiscal_year": 2025,
+  "purchases": 2,
+  "total_usd": 562975
+ },
+ {
+  "group": "instrument",
+  "name": "X-ray diffractometer",
+  "fiscal_year": 2026,
+  "purchases": 4,
+  "total_usd": 1587678
+ },
+ {
+  "group": "instrument",
+  "name": "Nutrient and discrete analyzer",
+  "fiscal_year": 2023,
+  "purchases": 6,
+  "total_usd": 359457
+ },
+ {
+  "group": "instrument",
+  "name": "Nutrient and discrete analyzer",
+  "fiscal_year": 2024,
+  "purchases": 7,
+  "total_usd": 401040
+ },
+ {
+  "group": "instrument",
+  "name": "Nutrient and discrete analyzer",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 63860
+ },
+ {
+  "group": "instrument",
+  "name": "Nutrient and discrete analyzer",
+  "fiscal_year": 2026,
+  "purchases": 3,
+  "total_usd": 198508
+ },
+ {
+  "group": "instrument",
+  "name": "Fume hood",
+  "fiscal_year": 2023,
+  "purchases": 2,
+  "total_usd": 80622
+ },
+ {
+  "group": "instrument",
+  "name": "Fume hood",
+  "fiscal_year": 2024,
+  "purchases": 3,
+  "total_usd": 134445
+ },
+ {
+  "group": "instrument",
+  "name": "Fume hood",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 185728
+ },
+ {
+  "group": "instrument",
+  "name": "Fume hood",
+  "fiscal_year": 2026,
+  "purchases": 8,
+  "total_usd": 269130
+ },
+ {
+  "group": "instrument",
+  "name": "Orbitrap mass spectrometer",
+  "fiscal_year": 2023,
+  "purchases": 5,
+  "total_usd": 4711001
+ },
+ {
+  "group": "instrument",
+  "name": "Orbitrap mass spectrometer",
+  "fiscal_year": 2024,
+  "purchases": 3,
+  "total_usd": 2557207
+ },
+ {
+  "group": "instrument",
+  "name": "Orbitrap mass spectrometer",
+  "fiscal_year": 2025,
+  "purchases": 2,
+  "total_usd": 1575859
+ },
+ {
+  "group": "instrument",
+  "name": "Orbitrap mass spectrometer",
+  "fiscal_year": 2026,
+  "purchases": 6,
+  "total_usd": 5638112
+ },
+ {
+  "group": "instrument",
+  "name": "Scintillation or gamma counter",
+  "fiscal_year": 2023,
+  "purchases": 5,
+  "total_usd": 385654
+ },
+ {
+  "group": "instrument",
+  "name": "Scintillation or gamma counter",
+  "fiscal_year": 2024,
+  "purchases": 5,
+  "total_usd": 423982
+ },
+ {
+  "group": "instrument",
+  "name": "Scintillation or gamma counter",
+  "fiscal_year": 2025,
+  "purchases": 4,
+  "total_usd": 275284
+ },
+ {
+  "group": "instrument",
+  "name": "Scintillation or gamma counter",
+  "fiscal_year": 2026,
+  "purchases": 2,
+  "total_usd": 272358
+ },
+ {
+  "group": "instrument",
+  "name": "Single-cell system",
+  "fiscal_year": 2023,
+  "purchases": 8,
+  "total_usd": 569155
+ },
+ {
+  "group": "instrument",
+  "name": "Single-cell system",
+  "fiscal_year": 2024,
+  "purchases": 4,
+  "total_usd": 527268
+ },
+ {
+  "group": "instrument",
+  "name": "Single-cell system",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Single-cell system",
+  "fiscal_year": 2026,
+  "purchases": 4,
+  "total_usd": 455342
+ },
+ {
+  "group": "instrument",
+  "name": "Ventilated cage rack",
+  "fiscal_year": 2023,
+  "purchases": 5,
+  "total_usd": 1220231
+ },
+ {
+  "group": "instrument",
+  "name": "Ventilated cage rack",
+  "fiscal_year": 2024,
+  "purchases": 3,
+  "total_usd": 724565
+ },
+ {
+  "group": "instrument",
+  "name": "Ventilated cage rack",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Ventilated cage rack",
+  "fiscal_year": 2026,
+  "purchases": 7,
+  "total_usd": 763565
+ },
+ {
+  "group": "instrument",
+  "name": "Solvent evaporator",
+  "fiscal_year": 2023,
+  "purchases": 5,
+  "total_usd": 177669
+ },
+ {
+  "group": "instrument",
+  "name": "Solvent evaporator",
+  "fiscal_year": 2024,
+  "purchases": 4,
+  "total_usd": 138246
+ },
+ {
+  "group": "instrument",
+  "name": "Solvent evaporator",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 132222
+ },
+ {
+  "group": "instrument",
+  "name": "Solvent evaporator",
+  "fiscal_year": 2026,
+  "purchases": 3,
+  "total_usd": 182330
+ },
+ {
+  "group": "instrument",
+  "name": "Biolayer interferometer",
+  "fiscal_year": 2023,
+  "purchases": 2,
+  "total_usd": 463762
+ },
+ {
+  "group": "instrument",
+  "name": "Biolayer interferometer",
+  "fiscal_year": 2024,
+  "purchases": 5,
+  "total_usd": 2005578
+ },
+ {
+  "group": "instrument",
+  "name": "Biolayer interferometer",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 601763
+ },
+ {
+  "group": "instrument",
+  "name": "Biolayer interferometer",
+  "fiscal_year": 2026,
+  "purchases": 6,
+  "total_usd": 1179956
+ },
+ {
+  "group": "instrument",
+  "name": "Live-cell analyzer",
+  "fiscal_year": 2023,
+  "purchases": 6,
+  "total_usd": 995371
+ },
+ {
+  "group": "instrument",
+  "name": "Live-cell analyzer",
+  "fiscal_year": 2024,
+  "purchases": 3,
+  "total_usd": 351773
+ },
+ {
+  "group": "instrument",
+  "name": "Live-cell analyzer",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 202197
+ },
+ {
+  "group": "instrument",
+  "name": "Live-cell analyzer",
+  "fiscal_year": 2026,
+  "purchases": 4,
+  "total_usd": 701015
+ },
+ {
+  "group": "instrument",
+  "name": "Mechanical testing machine",
+  "fiscal_year": 2023,
+  "purchases": 4,
+  "total_usd": 685266
+ },
+ {
+  "group": "instrument",
+  "name": "Mechanical testing machine",
+  "fiscal_year": 2024,
+  "purchases": 5,
+  "total_usd": 1359454
+ },
+ {
+  "group": "instrument",
+  "name": "Mechanical testing machine",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 33080
+ },
+ {
+  "group": "instrument",
+  "name": "Mechanical testing machine",
+  "fiscal_year": 2026,
+  "purchases": 4,
+  "total_usd": 626932
+ },
+ {
+  "group": "instrument",
+  "name": "Q-TOF mass spectrometer",
+  "fiscal_year": 2023,
+  "purchases": 5,
+  "total_usd": 2631234
+ },
+ {
+  "group": "instrument",
+  "name": "Q-TOF mass spectrometer",
+  "fiscal_year": 2024,
+  "purchases": 2,
+  "total_usd": 1888689
+ },
+ {
+  "group": "instrument",
+  "name": "Q-TOF mass spectrometer",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 3811119
+ },
+ {
+  "group": "instrument",
+  "name": "Q-TOF mass spectrometer",
+  "fiscal_year": 2026,
+  "purchases": 4,
+  "total_usd": 2194173
+ },
+ {
+  "group": "instrument",
+  "name": "Capillary sequencer",
+  "fiscal_year": 2023,
+  "purchases": 4,
+  "total_usd": 855815
+ },
+ {
+  "group": "instrument",
+  "name": "Capillary sequencer",
+  "fiscal_year": 2024,
+  "purchases": 4,
+  "total_usd": 414158
+ },
+ {
+  "group": "instrument",
+  "name": "Capillary sequencer",
+  "fiscal_year": 2025,
+  "purchases": 2,
+  "total_usd": 238770
+ },
+ {
+  "group": "instrument",
+  "name": "Capillary sequencer",
+  "fiscal_year": 2026,
+  "purchases": 3,
+  "total_usd": 277742
+ },
+ {
+  "group": "instrument",
+  "name": "Glove box",
+  "fiscal_year": 2023,
+  "purchases": 5,
+  "total_usd": 215998
+ },
+ {
+  "group": "instrument",
+  "name": "Glove box",
+  "fiscal_year": 2024,
+  "purchases": 3,
+  "total_usd": 291195
+ },
+ {
+  "group": "instrument",
+  "name": "Glove box",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 143885
+ },
+ {
+  "group": "instrument",
+  "name": "Glove box",
+  "fiscal_year": 2026,
+  "purchases": 2,
+  "total_usd": 43047
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory oven",
+  "fiscal_year": 2023,
+  "purchases": 3,
+  "total_usd": 138855
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory oven",
+  "fiscal_year": 2024,
+  "purchases": 5,
+  "total_usd": 335777
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory oven",
+  "fiscal_year": 2025,
+  "purchases": 2,
+  "total_usd": 60943
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory oven",
+  "fiscal_year": 2026,
+  "purchases": 3,
+  "total_usd": 91774
+ },
+ {
+  "group": "instrument",
+  "name": "Optical profiler",
+  "fiscal_year": 2023,
+  "purchases": 4,
+  "total_usd": 790035
+ },
+ {
+  "group": "instrument",
+  "name": "Optical profiler",
+  "fiscal_year": 2024,
+  "purchases": 4,
+  "total_usd": 676701
+ },
+ {
+  "group": "instrument",
+  "name": "Optical profiler",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 404906
+ },
+ {
+  "group": "instrument",
+  "name": "Optical profiler",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 94779
+ },
+ {
+  "group": "instrument",
+  "name": "DNA or peptide synthesizer",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 173670
+ },
+ {
+  "group": "instrument",
+  "name": "DNA or peptide synthesizer",
+  "fiscal_year": 2024,
+  "purchases": 4,
+  "total_usd": 611303
+ },
+ {
+  "group": "instrument",
+  "name": "DNA or peptide synthesizer",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 492716
+ },
+ {
+  "group": "instrument",
+  "name": "DNA or peptide synthesizer",
+  "fiscal_year": 2026,
+  "purchases": 3,
+  "total_usd": 285697
+ },
+ {
+  "group": "instrument",
+  "name": "Flash and preparative chromatography system",
+  "fiscal_year": 2023,
+  "purchases": 2,
+  "total_usd": 62950
+ },
+ {
+  "group": "instrument",
+  "name": "Flash and preparative chromatography system",
+  "fiscal_year": 2024,
+  "purchases": 5,
+  "total_usd": 371668
+ },
+ {
+  "group": "instrument",
+  "name": "Flash and preparative chromatography system",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 309969
+ },
+ {
+  "group": "instrument",
+  "name": "Flash and preparative chromatography system",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 56500
+ },
+ {
+  "group": "instrument",
+  "name": "NMR spectrometer",
+  "fiscal_year": 2023,
+  "purchases": 4,
+  "total_usd": 3816573
+ },
+ {
+  "group": "instrument",
+  "name": "NMR spectrometer",
+  "fiscal_year": 2024,
+  "purchases": 3,
+  "total_usd": 2826814
+ },
+ {
+  "group": "instrument",
+  "name": "NMR spectrometer",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 2908397
+ },
+ {
+  "group": "instrument",
+  "name": "NMR spectrometer",
+  "fiscal_year": 2026,
+  "purchases": 3,
+  "total_usd": 1969707
+ },
+ {
+  "group": "instrument",
+  "name": "Rheometer",
+  "fiscal_year": 2023,
+  "purchases": 3,
+  "total_usd": 132146
+ },
+ {
+  "group": "instrument",
+  "name": "Rheometer",
+  "fiscal_year": 2024,
+  "purchases": 4,
+  "total_usd": 268000
+ },
+ {
+  "group": "instrument",
+  "name": "Rheometer",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 214715
+ },
+ {
+  "group": "instrument",
+  "name": "Rheometer",
+  "fiscal_year": 2026,
+  "purchases": 3,
+  "total_usd": 383653
+ },
+ {
+  "group": "instrument",
+  "name": "Cage and rack washer",
+  "fiscal_year": 2023,
+  "purchases": 6,
+  "total_usd": 1610242
+ },
+ {
+  "group": "instrument",
+  "name": "Cage and rack washer",
+  "fiscal_year": 2024,
+  "purchases": 2,
+  "total_usd": 390302
+ },
+ {
+  "group": "instrument",
+  "name": "Cage and rack washer",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 222499
+ },
+ {
+  "group": "instrument",
+  "name": "Cage and rack washer",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 381948
+ },
+ {
+  "group": "instrument",
+  "name": "Raman microscope",
+  "fiscal_year": 2023,
+  "purchases": 4,
+  "total_usd": 1059157
+ },
+ {
+  "group": "instrument",
+  "name": "Raman microscope",
+  "fiscal_year": 2024,
+  "purchases": 1,
+  "total_usd": 198800
+ },
+ {
+  "group": "instrument",
+  "name": "Raman microscope",
+  "fiscal_year": 2025,
+  "purchases": 4,
+  "total_usd": 1200505
+ },
+ {
+  "group": "instrument",
+  "name": "Raman microscope",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 380516
+ },
+ {
+  "group": "instrument",
+  "name": "Thermal cycler",
+  "fiscal_year": 2023,
+  "purchases": 3,
+  "total_usd": 67958
+ },
+ {
+  "group": "instrument",
+  "name": "Thermal cycler",
+  "fiscal_year": 2024,
+  "purchases": 3,
+  "total_usd": 117644
+ },
+ {
+  "group": "instrument",
+  "name": "Thermal cycler",
+  "fiscal_year": 2025,
+  "purchases": 2,
+  "total_usd": 54205
+ },
+ {
+  "group": "instrument",
+  "name": "Thermal cycler",
+  "fiscal_year": 2026,
+  "purchases": 2,
+  "total_usd": 55323
+ },
+ {
+  "group": "instrument",
+  "name": "Benchtop NMR",
+  "fiscal_year": 2023,
+  "purchases": 2,
+  "total_usd": 218735
+ },
+ {
+  "group": "instrument",
+  "name": "Benchtop NMR",
+  "fiscal_year": 2024,
+  "purchases": 1,
+  "total_usd": 174723
+ },
+ {
+  "group": "instrument",
+  "name": "Benchtop NMR",
+  "fiscal_year": 2025,
+  "purchases": 4,
+  "total_usd": 519607
+ },
+ {
+  "group": "instrument",
+  "name": "Benchtop NMR",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 203807
+ },
+ {
+  "group": "instrument",
+  "name": "Solvent extraction system",
+  "fiscal_year": 2023,
+  "purchases": 3,
+  "total_usd": 210430
+ },
+ {
+  "group": "instrument",
+  "name": "Solvent extraction system",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Solvent extraction system",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 224890
+ },
+ {
+  "group": "instrument",
+  "name": "Solvent extraction system",
+  "fiscal_year": 2026,
+  "purchases": 2,
+  "total_usd": 122901
+ },
+ {
+  "group": "instrument",
+  "name": "Spectrofluorometer",
+  "fiscal_year": 2023,
+  "purchases": 4,
+  "total_usd": 188825
+ },
+ {
+  "group": "instrument",
+  "name": "Spectrofluorometer",
+  "fiscal_year": 2024,
+  "purchases": 3,
+  "total_usd": 125308
+ },
+ {
+  "group": "instrument",
+  "name": "Spectrofluorometer",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 59823
+ },
+ {
+  "group": "instrument",
+  "name": "Spectrofluorometer",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Thin film deposition system",
+  "fiscal_year": 2023,
+  "purchases": 2,
+  "total_usd": 614565
+ },
+ {
+  "group": "instrument",
+  "name": "Thin film deposition system",
+  "fiscal_year": 2024,
+  "purchases": 4,
+  "total_usd": 1976235
+ },
+ {
+  "group": "instrument",
+  "name": "Thin film deposition system",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Thin film deposition system",
+  "fiscal_year": 2026,
+  "purchases": 2,
+  "total_usd": 1168135
+ },
+ {
+  "group": "instrument",
+  "name": "Atomic force microscope",
+  "fiscal_year": 2023,
+  "purchases": 3,
+  "total_usd": 922130
+ },
+ {
+  "group": "instrument",
+  "name": "Atomic force microscope",
+  "fiscal_year": 2024,
+  "purchases": 2,
+  "total_usd": 427727
+ },
+ {
+  "group": "instrument",
+  "name": "Atomic force microscope",
+  "fiscal_year": 2025,
+  "purchases": 2,
+  "total_usd": 517748
+ },
+ {
+  "group": "instrument",
+  "name": "Atomic force microscope",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory furnace",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 32360
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory furnace",
+  "fiscal_year": 2024,
+  "purchases": 4,
+  "total_usd": 99307
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory furnace",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory furnace",
+  "fiscal_year": 2026,
+  "purchases": 2,
+  "total_usd": 71112
+ },
+ {
+  "group": "instrument",
+  "name": "Two-photon microscope",
+  "fiscal_year": 2023,
+  "purchases": 2,
+  "total_usd": 489810
+ },
+ {
+  "group": "instrument",
+  "name": "Two-photon microscope",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Two-photon microscope",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 739540
+ },
+ {
+  "group": "instrument",
+  "name": "Two-photon microscope",
+  "fiscal_year": 2026,
+  "purchases": 2,
+  "total_usd": 2453213
+ },
+ {
+  "group": "instrument",
+  "name": "SPR instrument",
+  "fiscal_year": 2023,
+  "purchases": 3,
+  "total_usd": 644755
+ },
+ {
+  "group": "instrument",
+  "name": "SPR instrument",
+  "fiscal_year": 2024,
+  "purchases": 4,
+  "total_usd": 1201859
+ },
+ {
+  "group": "instrument",
+  "name": "SPR instrument",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "SPR instrument",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Super-resolution microscope",
+  "fiscal_year": 2023,
+  "purchases": 2,
+  "total_usd": 1134500
+ },
+ {
+  "group": "instrument",
+  "name": "Super-resolution microscope",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Super-resolution microscope",
+  "fiscal_year": 2025,
+  "purchases": 2,
+  "total_usd": 740757
+ },
+ {
+  "group": "instrument",
+  "name": "Super-resolution microscope",
+  "fiscal_year": 2026,
+  "purchases": 3,
+  "total_usd": 2171468
+ },
+ {
+  "group": "instrument",
+  "name": "Ellipsometer",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 149500
+ },
+ {
+  "group": "instrument",
+  "name": "Ellipsometer",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Ellipsometer",
+  "fiscal_year": 2025,
+  "purchases": 2,
+  "total_usd": 282600
+ },
+ {
+  "group": "instrument",
+  "name": "Ellipsometer",
+  "fiscal_year": 2026,
+  "purchases": 3,
+  "total_usd": 490450
+ },
+ {
+  "group": "instrument",
+  "name": "Isotope ratio mass spectrometer",
+  "fiscal_year": 2023,
+  "purchases": 2,
+  "total_usd": 657148
+ },
+ {
+  "group": "instrument",
+  "name": "Isotope ratio mass spectrometer",
+  "fiscal_year": 2024,
+  "purchases": 1,
+  "total_usd": 109500
+ },
+ {
+  "group": "instrument",
+  "name": "Isotope ratio mass spectrometer",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Isotope ratio mass spectrometer",
+  "fiscal_year": 2026,
+  "purchases": 3,
+  "total_usd": 852597
+ },
+ {
+  "group": "instrument",
+  "name": "Light sheet microscope",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 184287
+ },
+ {
+  "group": "instrument",
+  "name": "Light sheet microscope",
+  "fiscal_year": 2024,
+  "purchases": 1,
+  "total_usd": 344950
+ },
+ {
+  "group": "instrument",
+  "name": "Light sheet microscope",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 503834
+ },
+ {
+  "group": "instrument",
+  "name": "Light sheet microscope",
+  "fiscal_year": 2026,
+  "purchases": 3,
+  "total_usd": 1081201
+ },
+ {
+  "group": "instrument",
+  "name": "Optical in vivo imager",
+  "fiscal_year": 2023,
+  "purchases": 2,
+  "total_usd": 450591
+ },
+ {
+  "group": "instrument",
+  "name": "Optical in vivo imager",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Optical in vivo imager",
+  "fiscal_year": 2025,
+  "purchases": 2,
+  "total_usd": 1013304
+ },
+ {
+  "group": "instrument",
+  "name": "Optical in vivo imager",
+  "fiscal_year": 2026,
+  "purchases": 2,
+  "total_usd": 1066156
+ },
+ {
+  "group": "instrument",
+  "name": "Transmission electron microscope",
+  "fiscal_year": 2023,
+  "purchases": 3,
+  "total_usd": 2078532
+ },
+ {
+  "group": "instrument",
+  "name": "Transmission electron microscope",
+  "fiscal_year": 2024,
+  "purchases": 2,
+  "total_usd": 8395436
+ },
+ {
+  "group": "instrument",
+  "name": "Transmission electron microscope",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Transmission electron microscope",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 660000
+ },
+ {
+  "group": "instrument",
+  "name": "Anaerobic or hypoxia chamber",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 31210
+ },
+ {
+  "group": "instrument",
+  "name": "Anaerobic or hypoxia chamber",
+  "fiscal_year": 2024,
+  "purchases": 4,
+  "total_usd": 178103
+ },
+ {
+  "group": "instrument",
+  "name": "Anaerobic or hypoxia chamber",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Anaerobic or hypoxia chamber",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Aquatic housing system",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 50577
+ },
+ {
+  "group": "instrument",
+  "name": "Aquatic housing system",
+  "fiscal_year": 2024,
+  "purchases": 3,
+  "total_usd": 167750
+ },
+ {
+  "group": "instrument",
+  "name": "Aquatic housing system",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Aquatic housing system",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 80268
+ },
+ {
+  "group": "instrument",
+  "name": "Atomic absorption spectrometer",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 24992
+ },
+ {
+  "group": "instrument",
+  "name": "Atomic absorption spectrometer",
+  "fiscal_year": 2024,
+  "purchases": 1,
+  "total_usd": 52131
+ },
+ {
+  "group": "instrument",
+  "name": "Atomic absorption spectrometer",
+  "fiscal_year": 2025,
+  "purchases": 2,
+  "total_usd": 125433
+ },
+ {
+  "group": "instrument",
+  "name": "Atomic absorption spectrometer",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 72252
+ },
+ {
+  "group": "instrument",
+  "name": "Electrophysiology system",
+  "fiscal_year": 2023,
+  "purchases": 2,
+  "total_usd": 125627
+ },
+ {
+  "group": "instrument",
+  "name": "Electrophysiology system",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Electrophysiology system",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 24439
+ },
+ {
+  "group": "instrument",
+  "name": "Electrophysiology system",
+  "fiscal_year": 2026,
+  "purchases": 2,
+  "total_usd": 472350
+ },
+ {
+  "group": "instrument",
+  "name": "Spinning disk confocal",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 225934
+ },
+ {
+  "group": "instrument",
+  "name": "Spinning disk confocal",
+  "fiscal_year": 2024,
+  "purchases": 2,
+  "total_usd": 906141
+ },
+ {
+  "group": "instrument",
+  "name": "Spinning disk confocal",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Spinning disk confocal",
+  "fiscal_year": 2026,
+  "purchases": 2,
+  "total_usd": 1436299
+ },
+ {
+  "group": "instrument",
+  "name": "Calorimeter (ITC and DSC)",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 138673
+ },
+ {
+  "group": "instrument",
+  "name": "Calorimeter (ITC and DSC)",
+  "fiscal_year": 2024,
+  "purchases": 2,
+  "total_usd": 295481
+ },
+ {
+  "group": "instrument",
+  "name": "Calorimeter (ITC and DSC)",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 133325
+ },
+ {
+  "group": "instrument",
+  "name": "Calorimeter (ITC and DSC)",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Controlled-rate freezer",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Controlled-rate freezer",
+  "fiscal_year": 2024,
+  "purchases": 3,
+  "total_usd": 87485
+ },
+ {
+  "group": "instrument",
+  "name": "Controlled-rate freezer",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Controlled-rate freezer",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 33161
+ },
+ {
+  "group": "instrument",
+  "name": "High-content imager",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 605099
+ },
+ {
+  "group": "instrument",
+  "name": "High-content imager",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "High-content imager",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 1358471
+ },
+ {
+  "group": "instrument",
+  "name": "High-content imager",
+  "fiscal_year": 2026,
+  "purchases": 2,
+  "total_usd": 1177632
+ },
+ {
+  "group": "instrument",
+  "name": "X-ray microscope (micro-CT)",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 303258
+ },
+ {
+  "group": "instrument",
+  "name": "X-ray microscope (micro-CT)",
+  "fiscal_year": 2024,
+  "purchases": 2,
+  "total_usd": 2554791
+ },
+ {
+  "group": "instrument",
+  "name": "X-ray microscope (micro-CT)",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "X-ray microscope (micro-CT)",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 2107272
+ },
+ {
+  "group": "instrument",
+  "name": "Plasma etcher",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 1713660
+ },
+ {
+  "group": "instrument",
+  "name": "Plasma etcher",
+  "fiscal_year": 2024,
+  "purchases": 1,
+  "total_usd": 44620
+ },
+ {
+  "group": "instrument",
+  "name": "Plasma etcher",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Plasma etcher",
+  "fiscal_year": 2026,
+  "purchases": 2,
+  "total_usd": 874122
+ },
+ {
+  "group": "instrument",
+  "name": "Plunge freezer",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Plunge freezer",
+  "fiscal_year": 2024,
+  "purchases": 1,
+  "total_usd": 60621
+ },
+ {
+  "group": "instrument",
+  "name": "Plunge freezer",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 181518
+ },
+ {
+  "group": "instrument",
+  "name": "Plunge freezer",
+  "fiscal_year": 2026,
+  "purchases": 2,
+  "total_usd": 163945
+ },
+ {
+  "group": "instrument",
+  "name": "Preclinical ultrasound",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Preclinical ultrasound",
+  "fiscal_year": 2024,
+  "purchases": 1,
+  "total_usd": 81800
+ },
+ {
+  "group": "instrument",
+  "name": "Preclinical ultrasound",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 142178
+ },
+ {
+  "group": "instrument",
+  "name": "Preclinical ultrasound",
+  "fiscal_year": 2026,
+  "purchases": 2,
+  "total_usd": 745686
+ },
+ {
+  "group": "instrument",
+  "name": "Ultramicrotome",
+  "fiscal_year": 2023,
+  "purchases": 2,
+  "total_usd": 135975
+ },
+ {
+  "group": "instrument",
+  "name": "Ultramicrotome",
+  "fiscal_year": 2024,
+  "purchases": 1,
+  "total_usd": 78736
+ },
+ {
+  "group": "instrument",
+  "name": "Ultramicrotome",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Ultramicrotome",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 130556
+ },
+ {
+  "group": "instrument",
+  "name": "Analytical ultracentrifuge",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 566645
+ },
+ {
+  "group": "instrument",
+  "name": "Analytical ultracentrifuge",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Analytical ultracentrifuge",
+  "fiscal_year": 2025,
+  "purchases": 2,
+  "total_usd": 1008451
+ },
+ {
+  "group": "instrument",
+  "name": "Analytical ultracentrifuge",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Circular dichroism spectrometer",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Circular dichroism spectrometer",
+  "fiscal_year": 2024,
+  "purchases": 1,
+  "total_usd": 128790
+ },
+ {
+  "group": "instrument",
+  "name": "Circular dichroism spectrometer",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 249542
+ },
+ {
+  "group": "instrument",
+  "name": "Circular dichroism spectrometer",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 160643
+ },
+ {
+  "group": "instrument",
+  "name": "Laminar flow clean bench",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Laminar flow clean bench",
+  "fiscal_year": 2024,
+  "purchases": 2,
+  "total_usd": 48974
+ },
+ {
+  "group": "instrument",
+  "name": "Laminar flow clean bench",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Laminar flow clean bench",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 176359
+ },
+ {
+  "group": "instrument",
+  "name": "Lithography system",
+  "fiscal_year": 2023,
+  "purchases": 3,
+  "total_usd": 5252911
+ },
+ {
+  "group": "instrument",
+  "name": "Lithography system",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Lithography system",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Lithography system",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Microarray scanner",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Microarray scanner",
+  "fiscal_year": 2024,
+  "purchases": 1,
+  "total_usd": 236569
+ },
+ {
+  "group": "instrument",
+  "name": "Microarray scanner",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 189397
+ },
+ {
+  "group": "instrument",
+  "name": "Microarray scanner",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 171082
+ },
+ {
+  "group": "instrument",
+  "name": "X-ray photoelectron spectrometer",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 684000
+ },
+ {
+  "group": "instrument",
+  "name": "X-ray photoelectron spectrometer",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "X-ray photoelectron spectrometer",
+  "fiscal_year": 2025,
+  "purchases": 2,
+  "total_usd": 2708821
+ },
+ {
+  "group": "instrument",
+  "name": "X-ray photoelectron spectrometer",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "EPR spectrometer",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "EPR spectrometer",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "EPR spectrometer",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "EPR spectrometer",
+  "fiscal_year": 2026,
+  "purchases": 2,
+  "total_usd": 622062
+ },
+ {
+  "group": "instrument",
+  "name": "FIB-SEM",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 3919237
+ },
+ {
+  "group": "instrument",
+  "name": "FIB-SEM",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "FIB-SEM",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 1938546
+ },
+ {
+  "group": "instrument",
+  "name": "FIB-SEM",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Laser microdissection system",
+  "fiscal_year": 2023,
+  "purchases": 2,
+  "total_usd": 550119
+ },
+ {
+  "group": "instrument",
+  "name": "Laser microdissection system",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Laser microdissection system",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Laser microdissection system",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Nanoindenter",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Nanoindenter",
+  "fiscal_year": 2024,
+  "purchases": 1,
+  "total_usd": 151560
+ },
+ {
+  "group": "instrument",
+  "name": "Nanoindenter",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Nanoindenter",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 241045
+ },
+ {
+  "group": "instrument",
+  "name": "Optical tweezers",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 996710
+ },
+ {
+  "group": "instrument",
+  "name": "Optical tweezers",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Optical tweezers",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 756600
+ },
+ {
+  "group": "instrument",
+  "name": "Optical tweezers",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Preclinical MRI scanner",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Preclinical MRI scanner",
+  "fiscal_year": 2024,
+  "purchases": 2,
+  "total_usd": 1562422
+ },
+ {
+  "group": "instrument",
+  "name": "Preclinical MRI scanner",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Preclinical MRI scanner",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Small animal irradiator",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Small animal irradiator",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Small animal irradiator",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 83665
+ },
+ {
+  "group": "instrument",
+  "name": "Small animal irradiator",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 155195
+ },
+ {
+  "group": "instrument",
+  "name": "Automated sample store",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Automated sample store",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Automated sample store",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 51719
+ },
+ {
+  "group": "instrument",
+  "name": "Automated sample store",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Cryo-electron microscope",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 1439925
+ },
+ {
+  "group": "instrument",
+  "name": "Cryo-electron microscope",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Cryo-electron microscope",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Cryo-electron microscope",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Imaging flow cytometer",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 734678
+ },
+ {
+  "group": "instrument",
+  "name": "Imaging flow cytometer",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Imaging flow cytometer",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Imaging flow cytometer",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "In vivo micro-CT scanner",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 280000
+ },
+ {
+  "group": "instrument",
+  "name": "In vivo micro-CT scanner",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "In vivo micro-CT scanner",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "In vivo micro-CT scanner",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Mass photometer",
+  "fiscal_year": 2023,
+  "purchases": 1,
+  "total_usd": 219055
+ },
+ {
+  "group": "instrument",
+  "name": "Mass photometer",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Mass photometer",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Mass photometer",
+  "fiscal_year": 2026,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Preclinical PET or SPECT scanner",
+  "fiscal_year": 2023,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Preclinical PET or SPECT scanner",
+  "fiscal_year": 2024,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Preclinical PET or SPECT scanner",
+  "fiscal_year": 2025,
+  "purchases": 0,
+  "total_usd": 0
+ },
+ {
+  "group": "instrument",
+  "name": "Preclinical PET or SPECT scanner",
+  "fiscal_year": 2026,
+  "purchases": 1,
+  "total_usd": 349500
+ },
+ {
+  "group": "listed company",
+  "name": "Thermo Fisher Scientific",
+  "fiscal_year": 2023,
+  "purchases": 133,
+  "total_usd": 22575209
+ },
+ {
+  "group": "listed company",
+  "name": "Thermo Fisher Scientific",
+  "fiscal_year": 2024,
+  "purchases": 106,
+  "total_usd": 20231104
+ },
+ {
+  "group": "listed company",
+  "name": "Thermo Fisher Scientific",
+  "fiscal_year": 2025,
+  "purchases": 94,
+  "total_usd": 11771949
+ },
+ {
+  "group": "listed company",
+  "name": "Thermo Fisher Scientific",
+  "fiscal_year": 2026,
+  "purchases": 91,
+  "total_usd": 15637441
+ },
+ {
+  "group": "listed company",
+  "name": "Agilent",
+  "fiscal_year": 2023,
+  "purchases": 112,
+  "total_usd": 13737526
+ },
+ {
+  "group": "listed company",
+  "name": "Agilent",
+  "fiscal_year": 2024,
+  "purchases": 78,
+  "total_usd": 9190032
+ },
+ {
+  "group": "listed company",
+  "name": "Agilent",
+  "fiscal_year": 2025,
+  "purchases": 59,
+  "total_usd": 6910811
+ },
+ {
+  "group": "listed company",
+  "name": "Agilent",
+  "fiscal_year": 2026,
+  "purchases": 107,
+  "total_usd": 15760485
+ },
+ {
+  "group": "listed company",
+  "name": "Danaher",
+  "fiscal_year": 2023,
+  "purchases": 123,
+  "total_usd": 18655978
+ },
+ {
+  "group": "listed company",
+  "name": "Danaher",
+  "fiscal_year": 2024,
+  "purchases": 55,
+  "total_usd": 6155264
+ },
+ {
+  "group": "listed company",
+  "name": "Danaher",
+  "fiscal_year": 2025,
+  "purchases": 43,
+  "total_usd": 5258156
+ },
+ {
+  "group": "listed company",
+  "name": "Danaher",
+  "fiscal_year": 2026,
+  "purchases": 67,
+  "total_usd": 15360962
+ },
+ {
+  "group": "listed company",
+  "name": "Bio-Rad",
+  "fiscal_year": 2023,
+  "purchases": 46,
+  "total_usd": 2685440
+ },
+ {
+  "group": "listed company",
+  "name": "Bio-Rad",
+  "fiscal_year": 2024,
+  "purchases": 33,
+  "total_usd": 1588555
+ },
+ {
+  "group": "listed company",
+  "name": "Bio-Rad",
+  "fiscal_year": 2025,
+  "purchases": 28,
+  "total_usd": 1499695
+ },
+ {
+  "group": "listed company",
+  "name": "Bio-Rad",
+  "fiscal_year": 2026,
+  "purchases": 59,
+  "total_usd": 2642683
+ },
+ {
+  "group": "listed company",
+  "name": "Illumina",
+  "fiscal_year": 2023,
+  "purchases": 25,
+  "total_usd": 9732209
+ },
+ {
+  "group": "listed company",
+  "name": "Illumina",
+  "fiscal_year": 2024,
+  "purchases": 21,
+  "total_usd": 4650029
+ },
+ {
+  "group": "listed company",
+  "name": "Illumina",
+  "fiscal_year": 2025,
+  "purchases": 52,
+  "total_usd": 9421029
+ },
+ {
+  "group": "listed company",
+  "name": "Illumina",
+  "fiscal_year": 2026,
+  "purchases": 52,
+  "total_usd": 10990590
+ },
+ {
+  "group": "listed company",
+  "name": "Waters",
+  "fiscal_year": 2023,
+  "purchases": 44,
+  "total_usd": 13901998
+ },
+ {
+  "group": "listed company",
+  "name": "Waters",
+  "fiscal_year": 2024,
+  "purchases": 29,
+  "total_usd": 9177759
+ },
+ {
+  "group": "listed company",
+  "name": "Waters",
+  "fiscal_year": 2025,
+  "purchases": 9,
+  "total_usd": 2325459
+ },
+ {
+  "group": "listed company",
+  "name": "Waters",
+  "fiscal_year": 2026,
+  "purchases": 21,
+  "total_usd": 4706255
+ },
+ {
+  "group": "listed company",
+  "name": "Bruker",
+  "fiscal_year": 2023,
+  "purchases": 19,
+  "total_usd": 7817981
+ },
+ {
+  "group": "listed company",
+  "name": "Bruker",
+  "fiscal_year": 2024,
+  "purchases": 25,
+  "total_usd": 10278860
+ },
+ {
+  "group": "listed company",
+  "name": "Bruker",
+  "fiscal_year": 2025,
+  "purchases": 9,
+  "total_usd": 7766293
+ },
+ {
+  "group": "listed company",
+  "name": "Bruker",
+  "fiscal_year": 2026,
+  "purchases": 14,
+  "total_usd": 4271461
+ },
+ {
+  "group": "listed company",
+  "name": "Qiagen",
+  "fiscal_year": 2023,
+  "purchases": 19,
+  "total_usd": 1128933
+ },
+ {
+  "group": "listed company",
+  "name": "Qiagen",
+  "fiscal_year": 2024,
+  "purchases": 16,
+  "total_usd": 889725
+ },
+ {
+  "group": "listed company",
+  "name": "Qiagen",
+  "fiscal_year": 2025,
+  "purchases": 11,
+  "total_usd": 816235
+ },
+ {
+  "group": "listed company",
+  "name": "Qiagen",
+  "fiscal_year": 2026,
+  "purchases": 5,
+  "total_usd": 216770
+ },
+ {
+  "group": "listed company",
+  "name": "Shimadzu",
+  "fiscal_year": 2023,
+  "purchases": 19,
+  "total_usd": 2641750
+ },
+ {
+  "group": "listed company",
+  "name": "Shimadzu",
+  "fiscal_year": 2024,
+  "purchases": 13,
+  "total_usd": 3185876
+ },
+ {
+  "group": "listed company",
+  "name": "Shimadzu",
+  "fiscal_year": 2025,
+  "purchases": 8,
+  "total_usd": 662127
+ },
+ {
+  "group": "listed company",
+  "name": "Shimadzu",
+  "fiscal_year": 2026,
+  "purchases": 10,
+  "total_usd": 1098879
+ },
+ {
+  "group": "listed company",
+  "name": "Oxford Nanopore",
+  "fiscal_year": 2023,
+  "purchases": 2,
+  "total_usd": 106554
+ },
+ {
+  "group": "listed company",
+  "name": "Oxford Nanopore",
+  "fiscal_year": 2024,
+  "purchases": 17,
+  "total_usd": 1160929
+ },
+ {
+  "group": "listed company",
+  "name": "Oxford Nanopore",
+  "fiscal_year": 2025,
+  "purchases": 12,
+  "total_usd": 620917
+ },
+ {
+  "group": "listed company",
+  "name": "Oxford Nanopore",
+  "fiscal_year": 2026,
+  "purchases": 8,
+  "total_usd": 525600
+ },
+ {
+  "group": "listed company",
+  "name": "PHC Holdings",
+  "fiscal_year": 2023,
+  "purchases": 12,
+  "total_usd": 374913
+ },
+ {
+  "group": "listed company",
+  "name": "PHC Holdings",
+  "fiscal_year": 2024,
+  "purchases": 13,
+  "total_usd": 492675
+ },
+ {
+  "group": "listed company",
+  "name": "PHC Holdings",
+  "fiscal_year": 2025,
+  "purchases": 8,
+  "total_usd": 325451
+ },
+ {
+  "group": "listed company",
+  "name": "PHC Holdings",
+  "fiscal_year": 2026,
+  "purchases": 5,
+  "total_usd": 174520
+ },
+ {
+  "group": "listed company",
+  "name": "Revvity",
+  "fiscal_year": 2023,
+  "purchases": 5,
+  "total_usd": 635340
+ },
+ {
+  "group": "listed company",
+  "name": "Revvity",
+  "fiscal_year": 2024,
+  "purchases": 8,
+  "total_usd": 773791
+ },
+ {
+  "group": "listed company",
+  "name": "Revvity",
+  "fiscal_year": 2025,
+  "purchases": 8,
+  "total_usd": 3016557
+ },
+ {
+  "group": "listed company",
+  "name": "Revvity",
+  "fiscal_year": 2026,
+  "purchases": 12,
+  "total_usd": 2283829
+ },
+ {
+  "group": "listed company",
+  "name": "STERIS",
+  "fiscal_year": 2023,
+  "purchases": 11,
+  "total_usd": 647182
+ },
+ {
+  "group": "listed company",
+  "name": "STERIS",
+  "fiscal_year": 2024,
+  "purchases": 10,
+  "total_usd": 678029
+ },
+ {
+  "group": "listed company",
+  "name": "STERIS",
+  "fiscal_year": 2025,
+  "purchases": 4,
+  "total_usd": 225578
+ },
+ {
+  "group": "listed company",
+  "name": "STERIS",
+  "fiscal_year": 2026,
+  "purchases": 8,
+  "total_usd": 565521
+ },
+ {
+  "group": "listed company",
+  "name": "Merck KGaA",
+  "fiscal_year": 2023,
+  "purchases": 9,
+  "total_usd": 619833
+ },
+ {
+  "group": "listed company",
+  "name": "Merck KGaA",
+  "fiscal_year": 2024,
+  "purchases": 13,
+  "total_usd": 511751
+ },
+ {
+  "group": "listed company",
+  "name": "Merck KGaA",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 225782
+ },
+ {
+  "group": "listed company",
+  "name": "Merck KGaA",
+  "fiscal_year": 2026,
+  "purchases": 5,
+  "total_usd": 176416
+ },
+ {
+  "group": "listed company",
+  "name": "DiaSorin",
+  "fiscal_year": 2023,
+  "purchases": 5,
+  "total_usd": 398410
+ },
+ {
+  "group": "listed company",
+  "name": "DiaSorin",
+  "fiscal_year": 2024,
+  "purchases": 3,
+  "total_usd": 200939
+ },
+ {
+  "group": "listed company",
+  "name": "DiaSorin",
+  "fiscal_year": 2025,
+  "purchases": 9,
+  "total_usd": 1117287
+ },
+ {
+  "group": "listed company",
+  "name": "DiaSorin",
+  "fiscal_year": 2026,
+  "purchases": 12,
+  "total_usd": 1462306
+ },
+ {
+  "group": "listed company",
+  "name": "Nikon",
+  "fiscal_year": 2023,
+  "purchases": 11,
+  "total_usd": 2052694
+ },
+ {
+  "group": "listed company",
+  "name": "Nikon",
+  "fiscal_year": 2024,
+  "purchases": 4,
+  "total_usd": 322211
+ },
+ {
+  "group": "listed company",
+  "name": "Nikon",
+  "fiscal_year": 2025,
+  "purchases": 5,
+  "total_usd": 406823
+ },
+ {
+  "group": "listed company",
+  "name": "Nikon",
+  "fiscal_year": 2026,
+  "purchases": 8,
+  "total_usd": 6157749
+ },
+ {
+  "group": "listed company",
+  "name": "Sartorius",
+  "fiscal_year": 2023,
+  "purchases": 7,
+  "total_usd": 1313458
+ },
+ {
+  "group": "listed company",
+  "name": "Sartorius",
+  "fiscal_year": 2024,
+  "purchases": 8,
+  "total_usd": 2357351
+ },
+ {
+  "group": "listed company",
+  "name": "Sartorius",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 836243
+ },
+ {
+  "group": "listed company",
+  "name": "Sartorius",
+  "fiscal_year": 2026,
+  "purchases": 9,
+  "total_usd": 1820985
+ },
+ {
+  "group": "listed company",
+  "name": "10x Genomics",
+  "fiscal_year": 2023,
+  "purchases": 12,
+  "total_usd": 1264965
+ },
+ {
+  "group": "listed company",
+  "name": "10x Genomics",
+  "fiscal_year": 2024,
+  "purchases": 5,
+  "total_usd": 587842
+ },
+ {
+  "group": "listed company",
+  "name": "10x Genomics",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 86160
+ },
+ {
+  "group": "listed company",
+  "name": "10x Genomics",
+  "fiscal_year": 2026,
+  "purchases": 7,
+  "total_usd": 1507065
+ },
+ {
+  "group": "listed company",
+  "name": "Keyence",
+  "fiscal_year": 2023,
+  "purchases": 6,
+  "total_usd": 771582
+ },
+ {
+  "group": "listed company",
+  "name": "Keyence",
+  "fiscal_year": 2024,
+  "purchases": 7,
+  "total_usd": 777948
+ },
+ {
+  "group": "listed company",
+  "name": "Keyence",
+  "fiscal_year": 2025,
+  "purchases": 3,
+  "total_usd": 404906
+ },
+ {
+  "group": "listed company",
+  "name": "Keyence",
+  "fiscal_year": 2026,
+  "purchases": 4,
+  "total_usd": 429989
+ }
+]

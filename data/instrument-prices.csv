@@ -11,7 +11,7 @@ Confocal microscope,Light microscopes,Nikon AX R,price of a new one,United State
 Confocal microscope,Light microscopes,Zeiss LSM 900,price of a new one,United States,USD,5,212218,319547,333049,183257,418497,2026-12-23,https://labweave.co/labs/instruments/zeiss-lsm-900
 Confocal microscope,Light microscopes,Zeiss LSM 900,"service contract, per year",United States,USD,9,14073,16954,17997,13108,19336,2026-12-23,https://labweave.co/labs/instruments/zeiss-lsm-900
 Spinning disk confocal,Light microscopes,,price of a new one,United States,USD,11,278070,596978,690658,225934,749857,2026-12-23,https://labweave.co/labs/instruments/spinning-disk-confocal
-Spinning disk confocal,Light microscopes,,price of a new one,Europe,EUR,29,337265,450000,558601,215299,790593,2026-12-23,https://labweave.co/labs/instruments/spinning-disk-confocal
+Spinning disk confocal,Light microscopes,,price of a new one,Europe,EUR,28,344566,460326,564968,215299,790593,2026-12-23,https://labweave.co/labs/instruments/spinning-disk-confocal
 Spinning disk confocal,Light microscopes,,"service contract, per year",United States,USD,27,22000,27000,30000,8259,66000,2026-12-23,https://labweave.co/labs/instruments/spinning-disk-confocal
 Two-photon microscope,Light microscopes,,price of a new one,United States,USD,15,274874,469333,658009,130350,1499969,2026-12-23,https://labweave.co/labs/instruments/multiphoton-microscope
 Two-photon microscope,Light microscopes,,price of a new one,Europe,EUR,17,334157,550000,903101,200146,1470493,2026-12-23,https://labweave.co/labs/instruments/multiphoton-microscope
@@ -66,7 +66,7 @@ Transmission electron microscope,Electron microscopes,,price of a new one,United
 Transmission electron microscope,Electron microscopes,,price of a new one,Europe,EUR,50,450420,722901,1750829,221000,4811248,2026-12-23,https://labweave.co/labs/instruments/transmission-electron-microscope
 Transmission electron microscope,Electron microscopes,,"service contract, per year",United States,USD,62,31357,37894,60454,13822,158704,2026-12-23,https://labweave.co/labs/instruments/transmission-electron-microscope
 Scanning electron microscope,Electron microscopes,,price of a new one,United States,USD,85,175900,284515,515925,50750,1086089,2026-12-23,https://labweave.co/labs/instruments/scanning-electron-microscope
-Scanning electron microscope,Electron microscopes,,price of a new one,Europe,EUR,131,211858,380000,550550,69500,1268263,2026-12-23,https://labweave.co/labs/instruments/scanning-electron-microscope
+Scanning electron microscope,Electron microscopes,,price of a new one,Europe,EUR,130,210656,383995,550825,69500,1268263,2026-12-23,https://labweave.co/labs/instruments/scanning-electron-microscope
 Scanning electron microscope,Electron microscopes,,"service contract, per year",United States,USD,156,17012,24109,34943,6879,75959,2026-12-23,https://labweave.co/labs/instruments/scanning-electron-microscope
 Scanning electron microscope,Electron microscopes,Phenom,price of a new one,United States,USD,10,153358,178565,197833,85588,239624,2026-12-23,https://labweave.co/labs/instruments/phenom
 Scanning electron microscope,Electron microscopes,Phenom,"service contract, per year",United States,USD,5,6977,8988,8988,6879,20584,2026-12-23,https://labweave.co/labs/instruments/phenom
@@ -262,15 +262,13 @@ Isotope ratio mass spectrometer,Mass spectrometers and chromatographs,,"service 
 Isotope ratio mass spectrometer,Mass spectrometers and chromatographs,Thermo Delta,price of a new one,United States,USD,9,178390,197000,285383,150014,500227,2026-12-23,https://labweave.co/labs/instruments/thermo-delta
 Isotope ratio mass spectrometer,Mass spectrometers and chromatographs,Thermo Delta,"service contract, per year",United States,USD,6,23756,28834,35179,14771,39067,2026-12-23,https://labweave.co/labs/instruments/thermo-delta
 Elemental analyzer,Mass spectrometers and chromatographs,,price of a new one,United States,USD,82,53239,73601,86551,30697,173973,2026-12-23,https://labweave.co/labs/instruments/elemental-analyzer
-Elemental analyzer,Mass spectrometers and chromatographs,,price of a new one,Europe,EUR,18,60625,79093,100244,40311,179979,2026-12-23,https://labweave.co/labs/instruments/elemental-analyzer
+Elemental analyzer,Mass spectrometers and chromatographs,,price of a new one,Europe,EUR,17,59995,80510,100343,40311,179979,2026-12-23,https://labweave.co/labs/instruments/elemental-analyzer
 Elemental analyzer,Mass spectrometers and chromatographs,,"service contract, per year",United States,USD,6,16719,17720,20428,9520,21617,2026-12-23,https://labweave.co/labs/instruments/elemental-analyzer
 Elemental analyzer,Mass spectrometers and chromatographs,Elementar vario,price of a new one,United States,USD,9,75105,78000,83351,60852,153751,2026-12-23,https://labweave.co/labs/instruments/elementar-vario
 Elemental analyzer,Mass spectrometers and chromatographs,LECO CN,price of a new one,United States,USD,9,49199,60790,92449,43918,121594,2026-12-23,https://labweave.co/labs/instruments/leco-cn
-HPLC system,Mass spectrometers and chromatographs,,price of a new one,United States,USD,341,55798,72658,97201,20256,217438,2026-12-23,https://labweave.co/labs/instruments/hplc-system
-HPLC system,Mass spectrometers and chromatographs,,price of a new one,Europe,EUR,96,52510,69248,103463,29177,339472,2026-12-23,https://labweave.co/labs/instruments/hplc-system
-HPLC system,Mass spectrometers and chromatographs,,"service contract, per year",United States,USD,107,6319,10505,15063,2605,72643,2026-12-23,https://labweave.co/labs/instruments/hplc-system
-HPLC system,Mass spectrometers and chromatographs,Cytiva AKTA,price of a new one,United States,USD,98,44098,68077,87779,20256,206933,2026-12-23,https://labweave.co/labs/instruments/cytiva-akta
-HPLC system,Mass spectrometers and chromatographs,Cytiva AKTA,"service contract, per year",United States,USD,25,6143,10360,14700,4676,21766,2026-12-23,https://labweave.co/labs/instruments/cytiva-akta
+HPLC system,Mass spectrometers and chromatographs,,price of a new one,United States,USD,227,57794,77352,100347,20632,217438,2026-12-23,https://labweave.co/labs/instruments/hplc-system
+HPLC system,Mass spectrometers and chromatographs,,price of a new one,Europe,EUR,88,52394,69248,106532,29177,339472,2026-12-23,https://labweave.co/labs/instruments/hplc-system
+HPLC system,Mass spectrometers and chromatographs,,"service contract, per year",United States,USD,82,6455,10520,15103,2605,72643,2026-12-23,https://labweave.co/labs/instruments/hplc-system
 HPLC system,Mass spectrometers and chromatographs,Waters ACQUITY,price of a new one,United States,USD,26,66390,87336,107745,42143,186248,2026-12-23,https://labweave.co/labs/instruments/waters-acquity
 HPLC system,Mass spectrometers and chromatographs,Waters ACQUITY,"service contract, per year",United States,USD,16,8548,12779,18034,3125,40559,2026-12-23,https://labweave.co/labs/instruments/waters-acquity
 HPLC system,Mass spectrometers and chromatographs,Thermo Vanquish,price of a new one,United States,USD,16,53210,70192,101566,35494,154920,2026-12-23,https://labweave.co/labs/instruments/thermo-vanquish
@@ -319,17 +317,17 @@ Atomic force microscope,Surface and materials analysis,,price of a new one,Unite
 Atomic force microscope,Surface and materials analysis,,price of a new one,Europe,EUR,40,237952,299222,492635,112003,900000,2026-12-23,https://labweave.co/labs/instruments/atomic-force-microscope
 Atomic force microscope,Surface and materials analysis,,"service contract, per year",United States,USD,10,11189,16223,19481,3531,21100,2026-12-23,https://labweave.co/labs/instruments/atomic-force-microscope
 Raman microscope,Surface and materials analysis,,price of a new one,United States,USD,23,154293,220234,366771,67426,645777,2026-12-23,https://labweave.co/labs/instruments/raman-microscope
-Raman microscope,Surface and materials analysis,,price of a new one,Europe,EUR,36,208029,254918,346772,91569,671884,2026-12-23,https://labweave.co/labs/instruments/raman-microscope
+Raman microscope,Surface and materials analysis,,price of a new one,Europe,EUR,34,210087,254918,345164,91569,671884,2026-12-23,https://labweave.co/labs/instruments/raman-microscope
 Raman microscope,Surface and materials analysis,,"service contract, per year",United States,USD,12,12500,14398,22249,11800,30720,2026-12-23,https://labweave.co/labs/instruments/raman-microscope
 FTIR spectrometer,Surface and materials analysis,,price of a new one,United States,USD,102,38152,64888,99087,20564,329193,2026-12-23,https://labweave.co/labs/instruments/ftir-spectrometer
-FTIR spectrometer,Surface and materials analysis,,price of a new one,Europe,EUR,51,87337,137917,241144,33400,730660,2026-12-23,https://labweave.co/labs/instruments/ftir-spectrometer
+FTIR spectrometer,Surface and materials analysis,,price of a new one,Europe,EUR,50,86005,138428,243551,33400,730660,2026-12-23,https://labweave.co/labs/instruments/ftir-spectrometer
 FTIR spectrometer,Surface and materials analysis,,"service contract, per year",United States,USD,30,12118,16467,22349,3038,114305,2026-12-23,https://labweave.co/labs/instruments/ftir-spectrometer
 FTIR spectrometer,Surface and materials analysis,Nicolet iS50,price of a new one,United States,USD,28,37136,59429,88294,21152,134932,2026-12-23,https://labweave.co/labs/instruments/nicolet-is50
 FTIR spectrometer,Surface and materials analysis,Nicolet iS50,"service contract, per year",United States,USD,5,12360,12720,12810,3787,23982,2026-12-23,https://labweave.co/labs/instruments/nicolet-is50
 FTIR spectrometer,Surface and materials analysis,Bruker ALPHA II,price of a new one,United States,USD,8,23754,24070,26578,23735,37660,2026-12-23,https://labweave.co/labs/instruments/bruker-alpha-ii
 FTIR spectrometer,Surface and materials analysis,Bruker INVENIO,price of a new one,United States,USD,6,97508,112771,141023,62198,173422,2026-12-23,https://labweave.co/labs/instruments/bruker-invenio
 X-ray fluorescence spectrometer,Surface and materials analysis,,price of a new one,United States,USD,40,81070,171585,288238,39720,448595,2026-12-23,https://labweave.co/labs/instruments/x-ray-fluorescence-spectrometer
-X-ray fluorescence spectrometer,Surface and materials analysis,,price of a new one,Europe,EUR,33,122570,221000,345411,32331,900000,2026-12-23,https://labweave.co/labs/instruments/x-ray-fluorescence-spectrometer
+X-ray fluorescence spectrometer,Surface and materials analysis,,price of a new one,Europe,EUR,32,121521,233000,351219,32331,900000,2026-12-23,https://labweave.co/labs/instruments/x-ray-fluorescence-spectrometer
 X-ray fluorescence spectrometer,Surface and materials analysis,,"service contract, per year",United States,USD,20,13756,16343,22582,4159,38700,2026-12-23,https://labweave.co/labs/instruments/x-ray-fluorescence-spectrometer
 UV-Vis spectrophotometer,Surface and materials analysis,,price of a new one,United States,USD,45,22312,30444,59629,16986,172556,2026-12-23,https://labweave.co/labs/instruments/uv-vis-spectrophotometer
 UV-Vis spectrophotometer,Surface and materials analysis,,price of a new one,Europe,EUR,12,24113,28498,45113,20581,147077,2026-12-23,https://labweave.co/labs/instruments/uv-vis-spectrophotometer
@@ -496,8 +494,11 @@ Gas chromatograph,Chemistry and sample preparation,,"service contract, per year"
 Ion chromatograph,Chemistry and sample preparation,,price of a new one,United States,USD,78,56795,89345,104953,20804,198795,2026-12-23,https://labweave.co/labs/instruments/ion-chromatograph
 Ion chromatograph,Chemistry and sample preparation,,price of a new one,Europe,EUR,15,80928,133296,191418,27940,308847,2026-12-23,https://labweave.co/labs/instruments/ion-chromatograph
 Ion chromatograph,Chemistry and sample preparation,,"service contract, per year",United States,USD,42,9894,12811,19418,3711,37668,2026-12-23,https://labweave.co/labs/instruments/ion-chromatograph
-Protein purification system,Chemistry and sample preparation,,price of a new one,United States,USD,32,37082,50211,83500,23105,442611,2026-12-23,https://labweave.co/labs/instruments/fplc-system
-Protein purification system,Chemistry and sample preparation,,"service contract, per year",United States,USD,13,5583,6852,13931,3557,18543,2026-12-23,https://labweave.co/labs/instruments/fplc-system
+Protein purification system,Chemistry and sample preparation,,price of a new one,United States,USD,146,42612,67381,85608,20256,442611,2026-12-23,https://labweave.co/labs/instruments/fplc-system
+Protein purification system,Chemistry and sample preparation,,price of a new one,Europe,EUR,9,61980,82374,102646,43821,149773,2026-12-23,https://labweave.co/labs/instruments/fplc-system
+Protein purification system,Chemistry and sample preparation,,"service contract, per year",United States,USD,38,5882,8055,14508,3557,21766,2026-12-23,https://labweave.co/labs/instruments/fplc-system
+Protein purification system,Chemistry and sample preparation,Cytiva AKTA,price of a new one,United States,USD,98,44098,68077,87779,20256,206933,2026-12-23,https://labweave.co/labs/instruments/cytiva-akta
+Protein purification system,Chemistry and sample preparation,Cytiva AKTA,"service contract, per year",United States,USD,25,6143,10360,14700,4676,21766,2026-12-23,https://labweave.co/labs/instruments/cytiva-akta
 Flash and preparative chromatography system,Chemistry and sample preparation,,price of a new one,United States,USD,26,32190,37398,74512,25889,315293,2026-12-23,https://labweave.co/labs/instruments/flash-chromatography-system
 Flash and preparative chromatography system,Chemistry and sample preparation,,price of a new one,Europe,EUR,8,34604,51913,67579,20319,115754,2026-12-23,https://labweave.co/labs/instruments/flash-chromatography-system
 Atomic absorption spectrometer,Chemistry and sample preparation,,price of a new one,United States,USD,15,39206,46342,52836,24992,72252,2026-12-23,https://labweave.co/labs/instruments/atomic-absorption-spectrometer

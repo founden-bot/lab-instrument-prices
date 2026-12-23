@@ -1,6 +1,6 @@
 by,name,open_calls,one_offer,two_or_three_offers,four_offers_or_more,no_open_call,labweave_page
 instrument,Confocal microscope,71,49,15,7,28,https://labweave.co/labs/instruments/confocal-microscope
-instrument,Spinning disk confocal,21,10,8,3,5,https://labweave.co/labs/instruments/spinning-disk-confocal
+instrument,Spinning disk confocal,20,10,7,3,5,https://labweave.co/labs/instruments/spinning-disk-confocal
 instrument,Two-photon microscope,10,8,2,0,6,https://labweave.co/labs/instruments/multiphoton-microscope
 instrument,Super-resolution microscope,16,11,5,0,10,https://labweave.co/labs/instruments/super-resolution-microscope
 instrument,Light sheet microscope,12,12,0,0,4,https://labweave.co/labs/instruments/light-sheet-microscope
@@ -8,7 +8,7 @@ instrument,Slide scanner,12,7,4,1,2,https://labweave.co/labs/instruments/slide-s
 instrument,Fluorescence microscope,29,21,7,1,4,https://labweave.co/labs/instruments/fluorescence-microscope
 instrument,High-content imager,11,7,4,0,0,https://labweave.co/labs/instruments/high-content-imager
 instrument,Transmission electron microscope,43,29,13,1,3,https://labweave.co/labs/instruments/transmission-electron-microscope
-instrument,Scanning electron microscope,109,63,33,13,10,https://labweave.co/labs/instruments/scanning-electron-microscope
+instrument,Scanning electron microscope,109,63,33,13,9,https://labweave.co/labs/instruments/scanning-electron-microscope
 instrument,FIB-SEM,26,12,14,0,9,https://labweave.co/labs/instruments/fib-sem
 instrument,Flow cytometer,46,24,18,4,11,https://labweave.co/labs/instruments/flow-cytometer
 instrument,Cell sorter,40,32,6,2,10,https://labweave.co/labs/instruments/cell-sorter
@@ -24,31 +24,31 @@ instrument,GC-MS system,110,66,33,11,8,https://labweave.co/labs/instruments/gc-m
 instrument,ICP-MS system,73,39,30,4,7,https://labweave.co/labs/instruments/icp-ms
 instrument,ICP-OES system,10,7,3,0,0,https://labweave.co/labs/instruments/icp-oes
 instrument,Isotope ratio mass spectrometer,18,9,9,0,4,https://labweave.co/labs/instruments/isotope-ratio-mass-spectrometer
-instrument,Elemental analyzer,15,12,3,0,0,https://labweave.co/labs/instruments/elemental-analyzer
-instrument,HPLC system,91,69,17,5,1,https://labweave.co/labs/instruments/hplc-system
+instrument,Elemental analyzer,14,11,3,0,0,https://labweave.co/labs/instruments/elemental-analyzer
+instrument,HPLC system,83,61,17,5,1,https://labweave.co/labs/instruments/hplc-system
 instrument,NMR spectrometer,18,11,6,1,1,https://labweave.co/labs/instruments/nmr-spectrometer
 instrument,X-ray diffractometer,17,10,6,1,4,https://labweave.co/labs/instruments/x-ray-diffractometer
 instrument,Particle size analyzer,11,3,6,2,0,https://labweave.co/labs/instruments/particle-size-analyzer
 instrument,X-ray photoelectron spectrometer,16,10,5,1,1,https://labweave.co/labs/instruments/xps-instrument
 instrument,Atomic force microscope,30,24,6,0,9,https://labweave.co/labs/instruments/atomic-force-microscope
-instrument,Raman microscope,32,17,13,2,0,https://labweave.co/labs/instruments/raman-microscope
-instrument,FTIR spectrometer,47,38,7,2,3,https://labweave.co/labs/instruments/ftir-spectrometer
-instrument,X-ray fluorescence spectrometer,29,16,12,1,2,https://labweave.co/labs/instruments/x-ray-fluorescence-spectrometer
+instrument,Raman microscope,30,16,12,2,0,https://labweave.co/labs/instruments/raman-microscope
+instrument,FTIR spectrometer,46,37,7,2,3,https://labweave.co/labs/instruments/ftir-spectrometer
+instrument,X-ray fluorescence spectrometer,29,16,12,1,1,https://labweave.co/labs/instruments/x-ray-fluorescence-spectrometer
 instrument,UV-Vis spectrophotometer,11,7,4,0,0,https://labweave.co/labs/instruments/uv-vis-spectrophotometer
 instrument,Spectrofluorometer,10,8,1,1,2,https://labweave.co/labs/instruments/spectrofluorometer
 instrument,"Thermal analyzer (DSC, TGA)",21,13,8,0,0,https://labweave.co/labs/instruments/thermal-analyzer
 instrument,Liquid handling robot,13,7,6,0,6,https://labweave.co/labs/instruments/liquid-handling-robot
 instrument,Plate reader,17,14,3,0,0,https://labweave.co/labs/instruments/plate-reader
-country,Czechia,302,236,62,4,0,
-country,Poland,228,197,31,0,3,
+country,Czechia,293,227,62,4,0,
+country,Poland,226,195,31,0,3,
 country,Spain,148,110,35,3,33,
-country,Germany,122,84,35,3,92,
+country,Germany,122,84,35,3,90,
 country,France,100,26,51,23,20,
 country,Italy,86,55,29,2,9,
 country,Ireland,51,18,23,10,0,
 country,Austria,43,28,11,4,21,
 country,Sweden,40,26,10,4,2,
-country,Switzerland,39,8,23,8,0,
+country,Switzerland,38,8,22,8,0,
 country,Belgium,34,18,11,5,7,
 country,Hungary,33,9,20,4,0,
 country,Romania,32,25,7,0,0,
@@ -56,8 +56,8 @@ country,Estonia,24,17,6,1,3,
 country,Norway,24,5,12,7,1,
 country,Portugal,21,13,5,3,2,
 country,Lithuania,18,11,6,1,0,
-country,Slovenia,17,13,4,0,0,
 country,Greece,17,13,3,1,0,
+country,Slovenia,16,13,3,0,0,
 country,Netherlands,12,5,7,0,28,
 country,Finland,12,6,5,1,5,
 country,Latvia,12,5,6,1,1,

@@ -2,12 +2,13 @@
 
 Makers of lab instruments rarely print a price. Public buyers have to publish what they paid. This dataset puts those purchases side by side: confocal microscopes, sequencers, mass spectrometers, freezers, centrifuges, autoclaves and more, by kind and by model.
 
-**Records read: 2026-12-23** · 10,302 purchases · 112 kinds of instrument · 173 models
+**Records read: 2026-12-23** · 10,295 purchases · 112 kinds of instrument · 173 models
 
 | File | What it holds |
 |---|---|
 | [`data/instrument-prices.csv`](data/instrument-prices.csv) / [`json`](data/instrument-prices.json) | One row per instrument or model, region and kind of record: number of records, lowest, lower quarter, middle, upper quarter and highest price |
 | [`data/instrument-offers.csv`](data/instrument-offers.csv) / [`json`](data/instrument-offers.json) | How many offers European public buyers got, by kind of instrument and by country: open calls with one offer, two or three, four or more, and purchases without an open call |
+| [`data/federal-spending.csv`](data/federal-spending.csv) / [`json`](data/federal-spending.json) | What US federal agencies bought each fiscal year: purchases and dollars in total, by quarter, by agency, by kind of instrument and by the listed company that made them |
 
 ## The middle price of each kind of instrument
 
@@ -18,7 +19,7 @@ The number of records is in brackets. An empty cell means fewer than 5. US price
 | Instrument | United States | Europe | Service contract, a year (US) |
 |---|---|---|---|
 | [Confocal microscope](https://labweave.co/labs/instruments/confocal-microscope) | $531,000 (74) | €445,000 (106) | $24,000 (188) |
-| [Spinning disk confocal](https://labweave.co/labs/instruments/spinning-disk-confocal) | $597,000 (11) | €450,000 (29) | $27,000 (27) |
+| [Spinning disk confocal](https://labweave.co/labs/instruments/spinning-disk-confocal) | $597,000 (11) | €460,000 (28) | $27,000 (27) |
 | [Two-photon microscope](https://labweave.co/labs/instruments/multiphoton-microscope) | $469,000 (15) | €550,000 (17) | $27,000 (15) |
 | [Super-resolution microscope](https://labweave.co/labs/instruments/super-resolution-microscope) | $534,000 (14) | €557,000 (30) | $20,000 (17) |
 | [Light sheet microscope](https://labweave.co/labs/instruments/light-sheet-microscope) | $424,000 (10) | €444,000 (19) | $34,500 (13) |
@@ -34,7 +35,7 @@ The number of records is in brackets. An empty cell means fewer than 5. US price
 |---|---|---|---|
 | [Cryo-electron microscope](https://labweave.co/labs/instruments/cryo-electron-microscope) |  | €2,400,000 (7) | $197,000 (21) |
 | [Transmission electron microscope](https://labweave.co/labs/instruments/transmission-electron-microscope) | $622,000 (13) | €723,000 (50) | $37,900 (62) |
-| [Scanning electron microscope](https://labweave.co/labs/instruments/scanning-electron-microscope) | $285,000 (85) | €380,000 (131) | $24,100 (156) |
+| [Scanning electron microscope](https://labweave.co/labs/instruments/scanning-electron-microscope) | $285,000 (85) | €384,000 (130) | $24,100 (156) |
 | [FIB-SEM](https://labweave.co/labs/instruments/fib-sem) |  | €1,260,000 (36) | $82,500 (24) |
 | [Ultramicrotome](https://labweave.co/labs/instruments/ultramicrotome) | $66,200 (13) |  |  |
 | [Plunge freezer](https://labweave.co/labs/instruments/plunge-freezer) | $62,200 (13) |  |  |
@@ -74,8 +75,8 @@ The number of records is in brackets. An empty cell means fewer than 5. US price
 | [ICP-MS system](https://labweave.co/labs/instruments/icp-ms) | $246,000 (73) | €256,000 (82) | $19,500 (101) |
 | [ICP-OES system](https://labweave.co/labs/instruments/icp-oes) | $100,000 (65) | €87,200 (12) | $12,700 (54) |
 | [Isotope ratio mass spectrometer](https://labweave.co/labs/instruments/isotope-ratio-mass-spectrometer) | $198,000 (16) | €338,000 (24) | $21,700 (12) |
-| [Elemental analyzer](https://labweave.co/labs/instruments/elemental-analyzer) | $73,600 (82) | €79,100 (18) | $17,700 (6) |
-| [HPLC system](https://labweave.co/labs/instruments/hplc-system) | $72,700 (341) | €69,200 (96) | $10,500 (107) |
+| [Elemental analyzer](https://labweave.co/labs/instruments/elemental-analyzer) | $73,600 (82) | €80,500 (17) | $17,700 (6) |
+| [HPLC system](https://labweave.co/labs/instruments/hplc-system) | $77,400 (227) | €69,200 (88) | $10,500 (82) |
 
 ### NMR, X-ray and biophysics
 
@@ -97,9 +98,9 @@ The number of records is in brackets. An empty cell means fewer than 5. US price
 |---|---|---|---|
 | [X-ray photoelectron spectrometer](https://labweave.co/labs/instruments/xps-instrument) | $879,000 (6) | €662,000 (19) | $41,500 (13) |
 | [Atomic force microscope](https://labweave.co/labs/instruments/atomic-force-microscope) | $312,000 (15) | €299,000 (40) | $16,200 (10) |
-| [Raman microscope](https://labweave.co/labs/instruments/raman-microscope) | $220,000 (23) | €255,000 (36) | $14,400 (12) |
-| [FTIR spectrometer](https://labweave.co/labs/instruments/ftir-spectrometer) | $64,900 (102) | €138,000 (51) | $16,500 (30) |
-| [X-ray fluorescence spectrometer](https://labweave.co/labs/instruments/x-ray-fluorescence-spectrometer) | $172,000 (40) | €221,000 (33) | $16,300 (20) |
+| [Raman microscope](https://labweave.co/labs/instruments/raman-microscope) | $220,000 (23) | €255,000 (34) | $14,400 (12) |
+| [FTIR spectrometer](https://labweave.co/labs/instruments/ftir-spectrometer) | $64,900 (102) | €138,000 (50) | $16,500 (30) |
+| [X-ray fluorescence spectrometer](https://labweave.co/labs/instruments/x-ray-fluorescence-spectrometer) | $172,000 (40) | €233,000 (32) | $16,300 (20) |
 | [UV-Vis spectrophotometer](https://labweave.co/labs/instruments/uv-vis-spectrophotometer) | $30,400 (45) | €28,500 (12) |  |
 | [Spectrofluorometer](https://labweave.co/labs/instruments/spectrofluorometer) | $50,000 (19) | €77,300 (14) |  |
 | [Thermal analyzer (DSC, TGA)](https://labweave.co/labs/instruments/thermal-analyzer) | $84,000 (75) | €141,000 (21) | $18,500 (14) |
@@ -169,7 +170,7 @@ The number of records is in brackets. An empty cell means fewer than 5. US price
 |---|---|---|---|
 | [Gas chromatograph](https://labweave.co/labs/instruments/gas-chromatograph) | $55,100 (165) | €81,800 (36) | $13,200 (21) |
 | [Ion chromatograph](https://labweave.co/labs/instruments/ion-chromatograph) | $89,300 (78) | €133,000 (15) | $12,800 (42) |
-| [Protein purification system](https://labweave.co/labs/instruments/fplc-system) | $50,200 (32) |  | $6,850 (13) |
+| [Protein purification system](https://labweave.co/labs/instruments/fplc-system) | $67,400 (146) | €82,400 (9) | $8,060 (38) |
 | [Flash and preparative chromatography system](https://labweave.co/labs/instruments/flash-chromatography-system) | $37,400 (26) | €51,900 (8) |  |
 | [Atomic absorption spectrometer](https://labweave.co/labs/instruments/atomic-absorption-spectrometer) | $46,300 (15) |  |  |
 | [Mercury analyzer](https://labweave.co/labs/instruments/mercury-analyzer) | $44,400 (50) |  |  |
@@ -232,13 +233,13 @@ The number of records is in brackets. An empty cell means fewer than 5. US price
 
 ## How many companies bid
 
-Of 1,455 open calls for lab instruments in Europe that led to a purchase, **945 got a single offer (65%)**. Another 251 instruments were bought without an open call. A call that nobody answered has no award, so it is not counted. [What this means for sellers and buyers](https://labweave.co/blog/sell-lab-equipment-to-universities).
+Of 1,442 open calls for lab instruments in Europe that led to a purchase, **934 got a single offer (65%)**. Another 249 instruments were bought without an open call. A call that nobody answered has no award, so it is not counted. [What this means for sellers and buyers](https://labweave.co/blog/sell-lab-equipment-to-universities).
 
 | Country | Open calls | Got one offer |
 |---|---|---|
-| Poland | 228 | 86% |
-| Czechia | 302 | 78% |
+| Poland | 226 | 86% |
 | Romania | 32 | 78% |
+| Czechia | 293 | 77% |
 | Spain | 148 | 74% |
 | Germany | 122 | 69% |
 | Austria | 43 | 65% |
@@ -248,7 +249,21 @@ Of 1,455 open calls for lab instruments in Europe that led to a purchase, **945 
 | Ireland | 51 | 35% |
 | Hungary | 33 | 27% |
 | France | 100 | 26% |
-| Switzerland | 39 | 21% |
+| Switzerland | 38 | 21% |
+
+## What US federal agencies spend
+
+| Fiscal year | Purchases | Dollars |
+|---|---|---|
+| 2020 | 1,216 | 144 million |
+| 2021 | 1,210 | 152 million |
+| 2022 | 1,098 | 122 million |
+| 2023 | 1,121 | 161 million |
+| 2024 | 956 | 133 million |
+| 2025 | 673 | 87 million |
+| 2026 | 916 | 139 million |
+
+A fiscal year runs from October to September. The file also has each agency, kind of instrument and listed company. [The same numbers with the names behind them](https://labweave.co/labs/instruments/federal-spending).
 
 ## How it was made
 
@@ -264,6 +279,7 @@ Of 1,455 open calls for lab instruments in Europe that led to a purchase, **945 
 
 - **You have a quote:** open your instrument on [Labweave](https://labweave.co/labs/instruments), type the amount and see how many buyers paid less. Every purchase leads to its official record.
 - **You write a budget or a grant:** [what lab equipment costs](https://labweave.co/blog/lab-equipment-cost) explains what moves the price, and what the years after the purchase cost. [The price list for everyday equipment](https://labweave.co/blog/lab-equipment-price-list) adds up a first cell culture lab.
+- **You sell or follow this market:** the site also reads who made each instrument. [Market shares by maker](https://labweave.co/labs/instruments/market) are there for each kind with enough purchases, and [this guide](https://labweave.co/blog/lab-instrument-market-share) says what stands out.
 - **You may not need to own one:** each page lists the labs that have the instrument and take outside work.
 
 A number that looks wrong is worth an issue here.

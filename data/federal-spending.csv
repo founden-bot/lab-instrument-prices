@@ -1,0 +1,820 @@
+group,name,fiscal_year,purchases,total_usd
+all,All federal agencies,2020,1216,144199959
+all,All federal agencies,2021,1210,152113512
+all,All federal agencies,2022,1098,122175328
+all,All federal agencies,2023,1121,160863826
+all,All federal agencies,2024,956,133433176
+all,All federal agencies,2025,673,86514724
+all,All federal agencies,2026,916,139058565
+quarter,October to December,2023,48,3488897
+quarter,October to December,2024,80,18628127
+quarter,October to December,2025,80,10545788
+quarter,October to December,2026,18,2456189
+quarter,January to March,2023,113,17220971
+quarter,January to March,2024,126,13329454
+quarter,January to March,2025,72,7141691
+quarter,January to March,2026,79,9304760
+quarter,April to June,2023,258,36071303
+quarter,April to June,2024,170,21299812
+quarter,April to June,2025,113,15919084
+quarter,April to June,2026,198,27372861
+quarter,July to September,2023,702,104082655
+quarter,July to September,2024,580,80175783
+quarter,July to September,2025,408,52908161
+quarter,July to September,2026,621,99924755
+agency,National Institutes of Health,2023,257,41167360
+agency,National Institutes of Health,2024,191,35714394
+agency,National Institutes of Health,2025,95,18171489
+agency,National Institutes of Health,2026,111,24528097
+agency,Agricultural Research Service,2023,191,14852214
+agency,Agricultural Research Service,2024,181,12925205
+agency,Agricultural Research Service,2025,94,8312830
+agency,Agricultural Research Service,2026,125,9797152
+agency,Defense Logistics Agency,2023,80,5974140
+agency,Defense Logistics Agency,2024,77,6079958
+agency,Defense Logistics Agency,2025,161,18345316
+agency,Defense Logistics Agency,2026,241,32420032
+agency,Department of Veterans Affairs,2023,115,15485360
+agency,Department of Veterans Affairs,2024,60,6255184
+agency,Department of Veterans Affairs,2025,47,4064858
+agency,Department of Veterans Affairs,2026,46,6118850
+agency,Food and Drug Administration,2023,86,17216123
+agency,Food and Drug Administration,2024,61,9333032
+agency,Food and Drug Administration,2025,20,3146815
+agency,Food and Drug Administration,2026,74,13515213
+agency,Environmental Protection Agency,2023,62,7702559
+agency,Environmental Protection Agency,2024,62,7067212
+agency,Environmental Protection Agency,2025,35,3650062
+agency,Environmental Protection Agency,2026,48,7669689
+agency,Department of the Navy,2023,27,6582965
+agency,Department of the Navy,2024,50,7575142
+agency,Department of the Navy,2025,36,7829533
+agency,Department of the Navy,2026,39,5614954
+agency,Department of the Army,2023,30,3813107
+agency,Department of the Army,2024,45,5799933
+agency,Department of the Army,2025,25,4444423
+agency,Department of the Army,2026,18,5399511
+agency,Centers for Disease Control and Prevention,2023,59,8819489
+agency,Centers for Disease Control and Prevention,2024,23,2423882
+agency,Centers for Disease Control and Prevention,2025,0,0
+agency,Centers for Disease Control and Prevention,2026,11,1507063
+agency,U.S. Geological Survey,2023,28,2593324
+agency,U.S. Geological Survey,2024,24,2354066
+agency,U.S. Geological Survey,2025,24,2725910
+agency,U.S. Geological Survey,2026,15,1068783
+agency,National Institute of Standards and Technology,2023,26,10233619
+agency,National Institute of Standards and Technology,2024,19,13964898
+agency,National Institute of Standards and Technology,2025,24,4677064
+agency,National Institute of Standards and Technology,2026,18,5638298
+agency,Animal and Plant Health Inspection Service,2023,31,3841078
+agency,Animal and Plant Health Inspection Service,2024,26,2762276
+agency,Animal and Plant Health Inspection Service,2025,11,747586
+agency,Animal and Plant Health Inspection Service,2026,18,1495782
+agency,Department of the Air Force,2023,29,8669814
+agency,Department of the Air Force,2024,18,3818758
+agency,Department of the Air Force,2025,13,1639276
+agency,Department of the Air Force,2026,15,4595195
+agency,Forest Service,2023,12,845072
+agency,Forest Service,2024,15,756140
+agency,Forest Service,2025,0,0
+agency,Forest Service,2026,17,1435057
+agency,National Oceanic and Atmospheric Administration,2023,4,408207
+agency,National Oceanic and Atmospheric Administration,2024,12,640106
+agency,National Oceanic and Atmospheric Administration,2025,9,528753
+agency,National Oceanic and Atmospheric Administration,2026,16,1407862
+agency,National Aeronautics and Space Administration,2023,14,1788649
+agency,National Aeronautics and Space Administration,2024,10,1236001
+agency,National Aeronautics and Space Administration,2025,3,167494
+agency,National Aeronautics and Space Administration,2026,10,999029
+agency,Defense Health Agency,2023,11,2263405
+agency,Defense Health Agency,2024,12,2373660
+agency,Defense Health Agency,2025,4,1297423
+agency,Defense Health Agency,2026,8,1008475
+agency,Food Safety and Inspection Service,2023,5,1851371
+agency,Food Safety and Inspection Service,2024,7,590052
+agency,Food Safety and Inspection Service,2025,5,339223
+agency,Food Safety and Inspection Service,2026,17,3152281
+agency,Department of Energy,2023,3,157607
+agency,Department of Energy,2024,10,1775037
+agency,Department of Energy,2025,4,516625
+agency,Department of Energy,2026,11,3264442
+agency,U.S. Fish and Wildlife Service,2023,10,565585
+agency,U.S. Fish and Wildlife Service,2024,4,399817
+agency,U.S. Fish and Wildlife Service,2025,7,689193
+agency,U.S. Fish and Wildlife Service,2026,7,761187
+agency,Department of State,2023,3,307777
+agency,Department of State,2024,3,548308
+agency,Department of State,2025,13,1076924
+agency,Department of State,2026,7,504356
+agency,Uniformed Services University of the Health Sciences,2023,1,89854
+agency,Uniformed Services University of the Health Sciences,2024,6,2720702
+agency,Uniformed Services University of the Health Sciences,2025,3,267240
+agency,Uniformed Services University of the Health Sciences,2026,6,350478
+agency,Smithsonian Institution,2023,3,386307
+agency,Smithsonian Institution,2024,7,753551
+agency,Smithsonian Institution,2025,4,126470
+agency,Smithsonian Institution,2026,1,20625
+agency,Drug Enforcement Administration,2023,3,186592
+agency,Drug Enforcement Administration,2024,3,331157
+agency,Drug Enforcement Administration,2025,1,21767
+agency,Drug Enforcement Administration,2026,3,292039
+agency,Bureau of Engraving and Printing,2023,1,172620
+agency,Bureau of Engraving and Printing,2024,2,536637
+agency,Bureau of Engraving and Printing,2025,5,573757
+agency,Bureau of Engraving and Printing,2026,1,251414
+agency,Bureau of Reclamation,2023,3,329784
+agency,Bureau of Reclamation,2024,0,0
+agency,Bureau of Reclamation,2025,2,108100
+agency,Bureau of Reclamation,2026,4,231912
+agency,Consumer Product Safety Commission,2023,2,227707
+agency,Consumer Product Safety Commission,2024,3,175293
+agency,Consumer Product Safety Commission,2025,3,100103
+agency,Consumer Product Safety Commission,2026,1,28163
+agency,Federal Acquisition Service,2023,1,156757
+agency,Federal Acquisition Service,2024,4,421032
+agency,Federal Acquisition Service,2025,2,117906
+agency,Federal Acquisition Service,2026,2,170305
+agency,Department of Agriculture,2023,3,278505
+agency,Department of Agriculture,2024,0,0
+agency,Department of Agriculture,2025,5,283465
+agency,Department of Agriculture,2026,0,0
+agency,Federal Bureau of Investigation,2023,3,265979
+agency,Federal Bureau of Investigation,2024,2,508750
+agency,Federal Bureau of Investigation,2025,3,568447
+agency,Federal Bureau of Investigation,2026,0,0
+agency,Under Secretary for Farm and Foreign Agricultural Services,2023,0,0
+agency,Under Secretary for Farm and Foreign Agricultural Services,2024,5,324829
+agency,Under Secretary for Farm and Foreign Agricultural Services,2025,2,281957
+agency,Under Secretary for Farm and Foreign Agricultural Services,2026,1,261863
+agency,United States Mint,2023,4,495767
+agency,United States Mint,2024,0,0
+agency,United States Mint,2025,3,452897
+agency,United States Mint,2026,1,313077
+agency,Department of the Interior,2023,1,125119
+agency,Department of the Interior,2024,0,0
+agency,Department of the Interior,2025,0,0
+agency,Department of the Interior,2026,6,2287532
+agency,U.S. Customs and Border Protection,2023,0,0
+agency,U.S. Customs and Border Protection,2024,5,1168820
+agency,U.S. Customs and Border Protection,2025,1,21922
+agency,U.S. Customs and Border Protection,2026,1,89112
+agency,Rural Housing Service,2023,0,0
+agency,Rural Housing Service,2024,0,0
+agency,Rural Housing Service,2025,0,0
+agency,Rural Housing Service,2026,6,198036
+agency,Department of Health and Human Services,2023,1,35912
+agency,Department of Health and Human Services,2024,1,35242
+agency,Department of Health and Human Services,2025,0,0
+agency,Department of Health and Human Services,2026,3,1047355
+agency,Bureau of the Fiscal Service,2023,2,157009
+agency,Bureau of the Fiscal Service,2024,1,39958
+agency,Bureau of the Fiscal Service,2025,1,68791
+agency,Bureau of the Fiscal Service,2026,0,0
+agency,Department of Homeland Security,2023,3,781880
+agency,Department of Homeland Security,2024,0,0
+agency,Department of Homeland Security,2025,0,0
+agency,Department of Homeland Security,2026,1,603557
+agency,Department of Labor,2023,0,0
+agency,Department of Labor,2024,0,0
+agency,Department of Labor,2025,1,89399
+agency,Department of Labor,2026,3,739447
+agency,Health Resources and Services Administration,2023,1,60618
+agency,Health Resources and Services Administration,2024,1,46411
+agency,Health Resources and Services Administration,2025,2,233023
+agency,Health Resources and Services Administration,2026,0,0
+agency,Department of the Treasury,2023,0,0
+agency,Department of the Treasury,2024,1,20122
+agency,Department of the Treasury,2025,1,491384
+agency,Department of the Treasury,2026,1,72252
+agency,Federal Aviation Administration,2023,3,1541508
+agency,Federal Aviation Administration,2024,0,0
+agency,Federal Aviation Administration,2025,0,0
+agency,Federal Aviation Administration,2026,0,0
+agency,Food and Nutrition Service,2023,0,0
+agency,Food and Nutrition Service,2024,0,0
+agency,Food and Nutrition Service,2025,2,68831
+agency,Food and Nutrition Service,2026,1,62758
+agency,Federal Highway Administration,2023,1,35361
+agency,Federal Highway Administration,2024,1,34213
+agency,Federal Highway Administration,2025,0,0
+agency,Federal Highway Administration,2026,0,0
+agency,National Transportation Safety Board,2023,0,0
+agency,National Transportation Safety Board,2024,0,0
+agency,National Transportation Safety Board,2025,1,187546
+agency,National Transportation Safety Board,2026,1,47984
+agency,U.S. Secret Service,2023,0,0
+agency,U.S. Secret Service,2024,2,727693
+agency,U.S. Secret Service,2025,0,0
+agency,U.S. Secret Service,2026,0,0
+agency,Bureau of Land Management,2023,0,0
+agency,Bureau of Land Management,2024,1,80000
+agency,Bureau of Land Management,2025,0,0
+agency,Bureau of Land Management,2026,0,0
+agency,Internal Revenue Service,2023,0,0
+agency,Internal Revenue Service,2024,0,0
+agency,Internal Revenue Service,2025,0,0
+agency,Internal Revenue Service,2026,1,89348
+agency,National Gallery of Art,2023,1,375609
+agency,National Gallery of Art,2024,0,0
+agency,National Gallery of Art,2025,0,0
+agency,National Gallery of Art,2026,0,0
+agency,National Park Service,2023,1,22113
+agency,National Park Service,2024,0,0
+agency,National Park Service,2025,0,0
+agency,National Park Service,2026,0,0
+agency,U.S. Immigration and Customs Enforcement,2023,0,0
+agency,U.S. Immigration and Customs Enforcement,2024,0,0
+agency,U.S. Immigration and Customs Enforcement,2025,1,80922
+agency,U.S. Immigration and Customs Enforcement,2026,0,0
+agency,Washington Headquarters Services,2023,0,0
+agency,Washington Headquarters Services,2024,1,1115705
+agency,Washington Headquarters Services,2025,0,0
+agency,Washington Headquarters Services,2026,0,0
+instrument,Real-time PCR system,2023,61,3050502
+instrument,Real-time PCR system,2024,57,2667751
+instrument,Real-time PCR system,2025,33,1692927
+instrument,Real-time PCR system,2026,41,2282102
+instrument,Plate reader,2023,61,2713395
+instrument,Plate reader,2024,41,1753920
+instrument,Plate reader,2025,29,1220184
+instrument,Plate reader,2026,44,1967875
+instrument,Short-read sequencer,2023,27,10254186
+instrument,Short-read sequencer,2024,22,4993478
+instrument,Short-read sequencer,2025,55,10206616
+instrument,Short-read sequencer,2026,53,11553533
+instrument,Growth or climate chamber,2023,38,3304872
+instrument,Growth or climate chamber,2024,37,1939447
+instrument,Growth or climate chamber,2025,19,936641
+instrument,Growth or climate chamber,2026,25,1270539
+instrument,Fluorescence microscope,2023,44,3067644
+instrument,Fluorescence microscope,2024,31,2344502
+instrument,Fluorescence microscope,2025,25,1322488
+instrument,Fluorescence microscope,2026,16,1135759
+instrument,GC-MS system,2023,32,5035924
+instrument,GC-MS system,2024,32,5295094
+instrument,GC-MS system,2025,20,3081061
+instrument,GC-MS system,2026,29,5529922
+instrument,Gel and blot imager,2023,25,1294327
+instrument,Gel and blot imager,2024,29,1182711
+instrument,Gel and blot imager,2025,13,498933
+instrument,Gel and blot imager,2026,45,2297955
+instrument,HPLC system,2023,34,3658444
+instrument,HPLC system,2024,31,2664803
+instrument,HPLC system,2025,13,1148857
+instrument,HPLC system,2026,23,2161495
+instrument,Centrifuge,2023,30,1189260
+instrument,Centrifuge,2024,22,973874
+instrument,Centrifuge,2025,17,602622
+instrument,Centrifuge,2026,29,1174215
+instrument,Autoclave,2023,27,1622593
+instrument,Autoclave,2024,19,1781818
+instrument,Autoclave,2025,18,835408
+instrument,Autoclave,2026,21,1391213
+instrument,Liquid handling robot,2023,28,3858129
+instrument,Liquid handling robot,2024,18,2828516
+instrument,Liquid handling robot,2025,10,1289087
+instrument,Liquid handling robot,2026,27,5133424
+instrument,Automated DNA and RNA extractor,2023,28,1600490
+instrument,Automated DNA and RNA extractor,2024,22,1452690
+instrument,Automated DNA and RNA extractor,2025,19,1320581
+instrument,Automated DNA and RNA extractor,2026,6,389582
+instrument,Ultra-low (-80) freezer,2023,19,1062355
+instrument,Ultra-low (-80) freezer,2024,17,955971
+instrument,Ultra-low (-80) freezer,2025,23,792346
+instrument,Ultra-low (-80) freezer,2026,16,660331
+instrument,Gas chromatograph,2023,18,1019070
+instrument,Gas chromatograph,2024,26,1884196
+instrument,Gas chromatograph,2025,11,858519
+instrument,Gas chromatograph,2026,18,1479867
+instrument,Triple quadrupole mass spectrometer,2023,22,10180320
+instrument,Triple quadrupole mass spectrometer,2024,12,4554254
+instrument,Triple quadrupole mass spectrometer,2025,10,3372802
+instrument,Triple quadrupole mass spectrometer,2026,19,10850182
+instrument,Cryostat,2023,29,1319123
+instrument,Cryostat,2024,13,574954
+instrument,Cryostat,2025,7,288373
+instrument,Cryostat,2026,11,464363
+instrument,Digital PCR system,2023,14,1593799
+instrument,Digital PCR system,2024,12,1283795
+instrument,Digital PCR system,2025,12,1204656
+instrument,Digital PCR system,2026,19,1213868
+instrument,Multiplex immunoassay reader,2023,18,1370711
+instrument,Multiplex immunoassay reader,2024,12,890223
+instrument,Multiplex immunoassay reader,2025,11,1454161
+instrument,Multiplex immunoassay reader,2026,15,1701124
+instrument,Flow cytometer,2023,20,6461432
+instrument,Flow cytometer,2024,13,7274337
+instrument,Flow cytometer,2025,4,1738448
+instrument,Flow cytometer,2026,15,3916972
+instrument,Protein purification system,2023,24,1873463
+instrument,Protein purification system,2024,11,1145628
+instrument,Protein purification system,2025,10,874688
+instrument,Protein purification system,2026,7,738862
+instrument,Tissue processor,2023,14,1580729
+instrument,Tissue processor,2024,13,1781967
+instrument,Tissue processor,2025,12,1838256
+instrument,Tissue processor,2026,13,1355622
+instrument,DNA and RNA fragment analyzer,2023,17,920695
+instrument,DNA and RNA fragment analyzer,2024,11,570030
+instrument,DNA and RNA fragment analyzer,2025,10,514058
+instrument,DNA and RNA fragment analyzer,2026,13,612352
+instrument,FTIR spectrometer,2023,9,690890
+instrument,FTIR spectrometer,2024,14,1435561
+instrument,FTIR spectrometer,2025,10,1105729
+instrument,FTIR spectrometer,2026,15,1262011
+instrument,Long-read sequencer,2023,3,881554
+instrument,Long-read sequencer,2024,19,1769715
+instrument,Long-read sequencer,2025,15,1288728
+instrument,Long-read sequencer,2026,9,567851
+instrument,Biosafety cabinet,2023,15,609112
+instrument,Biosafety cabinet,2024,15,965014
+instrument,Biosafety cabinet,2025,10,305531
+instrument,Biosafety cabinet,2026,5,142134
+instrument,Elemental analyzer,2023,12,921183
+instrument,Elemental analyzer,2024,8,493600
+instrument,Elemental analyzer,2025,9,754602
+instrument,Elemental analyzer,2026,15,1415390
+instrument,Microtome,2023,14,501001
+instrument,Microtome,2024,14,414492
+instrument,Microtome,2025,8,245944
+instrument,Microtome,2026,7,209060
+instrument,Freeze dryer,2023,14,625336
+instrument,Freeze dryer,2024,9,369083
+instrument,Freeze dryer,2025,8,359017
+instrument,Freeze dryer,2026,10,340266
+instrument,Laboratory gas generator,2023,8,300335
+instrument,Laboratory gas generator,2024,12,458762
+instrument,Laboratory gas generator,2025,10,294604
+instrument,Laboratory gas generator,2026,10,309093
+instrument,ICP-MS system,2023,14,4454014
+instrument,ICP-MS system,2024,8,3513437
+instrument,ICP-MS system,2025,7,2548015
+instrument,ICP-MS system,2026,11,3152259
+instrument,Particle size analyzer,2023,13,1255821
+instrument,Particle size analyzer,2024,14,1401163
+instrument,Particle size analyzer,2025,4,463978
+instrument,Particle size analyzer,2026,9,1093547
+instrument,Scanning electron microscope,2023,14,4220810
+instrument,Scanning electron microscope,2024,10,4347747
+instrument,Scanning electron microscope,2025,8,2320313
+instrument,Scanning electron microscope,2026,8,4283722
+instrument,"Thermal analyzer (DSC, TGA)",2023,12,1478878
+instrument,"Thermal analyzer (DSC, TGA)",2024,16,1566892
+instrument,"Thermal analyzer (DSC, TGA)",2025,7,669482
+instrument,"Thermal analyzer (DSC, TGA)",2026,5,577000
+instrument,Ion chromatograph,2023,11,1340294
+instrument,Ion chromatograph,2024,7,903911
+instrument,Ion chromatograph,2025,8,646847
+instrument,Ion chromatograph,2026,13,1411013
+instrument,Ultracentrifuge,2023,6,424385
+instrument,Ultracentrifuge,2024,9,554641
+instrument,Ultracentrifuge,2025,6,417846
+instrument,Ultracentrifuge,2026,18,1469837
+instrument,Lab water purification system,2023,10,299109
+instrument,Lab water purification system,2024,14,432592
+instrument,Lab water purification system,2025,5,317723
+instrument,Lab water purification system,2026,8,321605
+instrument,Shaking incubator,2023,11,335953
+instrument,Shaking incubator,2024,10,381512
+instrument,Shaking incubator,2025,5,251956
+instrument,Shaking incubator,2026,10,650802
+instrument,Liquid nitrogen storage freezer,2023,14,564483
+instrument,Liquid nitrogen storage freezer,2024,5,153486
+instrument,Liquid nitrogen storage freezer,2025,6,210985
+instrument,Liquid nitrogen storage freezer,2026,8,269046
+instrument,Automated slide stainer,2023,13,1931096
+instrument,Automated slide stainer,2024,9,1007920
+instrument,Automated slide stainer,2025,6,507164
+instrument,Automated slide stainer,2026,5,571798
+instrument,Slide scanner,2023,10,2917272
+instrument,Slide scanner,2024,9,1543860
+instrument,Slide scanner,2025,3,480084
+instrument,Slide scanner,2026,7,1238371
+instrument,Cell sorter,2023,12,5838566
+instrument,Cell sorter,2024,6,1997989
+instrument,Cell sorter,2025,4,1359723
+instrument,Cell sorter,2026,6,2512767
+instrument,MALDI-TOF mass spectrometer,2023,4,950752
+instrument,MALDI-TOF mass spectrometer,2024,9,2303533
+instrument,MALDI-TOF mass spectrometer,2025,3,724588
+instrument,MALDI-TOF mass spectrometer,2026,11,2776766
+instrument,ICP-OES system,2023,7,890911
+instrument,ICP-OES system,2024,6,779014
+instrument,ICP-OES system,2025,5,524832
+instrument,ICP-OES system,2026,8,901881
+instrument,Titrator,2023,5,318597
+instrument,Titrator,2024,8,470398
+instrument,Titrator,2025,4,202342
+instrument,Titrator,2026,9,607396
+instrument,Tissue homogenizer,2023,9,459026
+instrument,Tissue homogenizer,2024,8,511618
+instrument,Tissue homogenizer,2025,1,24994
+instrument,Tissue homogenizer,2026,7,357715
+instrument,Cell imaging reader,2023,6,644761
+instrument,Cell imaging reader,2024,3,332647
+instrument,Cell imaging reader,2025,4,410395
+instrument,Cell imaging reader,2026,11,1503722
+instrument,CO2 incubator,2023,6,176235
+instrument,CO2 incubator,2024,5,140555
+instrument,CO2 incubator,2025,8,470107
+instrument,CO2 incubator,2026,5,138676
+instrument,Microwave digestion system,2023,8,478271
+instrument,Microwave digestion system,2024,9,610766
+instrument,Microwave digestion system,2025,4,235955
+instrument,Microwave digestion system,2026,3,301778
+instrument,X-ray fluorescence spectrometer,2023,7,1508907
+instrument,X-ray fluorescence spectrometer,2024,10,2835057
+instrument,X-ray fluorescence spectrometer,2025,3,381980
+instrument,X-ray fluorescence spectrometer,2026,4,1128059
+instrument,Confocal microscope,2023,4,2628525
+instrument,Confocal microscope,2024,6,3671688
+instrument,Confocal microscope,2025,2,870070
+instrument,Confocal microscope,2026,11,9022547
+instrument,Laboratory glassware washer,2023,7,433116
+instrument,Laboratory glassware washer,2024,7,392661
+instrument,Laboratory glassware washer,2025,1,21939
+instrument,Laboratory glassware washer,2026,8,362176
+instrument,Total organic carbon analyzer,2023,9,445139
+instrument,Total organic carbon analyzer,2024,4,199524
+instrument,Total organic carbon analyzer,2025,4,294161
+instrument,Total organic carbon analyzer,2026,6,322044
+instrument,Mercury analyzer,2023,5,221554
+instrument,Mercury analyzer,2024,5,215140
+instrument,Mercury analyzer,2025,6,273569
+instrument,Mercury analyzer,2026,5,194975
+instrument,Spatial biology system,2023,11,2610917
+instrument,Spatial biology system,2024,5,1339660
+instrument,Spatial biology system,2025,2,234975
+instrument,Spatial biology system,2026,3,1051723
+instrument,UV-Vis spectrophotometer,2023,10,505118
+instrument,UV-Vis spectrophotometer,2024,4,269367
+instrument,UV-Vis spectrophotometer,2025,6,514308
+instrument,UV-Vis spectrophotometer,2026,0,0
+instrument,Laboratory refrigerator or -20 freezer,2023,9,236912
+instrument,Laboratory refrigerator or -20 freezer,2024,4,96123
+instrument,Laboratory refrigerator or -20 freezer,2025,5,170804
+instrument,Laboratory refrigerator or -20 freezer,2026,1,48019
+instrument,Cell metabolism analyzer,2023,8,1173297
+instrument,Cell metabolism analyzer,2024,5,605301
+instrument,Cell metabolism analyzer,2025,1,198759
+instrument,Cell metabolism analyzer,2026,5,1137960
+instrument,Stereo microscope,2023,5,116602
+instrument,Stereo microscope,2024,4,220855
+instrument,Stereo microscope,2025,4,194284
+instrument,Stereo microscope,2026,6,219058
+instrument,Bioreactor,2023,2,290974
+instrument,Bioreactor,2024,7,6193116
+instrument,Bioreactor,2025,7,1876874
+instrument,Bioreactor,2026,2,305087
+instrument,X-ray diffractometer,2023,6,1975383
+instrument,X-ray diffractometer,2024,6,1235189
+instrument,X-ray diffractometer,2025,2,562975
+instrument,X-ray diffractometer,2026,4,1587678
+instrument,Nutrient and discrete analyzer,2023,6,359457
+instrument,Nutrient and discrete analyzer,2024,7,401040
+instrument,Nutrient and discrete analyzer,2025,1,63860
+instrument,Nutrient and discrete analyzer,2026,3,198508
+instrument,Fume hood,2023,2,80622
+instrument,Fume hood,2024,3,134445
+instrument,Fume hood,2025,3,185728
+instrument,Fume hood,2026,8,269130
+instrument,Orbitrap mass spectrometer,2023,5,4711001
+instrument,Orbitrap mass spectrometer,2024,3,2557207
+instrument,Orbitrap mass spectrometer,2025,2,1575859
+instrument,Orbitrap mass spectrometer,2026,6,5638112
+instrument,Scintillation or gamma counter,2023,5,385654
+instrument,Scintillation or gamma counter,2024,5,423982
+instrument,Scintillation or gamma counter,2025,4,275284
+instrument,Scintillation or gamma counter,2026,2,272358
+instrument,Single-cell system,2023,8,569155
+instrument,Single-cell system,2024,4,527268
+instrument,Single-cell system,2025,0,0
+instrument,Single-cell system,2026,4,455342
+instrument,Ventilated cage rack,2023,5,1220231
+instrument,Ventilated cage rack,2024,3,724565
+instrument,Ventilated cage rack,2025,0,0
+instrument,Ventilated cage rack,2026,7,763565
+instrument,Solvent evaporator,2023,5,177669
+instrument,Solvent evaporator,2024,4,138246
+instrument,Solvent evaporator,2025,3,132222
+instrument,Solvent evaporator,2026,3,182330
+instrument,Biolayer interferometer,2023,2,463762
+instrument,Biolayer interferometer,2024,5,2005578
+instrument,Biolayer interferometer,2025,1,601763
+instrument,Biolayer interferometer,2026,6,1179956
+instrument,Live-cell analyzer,2023,6,995371
+instrument,Live-cell analyzer,2024,3,351773
+instrument,Live-cell analyzer,2025,1,202197
+instrument,Live-cell analyzer,2026,4,701015
+instrument,Mechanical testing machine,2023,4,685266
+instrument,Mechanical testing machine,2024,5,1359454
+instrument,Mechanical testing machine,2025,1,33080
+instrument,Mechanical testing machine,2026,4,626932
+instrument,Q-TOF mass spectrometer,2023,5,2631234
+instrument,Q-TOF mass spectrometer,2024,2,1888689
+instrument,Q-TOF mass spectrometer,2025,3,3811119
+instrument,Q-TOF mass spectrometer,2026,4,2194173
+instrument,Capillary sequencer,2023,4,855815
+instrument,Capillary sequencer,2024,4,414158
+instrument,Capillary sequencer,2025,2,238770
+instrument,Capillary sequencer,2026,3,277742
+instrument,Glove box,2023,5,215998
+instrument,Glove box,2024,3,291195
+instrument,Glove box,2025,3,143885
+instrument,Glove box,2026,2,43047
+instrument,Laboratory oven,2023,3,138855
+instrument,Laboratory oven,2024,5,335777
+instrument,Laboratory oven,2025,2,60943
+instrument,Laboratory oven,2026,3,91774
+instrument,Optical profiler,2023,4,790035
+instrument,Optical profiler,2024,4,676701
+instrument,Optical profiler,2025,3,404906
+instrument,Optical profiler,2026,1,94779
+instrument,DNA or peptide synthesizer,2023,1,173670
+instrument,DNA or peptide synthesizer,2024,4,611303
+instrument,DNA or peptide synthesizer,2025,3,492716
+instrument,DNA or peptide synthesizer,2026,3,285697
+instrument,Flash and preparative chromatography system,2023,2,62950
+instrument,Flash and preparative chromatography system,2024,5,371668
+instrument,Flash and preparative chromatography system,2025,3,309969
+instrument,Flash and preparative chromatography system,2026,1,56500
+instrument,NMR spectrometer,2023,4,3816573
+instrument,NMR spectrometer,2024,3,2826814
+instrument,NMR spectrometer,2025,1,2908397
+instrument,NMR spectrometer,2026,3,1969707
+instrument,Rheometer,2023,3,132146
+instrument,Rheometer,2024,4,268000
+instrument,Rheometer,2025,1,214715
+instrument,Rheometer,2026,3,383653
+instrument,Cage and rack washer,2023,6,1610242
+instrument,Cage and rack washer,2024,2,390302
+instrument,Cage and rack washer,2025,1,222499
+instrument,Cage and rack washer,2026,1,381948
+instrument,Raman microscope,2023,4,1059157
+instrument,Raman microscope,2024,1,198800
+instrument,Raman microscope,2025,4,1200505
+instrument,Raman microscope,2026,1,380516
+instrument,Thermal cycler,2023,3,67958
+instrument,Thermal cycler,2024,3,117644
+instrument,Thermal cycler,2025,2,54205
+instrument,Thermal cycler,2026,2,55323
+instrument,Benchtop NMR,2023,2,218735
+instrument,Benchtop NMR,2024,1,174723
+instrument,Benchtop NMR,2025,4,519607
+instrument,Benchtop NMR,2026,1,203807
+instrument,Solvent extraction system,2023,3,210430
+instrument,Solvent extraction system,2024,0,0
+instrument,Solvent extraction system,2025,3,224890
+instrument,Solvent extraction system,2026,2,122901
+instrument,Spectrofluorometer,2023,4,188825
+instrument,Spectrofluorometer,2024,3,125308
+instrument,Spectrofluorometer,2025,1,59823
+instrument,Spectrofluorometer,2026,0,0
+instrument,Thin film deposition system,2023,2,614565
+instrument,Thin film deposition system,2024,4,1976235
+instrument,Thin film deposition system,2025,0,0
+instrument,Thin film deposition system,2026,2,1168135
+instrument,Atomic force microscope,2023,3,922130
+instrument,Atomic force microscope,2024,2,427727
+instrument,Atomic force microscope,2025,2,517748
+instrument,Atomic force microscope,2026,0,0
+instrument,Laboratory furnace,2023,1,32360
+instrument,Laboratory furnace,2024,4,99307
+instrument,Laboratory furnace,2025,0,0
+instrument,Laboratory furnace,2026,2,71112
+instrument,Two-photon microscope,2023,2,489810
+instrument,Two-photon microscope,2024,0,0
+instrument,Two-photon microscope,2025,3,739540
+instrument,Two-photon microscope,2026,2,2453213
+instrument,SPR instrument,2023,3,644755
+instrument,SPR instrument,2024,4,1201859
+instrument,SPR instrument,2025,0,0
+instrument,SPR instrument,2026,0,0
+instrument,Super-resolution microscope,2023,2,1134500
+instrument,Super-resolution microscope,2024,0,0
+instrument,Super-resolution microscope,2025,2,740757
+instrument,Super-resolution microscope,2026,3,2171468
+instrument,Ellipsometer,2023,1,149500
+instrument,Ellipsometer,2024,0,0
+instrument,Ellipsometer,2025,2,282600
+instrument,Ellipsometer,2026,3,490450
+instrument,Isotope ratio mass spectrometer,2023,2,657148
+instrument,Isotope ratio mass spectrometer,2024,1,109500
+instrument,Isotope ratio mass spectrometer,2025,0,0
+instrument,Isotope ratio mass spectrometer,2026,3,852597
+instrument,Light sheet microscope,2023,1,184287
+instrument,Light sheet microscope,2024,1,344950
+instrument,Light sheet microscope,2025,1,503834
+instrument,Light sheet microscope,2026,3,1081201
+instrument,Optical in vivo imager,2023,2,450591
+instrument,Optical in vivo imager,2024,0,0
+instrument,Optical in vivo imager,2025,2,1013304
+instrument,Optical in vivo imager,2026,2,1066156
+instrument,Transmission electron microscope,2023,3,2078532
+instrument,Transmission electron microscope,2024,2,8395436
+instrument,Transmission electron microscope,2025,0,0
+instrument,Transmission electron microscope,2026,1,660000
+instrument,Anaerobic or hypoxia chamber,2023,1,31210
+instrument,Anaerobic or hypoxia chamber,2024,4,178103
+instrument,Anaerobic or hypoxia chamber,2025,0,0
+instrument,Anaerobic or hypoxia chamber,2026,0,0
+instrument,Aquatic housing system,2023,1,50577
+instrument,Aquatic housing system,2024,3,167750
+instrument,Aquatic housing system,2025,0,0
+instrument,Aquatic housing system,2026,1,80268
+instrument,Atomic absorption spectrometer,2023,1,24992
+instrument,Atomic absorption spectrometer,2024,1,52131
+instrument,Atomic absorption spectrometer,2025,2,125433
+instrument,Atomic absorption spectrometer,2026,1,72252
+instrument,Electrophysiology system,2023,2,125627
+instrument,Electrophysiology system,2024,0,0
+instrument,Electrophysiology system,2025,1,24439
+instrument,Electrophysiology system,2026,2,472350
+instrument,Spinning disk confocal,2023,1,225934
+instrument,Spinning disk confocal,2024,2,906141
+instrument,Spinning disk confocal,2025,0,0
+instrument,Spinning disk confocal,2026,2,1436299
+instrument,Calorimeter (ITC and DSC),2023,1,138673
+instrument,Calorimeter (ITC and DSC),2024,2,295481
+instrument,Calorimeter (ITC and DSC),2025,1,133325
+instrument,Calorimeter (ITC and DSC),2026,0,0
+instrument,Controlled-rate freezer,2023,0,0
+instrument,Controlled-rate freezer,2024,3,87485
+instrument,Controlled-rate freezer,2025,0,0
+instrument,Controlled-rate freezer,2026,1,33161
+instrument,High-content imager,2023,1,605099
+instrument,High-content imager,2024,0,0
+instrument,High-content imager,2025,1,1358471
+instrument,High-content imager,2026,2,1177632
+instrument,X-ray microscope (micro-CT),2023,1,303258
+instrument,X-ray microscope (micro-CT),2024,2,2554791
+instrument,X-ray microscope (micro-CT),2025,0,0
+instrument,X-ray microscope (micro-CT),2026,1,2107272
+instrument,Plasma etcher,2023,1,1713660
+instrument,Plasma etcher,2024,1,44620
+instrument,Plasma etcher,2025,0,0
+instrument,Plasma etcher,2026,2,874122
+instrument,Plunge freezer,2023,0,0
+instrument,Plunge freezer,2024,1,60621
+instrument,Plunge freezer,2025,1,181518
+instrument,Plunge freezer,2026,2,163945
+instrument,Preclinical ultrasound,2023,0,0
+instrument,Preclinical ultrasound,2024,1,81800
+instrument,Preclinical ultrasound,2025,1,142178
+instrument,Preclinical ultrasound,2026,2,745686
+instrument,Ultramicrotome,2023,2,135975
+instrument,Ultramicrotome,2024,1,78736
+instrument,Ultramicrotome,2025,0,0
+instrument,Ultramicrotome,2026,1,130556
+instrument,Analytical ultracentrifuge,2023,1,566645
+instrument,Analytical ultracentrifuge,2024,0,0
+instrument,Analytical ultracentrifuge,2025,2,1008451
+instrument,Analytical ultracentrifuge,2026,0,0
+instrument,Circular dichroism spectrometer,2023,0,0
+instrument,Circular dichroism spectrometer,2024,1,128790
+instrument,Circular dichroism spectrometer,2025,1,249542
+instrument,Circular dichroism spectrometer,2026,1,160643
+instrument,Laminar flow clean bench,2023,0,0
+instrument,Laminar flow clean bench,2024,2,48974
+instrument,Laminar flow clean bench,2025,0,0
+instrument,Laminar flow clean bench,2026,1,176359
+instrument,Lithography system,2023,3,5252911
+instrument,Lithography system,2024,0,0
+instrument,Lithography system,2025,0,0
+instrument,Lithography system,2026,0,0
+instrument,Microarray scanner,2023,0,0
+instrument,Microarray scanner,2024,1,236569
+instrument,Microarray scanner,2025,1,189397
+instrument,Microarray scanner,2026,1,171082
+instrument,X-ray photoelectron spectrometer,2023,1,684000
+instrument,X-ray photoelectron spectrometer,2024,0,0
+instrument,X-ray photoelectron spectrometer,2025,2,2708821
+instrument,X-ray photoelectron spectrometer,2026,0,0
+instrument,EPR spectrometer,2023,0,0
+instrument,EPR spectrometer,2024,0,0
+instrument,EPR spectrometer,2025,0,0
+instrument,EPR spectrometer,2026,2,622062
+instrument,FIB-SEM,2023,1,3919237
+instrument,FIB-SEM,2024,0,0
+instrument,FIB-SEM,2025,1,1938546
+instrument,FIB-SEM,2026,0,0
+instrument,Laser microdissection system,2023,2,550119
+instrument,Laser microdissection system,2024,0,0
+instrument,Laser microdissection system,2025,0,0
+instrument,Laser microdissection system,2026,0,0
+instrument,Nanoindenter,2023,0,0
+instrument,Nanoindenter,2024,1,151560
+instrument,Nanoindenter,2025,0,0
+instrument,Nanoindenter,2026,1,241045
+instrument,Optical tweezers,2023,1,996710
+instrument,Optical tweezers,2024,0,0
+instrument,Optical tweezers,2025,1,756600
+instrument,Optical tweezers,2026,0,0
+instrument,Preclinical MRI scanner,2023,0,0
+instrument,Preclinical MRI scanner,2024,2,1562422
+instrument,Preclinical MRI scanner,2025,0,0
+instrument,Preclinical MRI scanner,2026,0,0
+instrument,Small animal irradiator,2023,0,0
+instrument,Small animal irradiator,2024,0,0
+instrument,Small animal irradiator,2025,1,83665
+instrument,Small animal irradiator,2026,1,155195
+instrument,Automated sample store,2023,0,0
+instrument,Automated sample store,2024,0,0
+instrument,Automated sample store,2025,1,51719
+instrument,Automated sample store,2026,0,0
+instrument,Cryo-electron microscope,2023,1,1439925
+instrument,Cryo-electron microscope,2024,0,0
+instrument,Cryo-electron microscope,2025,0,0
+instrument,Cryo-electron microscope,2026,0,0
+instrument,Imaging flow cytometer,2023,1,734678
+instrument,Imaging flow cytometer,2024,0,0
+instrument,Imaging flow cytometer,2025,0,0
+instrument,Imaging flow cytometer,2026,0,0
+instrument,In vivo micro-CT scanner,2023,1,280000
+instrument,In vivo micro-CT scanner,2024,0,0
+instrument,In vivo micro-CT scanner,2025,0,0
+instrument,In vivo micro-CT scanner,2026,0,0
+instrument,Mass photometer,2023,1,219055
+instrument,Mass photometer,2024,0,0
+instrument,Mass photometer,2025,0,0
+instrument,Mass photometer,2026,0,0
+instrument,Preclinical PET or SPECT scanner,2023,0,0
+instrument,Preclinical PET or SPECT scanner,2024,0,0
+instrument,Preclinical PET or SPECT scanner,2025,0,0
+instrument,Preclinical PET or SPECT scanner,2026,1,349500
+listed company,Thermo Fisher Scientific,2023,133,22575209
+listed company,Thermo Fisher Scientific,2024,106,20231104
+listed company,Thermo Fisher Scientific,2025,94,11771949
+listed company,Thermo Fisher Scientific,2026,91,15637441
+listed company,Agilent,2023,112,13737526
+listed company,Agilent,2024,78,9190032
+listed company,Agilent,2025,59,6910811
+listed company,Agilent,2026,107,15760485
+listed company,Danaher,2023,123,18655978
+listed company,Danaher,2024,55,6155264
+listed company,Danaher,2025,43,5258156
+listed company,Danaher,2026,67,15360962
+listed company,Bio-Rad,2023,46,2685440
+listed company,Bio-Rad,2024,33,1588555
+listed company,Bio-Rad,2025,28,1499695
+listed company,Bio-Rad,2026,59,2642683
+listed company,Illumina,2023,25,9732209
+listed company,Illumina,2024,21,4650029
+listed company,Illumina,2025,52,9421029
+listed company,Illumina,2026,52,10990590
+listed company,Waters,2023,44,13901998
+listed company,Waters,2024,29,9177759
+listed company,Waters,2025,9,2325459
+listed company,Waters,2026,21,4706255
+listed company,Bruker,2023,19,7817981
+listed company,Bruker,2024,25,10278860
+listed company,Bruker,2025,9,7766293
+listed company,Bruker,2026,14,4271461
+listed company,Qiagen,2023,19,1128933
+listed company,Qiagen,2024,16,889725
+listed company,Qiagen,2025,11,816235
+listed company,Qiagen,2026,5,216770
+listed company,Shimadzu,2023,19,2641750
+listed company,Shimadzu,2024,13,3185876
+listed company,Shimadzu,2025,8,662127
+listed company,Shimadzu,2026,10,1098879
+listed company,Oxford Nanopore,2023,2,106554
+listed company,Oxford Nanopore,2024,17,1160929
+listed company,Oxford Nanopore,2025,12,620917
+listed company,Oxford Nanopore,2026,8,525600
+listed company,PHC Holdings,2023,12,374913
+listed company,PHC Holdings,2024,13,492675
+listed company,PHC Holdings,2025,8,325451
+listed company,PHC Holdings,2026,5,174520
+listed company,Revvity,2023,5,635340
+listed company,Revvity,2024,8,773791
+listed company,Revvity,2025,8,3016557
+listed company,Revvity,2026,12,2283829
+listed company,STERIS,2023,11,647182
+listed company,STERIS,2024,10,678029
+listed company,STERIS,2025,4,225578
+listed company,STERIS,2026,8,565521
+listed company,Merck KGaA,2023,9,619833
+listed company,Merck KGaA,2024,13,511751
+listed company,Merck KGaA,2025,3,225782
+listed company,Merck KGaA,2026,5,176416
+listed company,DiaSorin,2023,5,398410
+listed company,DiaSorin,2024,3,200939
+listed company,DiaSorin,2025,9,1117287
+listed company,DiaSorin,2026,12,1462306
+listed company,Nikon,2023,11,2052694
+listed company,Nikon,2024,4,322211
+listed company,Nikon,2025,5,406823
+listed company,Nikon,2026,8,6157749
+listed company,Sartorius,2023,7,1313458
+listed company,Sartorius,2024,8,2357351
+listed company,Sartorius,2025,3,836243
+listed company,Sartorius,2026,9,1820985
+listed company,10x Genomics,2023,12,1264965
+listed company,10x Genomics,2024,5,587842
+listed company,10x Genomics,2025,1,86160
+listed company,10x Genomics,2026,7,1507065
+listed company,Keyence,2023,6,771582
+listed company,Keyence,2024,7,777948
+listed company,Keyence,2025,3,404906
+listed company,Keyence,2026,4,429989
