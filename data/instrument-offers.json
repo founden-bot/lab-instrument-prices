@@ -1,0 +1,632 @@
+[
+ {
+  "by": "instrument",
+  "name": "Confocal microscope",
+  "open_calls": 71,
+  "one_offer": 49,
+  "two_or_three_offers": 15,
+  "four_offers_or_more": 7,
+  "no_open_call": 28,
+  "labweave_page": "https://labweave.co/labs/instruments/confocal-microscope"
+ },
+ {
+  "by": "instrument",
+  "name": "Spinning disk confocal",
+  "open_calls": 21,
+  "one_offer": 10,
+  "two_or_three_offers": 8,
+  "four_offers_or_more": 3,
+  "no_open_call": 5,
+  "labweave_page": "https://labweave.co/labs/instruments/spinning-disk-confocal"
+ },
+ {
+  "by": "instrument",
+  "name": "Two-photon microscope",
+  "open_calls": 10,
+  "one_offer": 8,
+  "two_or_three_offers": 2,
+  "four_offers_or_more": 0,
+  "no_open_call": 6,
+  "labweave_page": "https://labweave.co/labs/instruments/multiphoton-microscope"
+ },
+ {
+  "by": "instrument",
+  "name": "Super-resolution microscope",
+  "open_calls": 16,
+  "one_offer": 11,
+  "two_or_three_offers": 5,
+  "four_offers_or_more": 0,
+  "no_open_call": 10,
+  "labweave_page": "https://labweave.co/labs/instruments/super-resolution-microscope"
+ },
+ {
+  "by": "instrument",
+  "name": "Light sheet microscope",
+  "open_calls": 12,
+  "one_offer": 12,
+  "two_or_three_offers": 0,
+  "four_offers_or_more": 0,
+  "no_open_call": 4,
+  "labweave_page": "https://labweave.co/labs/instruments/light-sheet-microscope"
+ },
+ {
+  "by": "instrument",
+  "name": "Slide scanner",
+  "open_calls": 12,
+  "one_offer": 7,
+  "two_or_three_offers": 4,
+  "four_offers_or_more": 1,
+  "no_open_call": 2,
+  "labweave_page": "https://labweave.co/labs/instruments/slide-scanner"
+ },
+ {
+  "by": "instrument",
+  "name": "Fluorescence microscope",
+  "open_calls": 29,
+  "one_offer": 21,
+  "two_or_three_offers": 7,
+  "four_offers_or_more": 1,
+  "no_open_call": 4,
+  "labweave_page": "https://labweave.co/labs/instruments/fluorescence-microscope"
+ },
+ {
+  "by": "instrument",
+  "name": "High-content imager",
+  "open_calls": 11,
+  "one_offer": 7,
+  "two_or_three_offers": 4,
+  "four_offers_or_more": 0,
+  "no_open_call": 0,
+  "labweave_page": "https://labweave.co/labs/instruments/high-content-imager"
+ },
+ {
+  "by": "instrument",
+  "name": "Transmission electron microscope",
+  "open_calls": 43,
+  "one_offer": 29,
+  "two_or_three_offers": 13,
+  "four_offers_or_more": 1,
+  "no_open_call": 3,
+  "labweave_page": "https://labweave.co/labs/instruments/transmission-electron-microscope"
+ },
+ {
+  "by": "instrument",
+  "name": "Scanning electron microscope",
+  "open_calls": 109,
+  "one_offer": 63,
+  "two_or_three_offers": 33,
+  "four_offers_or_more": 13,
+  "no_open_call": 10,
+  "labweave_page": "https://labweave.co/labs/instruments/scanning-electron-microscope"
+ },
+ {
+  "by": "instrument",
+  "name": "FIB-SEM",
+  "open_calls": 26,
+  "one_offer": 12,
+  "two_or_three_offers": 14,
+  "four_offers_or_more": 0,
+  "no_open_call": 9,
+  "labweave_page": "https://labweave.co/labs/instruments/fib-sem"
+ },
+ {
+  "by": "instrument",
+  "name": "Flow cytometer",
+  "open_calls": 46,
+  "one_offer": 24,
+  "two_or_three_offers": 18,
+  "four_offers_or_more": 4,
+  "no_open_call": 11,
+  "labweave_page": "https://labweave.co/labs/instruments/flow-cytometer"
+ },
+ {
+  "by": "instrument",
+  "name": "Cell sorter",
+  "open_calls": 40,
+  "one_offer": 32,
+  "two_or_three_offers": 6,
+  "four_offers_or_more": 2,
+  "no_open_call": 10,
+  "labweave_page": "https://labweave.co/labs/instruments/cell-sorter"
+ },
+ {
+  "by": "instrument",
+  "name": "Short-read sequencer",
+  "open_calls": 19,
+  "one_offer": 11,
+  "two_or_three_offers": 7,
+  "four_offers_or_more": 1,
+  "no_open_call": 8,
+  "labweave_page": "https://labweave.co/labs/instruments/dna-sequencer"
+ },
+ {
+  "by": "instrument",
+  "name": "Long-read sequencer",
+  "open_calls": 11,
+  "one_offer": 10,
+  "two_or_three_offers": 1,
+  "four_offers_or_more": 0,
+  "no_open_call": 7,
+  "labweave_page": "https://labweave.co/labs/instruments/long-read-sequencer"
+ },
+ {
+  "by": "instrument",
+  "name": "Spatial biology system",
+  "open_calls": 16,
+  "one_offer": 8,
+  "two_or_three_offers": 6,
+  "four_offers_or_more": 2,
+  "no_open_call": 11,
+  "labweave_page": "https://labweave.co/labs/instruments/spatial-biology-system"
+ },
+ {
+  "by": "instrument",
+  "name": "Real-time PCR system",
+  "open_calls": 12,
+  "one_offer": 9,
+  "two_or_three_offers": 3,
+  "four_offers_or_more": 0,
+  "no_open_call": 0,
+  "labweave_page": "https://labweave.co/labs/instruments/qpcr-system"
+ },
+ {
+  "by": "instrument",
+  "name": "Orbitrap mass spectrometer",
+  "open_calls": 17,
+  "one_offer": 13,
+  "two_or_three_offers": 4,
+  "four_offers_or_more": 0,
+  "no_open_call": 17,
+  "labweave_page": "https://labweave.co/labs/instruments/orbitrap-mass-spectrometer"
+ },
+ {
+  "by": "instrument",
+  "name": "Q-TOF mass spectrometer",
+  "open_calls": 37,
+  "one_offer": 31,
+  "two_or_three_offers": 6,
+  "four_offers_or_more": 0,
+  "no_open_call": 14,
+  "labweave_page": "https://labweave.co/labs/instruments/qtof-mass-spectrometer"
+ },
+ {
+  "by": "instrument",
+  "name": "Triple quadrupole mass spectrometer",
+  "open_calls": 122,
+  "one_offer": 76,
+  "two_or_three_offers": 32,
+  "four_offers_or_more": 14,
+  "no_open_call": 15,
+  "labweave_page": "https://labweave.co/labs/instruments/triple-quadrupole-mass-spectrometer"
+ },
+ {
+  "by": "instrument",
+  "name": "MALDI-TOF mass spectrometer",
+  "open_calls": 32,
+  "one_offer": 24,
+  "two_or_three_offers": 8,
+  "four_offers_or_more": 0,
+  "no_open_call": 3,
+  "labweave_page": "https://labweave.co/labs/instruments/maldi-tof-mass-spectrometer"
+ },
+ {
+  "by": "instrument",
+  "name": "GC-MS system",
+  "open_calls": 110,
+  "one_offer": 66,
+  "two_or_three_offers": 33,
+  "four_offers_or_more": 11,
+  "no_open_call": 8,
+  "labweave_page": "https://labweave.co/labs/instruments/gc-ms"
+ },
+ {
+  "by": "instrument",
+  "name": "ICP-MS system",
+  "open_calls": 73,
+  "one_offer": 39,
+  "two_or_three_offers": 30,
+  "four_offers_or_more": 4,
+  "no_open_call": 7,
+  "labweave_page": "https://labweave.co/labs/instruments/icp-ms"
+ },
+ {
+  "by": "instrument",
+  "name": "ICP-OES system",
+  "open_calls": 10,
+  "one_offer": 7,
+  "two_or_three_offers": 3,
+  "four_offers_or_more": 0,
+  "no_open_call": 0,
+  "labweave_page": "https://labweave.co/labs/instruments/icp-oes"
+ },
+ {
+  "by": "instrument",
+  "name": "Isotope ratio mass spectrometer",
+  "open_calls": 18,
+  "one_offer": 9,
+  "two_or_three_offers": 9,
+  "four_offers_or_more": 0,
+  "no_open_call": 4,
+  "labweave_page": "https://labweave.co/labs/instruments/isotope-ratio-mass-spectrometer"
+ },
+ {
+  "by": "instrument",
+  "name": "Elemental analyzer",
+  "open_calls": 15,
+  "one_offer": 12,
+  "two_or_three_offers": 3,
+  "four_offers_or_more": 0,
+  "no_open_call": 0,
+  "labweave_page": "https://labweave.co/labs/instruments/elemental-analyzer"
+ },
+ {
+  "by": "instrument",
+  "name": "HPLC system",
+  "open_calls": 91,
+  "one_offer": 69,
+  "two_or_three_offers": 17,
+  "four_offers_or_more": 5,
+  "no_open_call": 1,
+  "labweave_page": "https://labweave.co/labs/instruments/hplc-system"
+ },
+ {
+  "by": "instrument",
+  "name": "NMR spectrometer",
+  "open_calls": 18,
+  "one_offer": 11,
+  "two_or_three_offers": 6,
+  "four_offers_or_more": 1,
+  "no_open_call": 1,
+  "labweave_page": "https://labweave.co/labs/instruments/nmr-spectrometer"
+ },
+ {
+  "by": "instrument",
+  "name": "X-ray diffractometer",
+  "open_calls": 17,
+  "one_offer": 10,
+  "two_or_three_offers": 6,
+  "four_offers_or_more": 1,
+  "no_open_call": 4,
+  "labweave_page": "https://labweave.co/labs/instruments/x-ray-diffractometer"
+ },
+ {
+  "by": "instrument",
+  "name": "Particle size analyzer",
+  "open_calls": 11,
+  "one_offer": 3,
+  "two_or_three_offers": 6,
+  "four_offers_or_more": 2,
+  "no_open_call": 0,
+  "labweave_page": "https://labweave.co/labs/instruments/particle-size-analyzer"
+ },
+ {
+  "by": "instrument",
+  "name": "X-ray photoelectron spectrometer",
+  "open_calls": 16,
+  "one_offer": 10,
+  "two_or_three_offers": 5,
+  "four_offers_or_more": 1,
+  "no_open_call": 1,
+  "labweave_page": "https://labweave.co/labs/instruments/xps-instrument"
+ },
+ {
+  "by": "instrument",
+  "name": "Atomic force microscope",
+  "open_calls": 30,
+  "one_offer": 24,
+  "two_or_three_offers": 6,
+  "four_offers_or_more": 0,
+  "no_open_call": 9,
+  "labweave_page": "https://labweave.co/labs/instruments/atomic-force-microscope"
+ },
+ {
+  "by": "instrument",
+  "name": "Raman microscope",
+  "open_calls": 32,
+  "one_offer": 17,
+  "two_or_three_offers": 13,
+  "four_offers_or_more": 2,
+  "no_open_call": 0,
+  "labweave_page": "https://labweave.co/labs/instruments/raman-microscope"
+ },
+ {
+  "by": "instrument",
+  "name": "FTIR spectrometer",
+  "open_calls": 47,
+  "one_offer": 38,
+  "two_or_three_offers": 7,
+  "four_offers_or_more": 2,
+  "no_open_call": 3,
+  "labweave_page": "https://labweave.co/labs/instruments/ftir-spectrometer"
+ },
+ {
+  "by": "instrument",
+  "name": "X-ray fluorescence spectrometer",
+  "open_calls": 29,
+  "one_offer": 16,
+  "two_or_three_offers": 12,
+  "four_offers_or_more": 1,
+  "no_open_call": 2,
+  "labweave_page": "https://labweave.co/labs/instruments/x-ray-fluorescence-spectrometer"
+ },
+ {
+  "by": "instrument",
+  "name": "UV-Vis spectrophotometer",
+  "open_calls": 11,
+  "one_offer": 7,
+  "two_or_three_offers": 4,
+  "four_offers_or_more": 0,
+  "no_open_call": 0,
+  "labweave_page": "https://labweave.co/labs/instruments/uv-vis-spectrophotometer"
+ },
+ {
+  "by": "instrument",
+  "name": "Spectrofluorometer",
+  "open_calls": 10,
+  "one_offer": 8,
+  "two_or_three_offers": 1,
+  "four_offers_or_more": 1,
+  "no_open_call": 2,
+  "labweave_page": "https://labweave.co/labs/instruments/spectrofluorometer"
+ },
+ {
+  "by": "instrument",
+  "name": "Thermal analyzer (DSC, TGA)",
+  "open_calls": 21,
+  "one_offer": 13,
+  "two_or_three_offers": 8,
+  "four_offers_or_more": 0,
+  "no_open_call": 0,
+  "labweave_page": "https://labweave.co/labs/instruments/thermal-analyzer"
+ },
+ {
+  "by": "instrument",
+  "name": "Liquid handling robot",
+  "open_calls": 13,
+  "one_offer": 7,
+  "two_or_three_offers": 6,
+  "four_offers_or_more": 0,
+  "no_open_call": 6,
+  "labweave_page": "https://labweave.co/labs/instruments/liquid-handling-robot"
+ },
+ {
+  "by": "instrument",
+  "name": "Plate reader",
+  "open_calls": 17,
+  "one_offer": 14,
+  "two_or_three_offers": 3,
+  "four_offers_or_more": 0,
+  "no_open_call": 0,
+  "labweave_page": "https://labweave.co/labs/instruments/plate-reader"
+ },
+ {
+  "by": "country",
+  "name": "Czechia",
+  "open_calls": 302,
+  "one_offer": 236,
+  "two_or_three_offers": 62,
+  "four_offers_or_more": 4,
+  "no_open_call": 0,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Poland",
+  "open_calls": 228,
+  "one_offer": 197,
+  "two_or_three_offers": 31,
+  "four_offers_or_more": 0,
+  "no_open_call": 3,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Spain",
+  "open_calls": 148,
+  "one_offer": 110,
+  "two_or_three_offers": 35,
+  "four_offers_or_more": 3,
+  "no_open_call": 33,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Germany",
+  "open_calls": 122,
+  "one_offer": 84,
+  "two_or_three_offers": 35,
+  "four_offers_or_more": 3,
+  "no_open_call": 92,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "France",
+  "open_calls": 100,
+  "one_offer": 26,
+  "two_or_three_offers": 51,
+  "four_offers_or_more": 23,
+  "no_open_call": 20,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Italy",
+  "open_calls": 86,
+  "one_offer": 55,
+  "two_or_three_offers": 29,
+  "four_offers_or_more": 2,
+  "no_open_call": 9,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Ireland",
+  "open_calls": 51,
+  "one_offer": 18,
+  "two_or_three_offers": 23,
+  "four_offers_or_more": 10,
+  "no_open_call": 0,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Austria",
+  "open_calls": 43,
+  "one_offer": 28,
+  "two_or_three_offers": 11,
+  "four_offers_or_more": 4,
+  "no_open_call": 21,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Sweden",
+  "open_calls": 40,
+  "one_offer": 26,
+  "two_or_three_offers": 10,
+  "four_offers_or_more": 4,
+  "no_open_call": 2,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Switzerland",
+  "open_calls": 39,
+  "one_offer": 8,
+  "two_or_three_offers": 23,
+  "four_offers_or_more": 8,
+  "no_open_call": 0,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Belgium",
+  "open_calls": 34,
+  "one_offer": 18,
+  "two_or_three_offers": 11,
+  "four_offers_or_more": 5,
+  "no_open_call": 7,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Hungary",
+  "open_calls": 33,
+  "one_offer": 9,
+  "two_or_three_offers": 20,
+  "four_offers_or_more": 4,
+  "no_open_call": 0,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Romania",
+  "open_calls": 32,
+  "one_offer": 25,
+  "two_or_three_offers": 7,
+  "four_offers_or_more": 0,
+  "no_open_call": 0,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Estonia",
+  "open_calls": 24,
+  "one_offer": 17,
+  "two_or_three_offers": 6,
+  "four_offers_or_more": 1,
+  "no_open_call": 3,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Norway",
+  "open_calls": 24,
+  "one_offer": 5,
+  "two_or_three_offers": 12,
+  "four_offers_or_more": 7,
+  "no_open_call": 1,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Portugal",
+  "open_calls": 21,
+  "one_offer": 13,
+  "two_or_three_offers": 5,
+  "four_offers_or_more": 3,
+  "no_open_call": 2,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Lithuania",
+  "open_calls": 18,
+  "one_offer": 11,
+  "two_or_three_offers": 6,
+  "four_offers_or_more": 1,
+  "no_open_call": 0,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Slovenia",
+  "open_calls": 17,
+  "one_offer": 13,
+  "two_or_three_offers": 4,
+  "four_offers_or_more": 0,
+  "no_open_call": 0,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Greece",
+  "open_calls": 17,
+  "one_offer": 13,
+  "two_or_three_offers": 3,
+  "four_offers_or_more": 1,
+  "no_open_call": 0,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Netherlands",
+  "open_calls": 12,
+  "one_offer": 5,
+  "two_or_three_offers": 7,
+  "four_offers_or_more": 0,
+  "no_open_call": 28,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Finland",
+  "open_calls": 12,
+  "one_offer": 6,
+  "two_or_three_offers": 5,
+  "four_offers_or_more": 1,
+  "no_open_call": 5,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Latvia",
+  "open_calls": 12,
+  "one_offer": 5,
+  "two_or_three_offers": 6,
+  "four_offers_or_more": 1,
+  "no_open_call": 1,
+  "labweave_page": ""
+ },
+ {
+  "by": "country",
+  "name": "Croatia",
+  "open_calls": 11,
+  "one_offer": 6,
+  "two_or_three_offers": 5,
+  "four_offers_or_more": 0,
+  "no_open_call": 0,
+  "labweave_page": ""
+ }
+]

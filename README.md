@@ -1,16 +1,17 @@
 # Lab instrument prices: what public buyers paid
 
-Makers of lab instruments rarely print a price. Public buyers have to publish what they paid. This dataset puts those purchases side by side: confocal microscopes, sequencers, mass spectrometers, cell sorters, electron microscopes and more, by kind and by model.
+Makers of lab instruments rarely print a price. Public buyers have to publish what they paid. This dataset puts those purchases side by side: confocal microscopes, sequencers, mass spectrometers, freezers, centrifuges, autoclaves and more, by kind and by model.
 
-**Records read: 2026-12-23** · 7,780 purchases · 80 kinds of instrument · 173 models
+**Records read: 2026-12-23** · 10,302 purchases · 112 kinds of instrument · 173 models
 
 | File | What it holds |
 |---|---|
 | [`data/instrument-prices.csv`](data/instrument-prices.csv) / [`json`](data/instrument-prices.json) | One row per instrument or model, region and kind of record: number of records, lowest, lower quarter, middle, upper quarter and highest price |
+| [`data/instrument-offers.csv`](data/instrument-offers.csv) / [`json`](data/instrument-offers.json) | How many offers European public buyers got, by kind of instrument and by country: open calls with one offer, two or three, four or more, and purchases without an open call |
 
 ## The middle price of each kind of instrument
 
-The number of records is in brackets. An empty cell means fewer than 5. US prices are in dollars, European prices in euros.
+The number of records is in brackets. An empty cell means fewer than 5. US prices are in dollars, European prices in euros. Where a kind is often cheaper than $20,000, single purchases of it are mostly missing from the records, so the table shows what each one cost when a buyer ordered several.
 
 ### Light microscopes
 
@@ -137,6 +138,53 @@ The number of records is in brackets. An empty cell means fewer than 5. US price
 | [Ultracentrifuge](https://labweave.co/labs/instruments/ultracentrifuge) | $58,800 (77) |  |  |
 | [Freeze dryer](https://labweave.co/labs/instruments/freeze-dryer) | $30,100 (89) |  |  |
 
+### Freezers, incubators and centrifuges
+
+| Instrument | United States | Europe | Service contract, a year (US) |
+|---|---|---|---|
+| [Ultra-low (-80) freezer](https://labweave.co/labs/instruments/ultra-low-freezer) | $13,400 each (49 orders of several) |  |  |
+| [Liquid nitrogen storage freezer](https://labweave.co/labs/instruments/cryogenic-storage-freezer) | $18,800 each (5 orders of several) |  |  |
+| [CO2 incubator](https://labweave.co/labs/instruments/co2-incubator) | $10,800 each (14 orders of several) |  |  |
+| [Shaking incubator](https://labweave.co/labs/instruments/shaking-incubator) | $16,700 each (9 orders of several) | €23,300 (5) |  |
+| [Growth or climate chamber](https://labweave.co/labs/instruments/growth-chamber) | $15,100 each (41 orders of several) |  | $12,700 (5) |
+| [Anaerobic or hypoxia chamber](https://labweave.co/labs/instruments/anaerobic-chamber) | $35,500 (19) |  | $12,000 (5) |
+| [Centrifuge](https://labweave.co/labs/instruments/centrifuge) | $11,600 each (15 orders of several) |  | $2,600 (17) |
+
+### Sterilizers, cabinets and washers
+
+| Instrument | United States | Europe | Service contract, a year (US) |
+|---|---|---|---|
+| [Autoclave](https://labweave.co/labs/instruments/autoclave) | $47,000 (166) |  | $11,600 (76) |
+| [Biosafety cabinet](https://labweave.co/labs/instruments/biosafety-cabinet) | $10,900 each (27 orders of several) |  |  |
+| [Glove box](https://labweave.co/labs/instruments/glove-box) | $35,400 (42) |  |  |
+| [Laboratory glassware washer](https://labweave.co/labs/instruments/glassware-washer) | $44,500 (42) |  |  |
+| [Cage and rack washer](https://labweave.co/labs/instruments/cage-washer) | $226,000 (22) |  | $10,300 (18) |
+| [Ventilated cage rack](https://labweave.co/labs/instruments/animal-cage-system) | $69,400 (34) |  |  |
+| [Aquatic housing system](https://labweave.co/labs/instruments/aquatic-housing-system) | $50,000 (6) |  |  |
+| [Lab water purification system](https://labweave.co/labs/instruments/water-purification-system) | $18,700 each (15 orders of several) |  | $6,890 (25) |
+
+### Chemistry and sample preparation
+
+| Instrument | United States | Europe | Service contract, a year (US) |
+|---|---|---|---|
+| [Gas chromatograph](https://labweave.co/labs/instruments/gas-chromatograph) | $55,100 (165) | €81,800 (36) | $13,200 (21) |
+| [Ion chromatograph](https://labweave.co/labs/instruments/ion-chromatograph) | $89,300 (78) | €133,000 (15) | $12,800 (42) |
+| [Protein purification system](https://labweave.co/labs/instruments/fplc-system) | $50,200 (32) |  | $6,850 (13) |
+| [Flash and preparative chromatography system](https://labweave.co/labs/instruments/flash-chromatography-system) | $37,400 (26) | €51,900 (8) |  |
+| [Atomic absorption spectrometer](https://labweave.co/labs/instruments/atomic-absorption-spectrometer) | $46,300 (15) |  |  |
+| [Mercury analyzer](https://labweave.co/labs/instruments/mercury-analyzer) | $44,400 (50) |  |  |
+| [Total organic carbon analyzer](https://labweave.co/labs/instruments/toc-analyzer) | $44,700 (59) | €58,800 (6) | $7,670 (6) |
+| [Nutrient and discrete analyzer](https://labweave.co/labs/instruments/nutrient-analyzer) | $61,900 (35) |  |  |
+| [Microwave digestion system](https://labweave.co/labs/instruments/microwave-digester) | $44,200 (50) |  |  |
+| [Solvent extraction system](https://labweave.co/labs/instruments/extraction-system) | $51,000 (21) |  |  |
+| [Titrator](https://labweave.co/labs/instruments/titrator) | $50,100 (61) |  | $9,240 (5) |
+| [Scintillation or gamma counter](https://labweave.co/labs/instruments/scintillation-counter) | $56,300 (46) | €107,000 (6) | $9,550 (10) |
+| [DNA or peptide synthesizer](https://labweave.co/labs/instruments/dna-synthesizer) | $95,700 (15) |  | $11,000 (10) |
+| [Tissue homogenizer](https://labweave.co/labs/instruments/tissue-homogenizer) | $32,100 (62) | €27,900 (5) | $17,300 (11) |
+| [Laboratory oven](https://labweave.co/labs/instruments/lab-oven) | $19,900 each (5 orders of several) |  |  |
+| [Laboratory gas generator](https://labweave.co/labs/instruments/gas-generator) | $21,500 each (7 orders of several) |  | $7,090 (34) |
+| [Electrophysiology system](https://labweave.co/labs/instruments/electrophysiology-rig) | $60,900 (22) | €265,000 (5) |  |
+
 ## Models with the most purchases
 
 | Model | United States | Europe | Service contract, a year (US) |
@@ -182,11 +230,32 @@ The number of records is in brackets. An empty cell means fewer than 5. US price
 | [iSeq 100](https://labweave.co/labs/instruments/iseq-100) | $22,300 (25) |  |  |
 | [Bio-Rad QX200](https://labweave.co/labs/instruments/bio-rad-qx200) | $119,000 (25) |  | $17,900 (45) |
 
+## How many companies bid
+
+Of 1,455 open calls for lab instruments in Europe that led to a purchase, **945 got a single offer (65%)**. Another 251 instruments were bought without an open call. A call that nobody answered has no award, so it is not counted. [What this means for sellers and buyers](https://labweave.co/blog/sell-lab-equipment-to-universities).
+
+| Country | Open calls | Got one offer |
+|---|---|---|
+| Poland | 228 | 86% |
+| Czechia | 302 | 78% |
+| Romania | 32 | 78% |
+| Spain | 148 | 74% |
+| Germany | 122 | 69% |
+| Austria | 43 | 65% |
+| Sweden | 40 | 65% |
+| Italy | 86 | 64% |
+| Belgium | 34 | 53% |
+| Ireland | 51 | 35% |
+| Hungary | 33 | 27% |
+| France | 100 | 26% |
+| Switzerland | 39 | 21% |
+
 ## How it was made
 
 - US purchases come from [USAspending.gov](https://www.usaspending.gov): federal contracts for laboratory and optical instruments from $20,000, and maintenance contracts from $10,000, since 2019. European purchases come from award notices with one lot on [Tenders Electronic Daily](https://ted.europa.eu), since 2024.
 - An AI model read what each record says was bought. Every line it filed was read a second time, and a stronger model decided where the two readings differed. Some records were not read, and records that name no clear instrument are left out.
 - A price is the contract's total divided by the number of instruments. It can include accessories, installation, training or service years. A service contract's price is its total divided by its years and instruments.
+- In the files, rows named "price of a new one, each in orders of several" count only purchases of two or more. For cheap equipment they come closest to what one costs, because a single purchase under $20,000 is not in the records.
 - Prices far from all others of their kind are left out: they are usually a part, a fleet or a slip in the record.
 - Universities, hospitals and other bodies below central government in the EU have to publish a purchase only from €216,000 up, so many cheaper ones are missing from the European numbers.
 - European amounts are converted to euros at the European Central Bank's rate of 2026-12-22. Dollars and euros are never mixed.
@@ -194,13 +263,13 @@ The number of records is in brackets. An empty cell means fewer than 5. US price
 ## Use it
 
 - **You have a quote:** open your instrument on [Labweave](https://labweave.co/labs/instruments), type the amount and see how many buyers paid less. Every purchase leads to its official record.
-- **You write a budget or a grant:** [what lab equipment costs](https://labweave.co/blog/lab-equipment-cost) explains what moves the price, and what the years after the purchase cost.
+- **You write a budget or a grant:** [what lab equipment costs](https://labweave.co/blog/lab-equipment-cost) explains what moves the price, and what the years after the purchase cost. [The price list for everyday equipment](https://labweave.co/blog/lab-equipment-price-list) adds up a first cell culture lab.
 - **You may not need to own one:** each page lists the labs that have the instrument and take outside work.
 
 A number that looks wrong is worth an issue here.
 
 ## Cite and license
 
-Labweave. *Prices of laboratory instruments in public purchases, US and Europe* [Data set]. https://labweave.co/labs/instruments
+Labweave. *Prices of laboratory instruments in public purchases, US and Europe* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25557229](https://doi.org/10.5281/zenodo.25557229)
 
 The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Labweave is not connected to the makers, the sellers or the buyers.
