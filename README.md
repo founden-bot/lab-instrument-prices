@@ -455,3 +455,11 @@ A number that looks wrong is worth an issue here.
 Labweave. *Prices of laboratory instruments in public purchases, US and Europe* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25557229](https://doi.org/10.5281/zenodo.25557229)
 
 The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Labweave is not connected to the makers, the sellers or the buyers.
+
+## Live Q1 2027 benchtop, budget, and CRO tools
+
+- [Used and benchtop lab equipment prices (105 equipment classes, 13 verified new benchtop classes)](https://labweave.co/labs/instruments/used)
+- [Q1 2027 lab equipment grant budget calculator (US and Europe)](https://labweave.co/labs/instruments/budget)
+- [Compare fee-for-service cores and commercial CROs across 44 experiments](https://labweave.co/labs/compare)
+- [Figshare Q1 2027 Lab Pricing Summary (DOI 10.6084/m9.figshare.35494204)](https://doi.org/10.6084/m9.figshare.35494204)
+- [Hosted keyless MCP server for AI assistants (`https://labweave.co/api/mcp`)](https://labweave.co/assistants)
