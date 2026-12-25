@@ -443,6 +443,13 @@ A fiscal year runs from October to September. The file also has each agency, kin
 
 A number that looks wrong is worth an issue here.
 
+## Related Labweave open data and registries
+
+- [Compare labs across 44 experiments (pricing, turnaround, accepted samples)](https://labweave.co/labs/compare)
+- [Q1 2027 Lab Pricing Summary (Zenodo DOI 10.5281/zenodo.25637917)](https://doi.org/10.5281/zenodo.25637917)
+- [ELIXIR bio.tools entry (labweave_lab_comparator)](https://bio.tools/labweave_lab_comparator)
+- [FAIRsharing open database record (9566)](https://fairsharing.org/9566)
+
 ## Cite and license
 
 Labweave. *Prices of laboratory instruments in public purchases, US and Europe* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25557229](https://doi.org/10.5281/zenodo.25557229)
