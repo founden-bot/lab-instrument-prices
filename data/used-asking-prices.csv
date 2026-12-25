@@ -1,0 +1,123 @@
+kind,instrument,model,region,currency,offers,lower_quarter,middle,upper_quarter,page
+confocal-microscope,Confocal microscope,,EU,EUR,16,10452,14633,26876,https://labweave.co/labs/instruments/used/confocal-microscope
+fluorescence-microscope,Fluorescence microscope,,US,USD,14,7049,7748,11124,https://labweave.co/labs/instruments/used/fluorescence-microscope
+fluorescence-microscope,Fluorescence microscope,,EU,EUR,21,2688,4499,7167,https://labweave.co/labs/instruments/used/fluorescence-microscope
+high-content-imager,High-content imager,,EU,EUR,5,15528,21501,23890,https://labweave.co/labs/instruments/used/high-content-imager
+flow-cytometer,Flow cytometer,,EU,EUR,31,5486,10995,14973,https://labweave.co/labs/instruments/used/flow-cytometer
+dna-sequencer,Short-read sequencer,,US,USD,5,5479,5495,6495,https://labweave.co/labs/instruments/used/dna-sequencer
+dna-sequencer,Short-read sequencer,,EU,EUR,21,5972,12659,24998,https://labweave.co/labs/instruments/used/dna-sequencer
+dna-sequencer,Short-read sequencer,NextSeq 550,EU,EUR,5,5972,7167,12659,https://labweave.co/labs/instruments/used/dna-sequencer
+capillary-sequencer,Capillary sequencer,,EU,EUR,5,2389,3524,3583,https://labweave.co/labs/instruments/used/capillary-sequencer
+qpcr-system,Real-time PCR system,,US,USD,29,4849,7165,9749,https://labweave.co/labs/instruments/used/qpcr-system
+qpcr-system,Real-time PCR system,,EU,EUR,32,4906,6329,9123,https://labweave.co/labs/instruments/used/qpcr-system
+nucleic-acid-extractor,Automated DNA and RNA extractor,,US,USD,10,3847,5495,7621,https://labweave.co/labs/instruments/used/nucleic-acid-extractor
+nucleic-acid-extractor,Automated DNA and RNA extractor,,EU,EUR,26,6452,11049,13608,https://labweave.co/labs/instruments/used/nucleic-acid-extractor
+nucleic-acid-extractor,Automated DNA and RNA extractor,QIAcube,EU,EUR,5,2389,6960,7499,https://labweave.co/labs/instruments/used/nucleic-acid-extractor
+nucleic-acid-analyzer,DNA and RNA fragment analyzer,,US,USD,9,4300,6010,6370,https://labweave.co/labs/instruments/used/nucleic-acid-analyzer
+nucleic-acid-analyzer,DNA and RNA fragment analyzer,Agilent Bioanalyzer,US,USD,6,4461,6003,6180,https://labweave.co/labs/instruments/used/nucleic-acid-analyzer
+nucleic-acid-analyzer,DNA and RNA fragment analyzer,,EU,EUR,13,2986,4181,6330,https://labweave.co/labs/instruments/used/nucleic-acid-analyzer
+qtof-mass-spectrometer,Q-TOF mass spectrometer,,EU,EUR,5,23890,23890,44793,https://labweave.co/labs/instruments/used/qtof-mass-spectrometer
+triple-quadrupole-mass-spectrometer,Triple quadrupole mass spectrometer,,US,USD,38,26250,57497,107495,https://labweave.co/labs/instruments/used/triple-quadrupole-mass-spectrometer
+triple-quadrupole-mass-spectrometer,Triple quadrupole mass spectrometer,Agilent 6470,US,USD,5,93500,99995,109995,https://labweave.co/labs/instruments/used/triple-quadrupole-mass-spectrometer
+triple-quadrupole-mass-spectrometer,Triple quadrupole mass spectrometer,,EU,EUR,10,13824,26920,38958,https://labweave.co/labs/instruments/used/triple-quadrupole-mass-spectrometer
+gc-ms,GC-MS system,,US,USD,22,40748,56495,75549,https://labweave.co/labs/instruments/used/gc-ms
+gc-ms,GC-MS system,Agilent GC-MS,US,USD,5,69995,69995,69999,https://labweave.co/labs/instruments/used/gc-ms
+gc-ms,GC-MS system,,EU,EUR,12,14198,17917,23964,https://labweave.co/labs/instruments/used/gc-ms
+icp-ms,ICP-MS system,,US,USD,6,52498,74995,95995,https://labweave.co/labs/instruments/used/icp-ms
+hplc-system,HPLC system,,US,USD,41,15995,22500,39995,https://labweave.co/labs/instruments/used/hplc-system
+hplc-system,HPLC system,Waters ACQUITY,US,USD,5,12989,24995,24999,https://labweave.co/labs/instruments/used/hplc-system
+hplc-system,HPLC system,Agilent 1260 Infinity,US,USD,13,37495,39995,41635,https://labweave.co/labs/instruments/used/hplc-system
+hplc-system,HPLC system,,EU,EUR,62,4484,7191,10550,https://labweave.co/labs/instruments/used/hplc-system
+hplc-system,HPLC system,Waters ACQUITY,EU,EUR,7,7880,11945,37925,https://labweave.co/labs/instruments/used/hplc-system
+spr-instrument,SPR instrument,,EU,EUR,5,4181,8227,10000,https://labweave.co/labs/instruments/used/spr-instrument
+particle-size-analyzer,Particle size analyzer,,US,USD,5,13687,19997,21999,https://labweave.co/labs/instruments/used/particle-size-analyzer
+particle-size-analyzer,Particle size analyzer,,EU,EUR,8,5674,9471,16124,https://labweave.co/labs/instruments/used/particle-size-analyzer
+ftir-spectrometer,FTIR spectrometer,,EU,EUR,11,4181,7167,21800,https://labweave.co/labs/instruments/used/ftir-spectrometer
+uv-vis-spectrophotometer,UV-Vis spectrophotometer,,US,USD,23,4660,6900,9000,https://labweave.co/labs/instruments/used/uv-vis-spectrophotometer
+uv-vis-spectrophotometer,UV-Vis spectrophotometer,,EU,EUR,29,2688,3450,4500,https://labweave.co/labs/instruments/used/uv-vis-spectrophotometer
+rheometer,Rheometer,,EU,EUR,11,3500,4778,18909,https://labweave.co/labs/instruments/used/rheometer
+mechanical-tester,Mechanical testing machine,,EU,EUR,7,3285,3750,8959,https://labweave.co/labs/instruments/used/mechanical-tester
+liquid-handling-robot,Liquid handling robot,,US,USD,21,5914,7839,12000,https://labweave.co/labs/instruments/used/liquid-handling-robot
+liquid-handling-robot,Liquid handling robot,,EU,EUR,55,4306,8899,17888,https://labweave.co/labs/instruments/used/liquid-handling-robot
+liquid-handling-robot,Liquid handling robot,Hamilton STAR,EU,EUR,10,17873,21952,31199,https://labweave.co/labs/instruments/used/liquid-handling-robot
+liquid-handling-robot,Liquid handling robot,Eppendorf epMotion,EU,EUR,5,5972,9795,9995,https://labweave.co/labs/instruments/used/liquid-handling-robot
+liquid-handling-robot,Liquid handling robot,Revvity JANUS,EU,EUR,9,2389,3583,4430,https://labweave.co/labs/instruments/used/liquid-handling-robot
+liquid-handling-robot,Liquid handling robot,Tecan Freedom EVO,EU,EUR,9,9556,13438,17320,https://labweave.co/labs/instruments/used/liquid-handling-robot
+plate-reader,Plate reader,,US,USD,60,2988,5245,12000,https://labweave.co/labs/instruments/used/plate-reader
+plate-reader,Plate reader,BioTek Synergy,US,USD,5,10995,12710,15000,https://labweave.co/labs/instruments/used/plate-reader
+plate-reader,Plate reader,,EU,EUR,28,2872,5696,9556,https://labweave.co/labs/instruments/used/plate-reader
+multiplex-immunoassay-reader,Multiplex immunoassay reader,,EU,EUR,7,3124,5375,8660,https://labweave.co/labs/instruments/used/multiplex-immunoassay-reader
+protein-analyzer,Automated western blot system,,EU,EUR,5,7900,9556,14500,https://labweave.co/labs/instruments/used/protein-analyzer
+gel-and-blot-imager,Gel and blot imager,,US,USD,9,7495,10000,12695,https://labweave.co/labs/instruments/used/gel-and-blot-imager
+gel-and-blot-imager,Gel and blot imager,,EU,EUR,20,1797,3217,11550,https://labweave.co/labs/instruments/used/gel-and-blot-imager
+laser-microdissection-system,Laser microdissection system,,EU,EUR,7,2389,2401,10154,https://labweave.co/labs/instruments/used/laser-microdissection-system
+cryostat,Cryostat,,US,USD,12,8125,11645,20000,https://labweave.co/labs/instruments/used/cryostat
+cryostat,Cryostat,,EU,EUR,12,2912,4151,4315,https://labweave.co/labs/instruments/used/cryostat
+slide-stainer,Automated slide stainer,,US,USD,13,3850,7000,7499,https://labweave.co/labs/instruments/used/slide-stainer
+slide-stainer,Automated slide stainer,Leica BOND RX,US,USD,5,7499,15000,20000,https://labweave.co/labs/instruments/used/slide-stainer
+slide-stainer,Automated slide stainer,,EU,EUR,7,3614,3999,5978,https://labweave.co/labs/instruments/used/slide-stainer
+tissue-processor,Tissue processor,,US,USD,5,5695,23995,25000,https://labweave.co/labs/instruments/used/tissue-processor
+bioreactor,Bioreactor,,US,USD,14,2591,7995,16370,https://labweave.co/labs/instruments/used/bioreactor
+bioreactor,Bioreactor,,EU,EUR,19,4938,12369,35835,https://labweave.co/labs/instruments/used/bioreactor
+ultracentrifuge,Ultracentrifuge,,US,USD,35,8245,12495,17341,https://labweave.co/labs/instruments/used/ultracentrifuge
+ultracentrifuge,Ultracentrifuge,Beckman Optima XPN,US,USD,5,24995,25000,36867,https://labweave.co/labs/instruments/used/ultracentrifuge
+ultracentrifuge,Ultracentrifuge,Thermo Sorvall WX,US,USD,5,9795,16995,17687,https://labweave.co/labs/instruments/used/ultracentrifuge
+freeze-dryer,Freeze dryer,,US,USD,44,8894,13888,30000,https://labweave.co/labs/instruments/used/freeze-dryer
+freeze-dryer,Freeze dryer,Labconco FreeZone,US,USD,19,8725,11750,16820,https://labweave.co/labs/instruments/used/freeze-dryer
+freeze-dryer,Freeze dryer,SP VirTis,US,USD,22,10050,14838,35875,https://labweave.co/labs/instruments/used/freeze-dryer
+freeze-dryer,Freeze dryer,,EU,EUR,7,4500,6999,8099,https://labweave.co/labs/instruments/used/freeze-dryer
+ultra-low-freezer,Ultra-low (-80) freezer,,US,USD,52,4011,5950,7500,https://labweave.co/labs/instruments/used/ultra-low-freezer
+ultra-low-freezer,Ultra-low (-80) freezer,,EU,EUR,65,2986,3485,4181,https://labweave.co/labs/instruments/used/ultra-low-freezer
+cryogenic-storage-freezer,Liquid nitrogen storage freezer,,US,USD,24,3849,5548,8371,https://labweave.co/labs/instruments/used/cryogenic-storage-freezer
+cryogenic-storage-freezer,Liquid nitrogen storage freezer,,EU,EUR,20,4479,7182,10267,https://labweave.co/labs/instruments/used/cryogenic-storage-freezer
+controlled-rate-freezer,Controlled-rate freezer,,US,USD,9,3170,4249,9800,https://labweave.co/labs/instruments/used/controlled-rate-freezer
+lab-refrigerator,Laboratory refrigerator or -20 freezer,,US,USD,95,2173,2995,3775,https://labweave.co/labs/instruments/used/lab-refrigerator
+lab-refrigerator,Laboratory refrigerator or -20 freezer,,EU,EUR,41,1850,2015,2850,https://labweave.co/labs/instruments/used/lab-refrigerator
+co2-incubator,CO2 incubator,,US,USD,128,2750,3931,4773,https://labweave.co/labs/instruments/used/co2-incubator
+co2-incubator,CO2 incubator,,EU,EUR,30,2950,4800,5983,https://labweave.co/labs/instruments/used/co2-incubator
+shaking-incubator,Shaking incubator,,US,USD,91,3775,5440,8995,https://labweave.co/labs/instruments/used/shaking-incubator
+shaking-incubator,Shaking incubator,,EU,EUR,16,2421,3785,6495,https://labweave.co/labs/instruments/used/shaking-incubator
+growth-chamber,Growth or climate chamber,,US,USD,17,6900,7900,9800,https://labweave.co/labs/instruments/used/growth-chamber
+growth-chamber,Growth or climate chamber,,EU,EUR,13,4500,9556,14950,https://labweave.co/labs/instruments/used/growth-chamber
+anaerobic-chamber,Anaerobic or hypoxia chamber,,US,USD,5,4950,5800,12500,https://labweave.co/labs/instruments/used/anaerobic-chamber
+centrifuge,Centrifuge,,US,USD,300,3062,4813,7321,https://labweave.co/labs/instruments/used/centrifuge
+centrifuge,Centrifuge,,EU,EUR,71,1999,2750,3750,https://labweave.co/labs/instruments/used/centrifuge
+autoclave,Autoclave,,US,USD,20,4814,5700,9671,https://labweave.co/labs/instruments/used/autoclave
+autoclave,Autoclave,,EU,EUR,30,2343,4032,7113,https://labweave.co/labs/instruments/used/autoclave
+biosafety-cabinet,Biosafety cabinet,,US,USD,62,4995,7450,8500,https://labweave.co/labs/instruments/used/biosafety-cabinet
+biosafety-cabinet,Biosafety cabinet,,EU,EUR,41,2986,4449,5913,https://labweave.co/labs/instruments/used/biosafety-cabinet
+clean-bench,Laminar flow clean bench,,US,USD,19,2750,3995,5400,https://labweave.co/labs/instruments/used/clean-bench
+clean-bench,Laminar flow clean bench,,EU,EUR,14,2989,3724,4310,https://labweave.co/labs/instruments/used/clean-bench
+fume-hood,Fume hood,,US,USD,45,3750,5100,6900,https://labweave.co/labs/instruments/used/fume-hood
+fume-hood,Fume hood,,EU,EUR,12,2977,3125,3562,https://labweave.co/labs/instruments/used/fume-hood
+glove-box,Glove box,,US,USD,6,6150,6525,7238,https://labweave.co/labs/instruments/used/glove-box
+glassware-washer,Laboratory glassware washer,,US,USD,14,5100,6500,6850,https://labweave.co/labs/instruments/used/glassware-washer
+glassware-washer,Laboratory glassware washer,,EU,EUR,10,3142,4689,5469,https://labweave.co/labs/instruments/used/glassware-washer
+water-purification-system,Lab water purification system,,US,USD,24,2575,4589,7124,https://labweave.co/labs/instruments/used/water-purification-system
+water-purification-system,Lab water purification system,,EU,EUR,23,2225,2750,3975,https://labweave.co/labs/instruments/used/water-purification-system
+gas-chromatograph,Gas chromatograph,,US,USD,31,8950,14995,21248,https://labweave.co/labs/instruments/used/gas-chromatograph
+gas-chromatograph,Gas chromatograph,,EU,EUR,26,2986,5098,7841,https://labweave.co/labs/instruments/used/gas-chromatograph
+ion-chromatograph,Ion chromatograph,,EU,EUR,8,7465,9678,13438,https://labweave.co/labs/instruments/used/ion-chromatograph
+fplc-system,Protein purification system,,US,USD,33,13995,21590,55995,https://labweave.co/labs/instruments/used/fplc-system
+fplc-system,Protein purification system,Cytiva AKTA,US,USD,16,27204,50170,64745,https://labweave.co/labs/instruments/used/fplc-system
+fplc-system,Protein purification system,,EU,EUR,27,3542,7500,10450,https://labweave.co/labs/instruments/used/fplc-system
+fplc-system,Protein purification system,Cytiva AKTA,EU,EUR,9,7500,9950,37507,https://labweave.co/labs/instruments/used/fplc-system
+flash-chromatography-system,Flash and preparative chromatography system,,US,USD,7,5965,17500,19999,https://labweave.co/labs/instruments/used/flash-chromatography-system
+flash-chromatography-system,Flash and preparative chromatography system,,EU,EUR,9,5750,11945,19999,https://labweave.co/labs/instruments/used/flash-chromatography-system
+atomic-absorption-spectrometer,Atomic absorption spectrometer,,EU,EUR,5,4430,5571,12539,https://labweave.co/labs/instruments/used/atomic-absorption-spectrometer
+toc-analyzer,Total organic carbon analyzer,,EU,EUR,5,4778,7999,15822,https://labweave.co/labs/instruments/used/toc-analyzer
+evaporator,Solvent evaporator,,US,USD,67,4973,6150,8175,https://labweave.co/labs/instruments/used/evaporator
+evaporator,Solvent evaporator,,EU,EUR,25,2499,2986,4250,https://labweave.co/labs/instruments/used/evaporator
+titrator,Titrator,,EU,EUR,5,4778,6329,11945,https://labweave.co/labs/instruments/used/titrator
+scintillation-counter,Scintillation or gamma counter,,EU,EUR,5,2389,2389,9556,https://labweave.co/labs/instruments/used/scintillation-counter
+thermal-cycler,Thermal cycler,,US,USD,48,2193,2730,4175,https://labweave.co/labs/instruments/used/thermal-cycler
+thermal-cycler,Thermal cycler,,EU,EUR,15,3600,4810,8075,https://labweave.co/labs/instruments/used/thermal-cycler
+tissue-homogenizer,Tissue homogenizer,,US,USD,57,2540,7800,17000,https://labweave.co/labs/instruments/used/tissue-homogenizer
+tissue-homogenizer,Tissue homogenizer,,EU,EUR,28,2389,3774,7042,https://labweave.co/labs/instruments/used/tissue-homogenizer
+microtome,Microtome,,US,USD,19,4498,7900,10085,https://labweave.co/labs/instruments/used/microtome
+microtome,Microtome,,EU,EUR,10,2389,3554,5375,https://labweave.co/labs/instruments/used/microtome
+stereo-microscope,Stereo microscope,,US,USD,11,2075,2250,2563,https://labweave.co/labs/instruments/used/stereo-microscope
+lab-furnace,Laboratory furnace,,EU,EUR,12,2452,5462,6967,https://labweave.co/labs/instruments/used/lab-furnace
+lab-oven,Laboratory oven,,US,USD,19,1950,2650,3598,https://labweave.co/labs/instruments/used/lab-oven
+lab-oven,Laboratory oven,,EU,EUR,10,1750,2142,3639,https://labweave.co/labs/instruments/used/lab-oven
+gas-generator,Laboratory gas generator,,EU,EUR,14,2883,4181,6315,https://labweave.co/labs/instruments/used/gas-generator
