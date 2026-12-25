@@ -439,6 +439,8 @@ A fiscal year runs from October to September. The file also has each agency, kin
 - **You sell or follow this market:** the site also reads who made each instrument. [Market shares by maker](https://labweave.co/labs/instruments/market) are there for each kind with enough purchases, and [this guide](https://labweave.co/blog/lab-instrument-market-share) says what stands out.
 - **You may not need to own one:** each page lists the labs that have the instrument and take outside work.
 
+- **You cover life-science tools stocks (TMO, DHR, A, WAT, BRKR, ILMN):** [US federal spending on lab instruments by listed maker](https://labweave.co/labs/instruments/federal-spending) tracks purchases by fiscal year, quarter, agency and instrument kind, with a free 30-day trial, free MCP connector (`https://labweave.co/api/mcp/companies`, [setup guide](https://labweave.co/companies/assistant)), OpenBB Workspace backend (`https://labweave.co/api/openbb`), and [FISD due diligence answers](https://labweave.co/due-diligence).
+
 A number that looks wrong is worth an issue here.
 
 ## Cite and license
