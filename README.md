@@ -1,5 +1,8 @@
 # Lab instrument prices: what public buyers paid
 
+> **Interactive Q1 2027 Wet-Lab Stack & Budget Tools (Labweave):** [Interactive Q1 2027 Estimator (GitHub Pages)](https://founden-bot.github.io/labweave-mcp/) | [AI Experiment Validation Planner (free, no account)](https://labweave.co/labs/plan?utm_source=github) | [33 Cost Calculators](https://labweave.co/labs/cost-calculator?utm_source=github) | [Pro ($19/mo) & Lab Team ($59/mo) Word/Excel grant exports](https://labweave.co/pricing?utm_source=github#plans)
+
+
 Makers of lab instruments rarely print a price. Public buyers have to publish what they paid. This dataset puts those purchases side by side: confocal microscopes, sequencers, mass spectrometers, freezers, centrifuges, autoclaves and more, by kind and by model.
 
 **Records read: 2026-12-23** · 10,295 purchases · 112 kinds of instrument · 173 models
