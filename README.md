@@ -463,3 +463,12 @@ The compiled data and this README are licensed under [CC BY 4.0](https://creativ
 - [Compare fee-for-service cores and commercial CROs across 44 experiments](https://labweave.co/labs/compare)
 - [Figshare Q1 2027 Lab Pricing Summary (DOI 10.6084/m9.figshare.35494204)](https://doi.org/10.6084/m9.figshare.35494204)
 - [Hosted keyless MCP server for AI assistants (`https://labweave.co/api/mcp`)](https://labweave.co/assistants)
+
+## 2026 equipment cost, service-contract, and downtime guides
+
+- [Cost of mass spectrometer downtime and service contracts (522 contracts, 66 one-off repairs)](https://labweave.co/blog/mass-spectrometer-downtime-and-service-cost)
+- [High-content screening system cost: under $200k benchtop imagers to $1.25M confocal builds](https://labweave.co/blog/high-content-imager-cost)
+- [Histology equipment and IHC stainer cost ($26k to $254k)](https://labweave.co/blog/histology-equipment-cost)
+- [Benchtop starter equipment budget template](https://labweave.co/labs/instruments/budget/benchtop-starter)
+- [Figshare Lab Equipment Purchase Prices dataset (DOI 10.6084/m9.figshare.35494264)](https://doi.org/10.6084/m9.figshare.35494264)
+- [ELIXIR bio.tools equipment budget record (labweave_equipment_budget)](https://bio.tools/labweave_equipment_budget)
