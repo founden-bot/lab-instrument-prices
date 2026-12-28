@@ -478,7 +478,7 @@ The compiled data and this README are licensed under [CC BY 4.0](https://creativ
 
 ## AI Experiment Validation Planner, Python/R CLI & Colab Notebook
 
-Turn an AI prediction or computational biology finding into an ordered wet-lab validation plan matched to 226 US and European commercial CROs and university core facilities with published indicative prices, typical turnarounds, and prefilled quote links:
+Turn an AI prediction or computational biology finding into an ordered wet-lab validation plan matched to 356 US and European commercial CROs and university core facilities with published indicative prices, typical turnarounds, and prefilled quote links:
 
 - Interactive web planner (free, no account): https://labweave.co/labs/plan
 - Python CLI (`pip install git+https://github.com/founden-bot/labweave-mcp.git`), R client, Google Colab notebook & keyless MCP server (v0.1.0, MIT): https://github.com/founden-bot/labweave-mcp
