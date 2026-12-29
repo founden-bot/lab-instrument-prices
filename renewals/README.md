@@ -1,6 +1,8 @@
 # Compare equipment service contracts for Q1 2027
 
-[Download the Excel worksheet](https://github.com/founden-bot/lab-instrument-prices/raw/refs/heads/main/renewals/service-renewals.xlsx) or [open the benchmark CSV](service-benchmarks.csv). Both are free.
+[Download the Excel worksheet](https://github.com/founden-bot/lab-instrument-prices/raw/refs/heads/main/renewals/service-renewals.xlsx) or [open the benchmark CSV](service-benchmarks.csv). Both are free. Permanent Zenodo DOI archive (CC BY 4.0): [10.5281/zenodo.25740312](https://doi.org/10.5281/zenodo.25740312).
+
+![US Federal Lab Instrument Service Contracts: Annual Cost Benchmarks (Q1 2027)](service-contracts-q1-2027.png)
 
 Before accepting a renewal, ask both providers what they include for parts, travel, visits and response times. Enter the number of units and the annual cost per unit for each offer on **Renewals**. The first tab totals the bids. For a shared facility, entering the expected billable hours also shows the service cost per booked hour. The difference is the renewal price minus the alternative, so positive means the renewal costs more. No macros or uploads.
 
