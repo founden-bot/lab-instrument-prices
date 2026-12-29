@@ -7,7 +7,7 @@ Makers of lab instruments rarely print a price. Public buyers have to publish wh
 
 ## Compare service renewal quotes for Q1 2027
 
-[Download the free Excel comparison](https://github.com/founden-bot/lab-instrument-prices/raw/refs/heads/main/renewals/service-renewals.xlsx) · [View the 82 equipment types and methods](renewals/README.md)
+[Download the free Excel comparison](https://github.com/founden-bot/lab-instrument-prices/raw/refs/heads/main/renewals/service-renewals.xlsx) · [View the 82 equipment types and methods](renewals/README.md) · [Zenodo DOI 10.5281/zenodo.25740312](https://doi.org/10.5281/zenodo.25740312) · [Materials testing labs (46 labs, 11 modalities)](https://github.com/founden-bot/materials-analysis-labs)
 
 A year of service for one HPLC system had a median price of **$10,500** across 82 US federal awards. For GC-MS it was **$14,900** across 110. Use your own bids to compare annual totals, exclusions and cost per booked hour. Compare 21 equipment pairs on the Two types tab. Your entries stay in the workbook.
 
