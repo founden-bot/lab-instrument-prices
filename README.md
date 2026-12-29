@@ -9,7 +9,7 @@ Makers of lab instruments rarely print a price. Public buyers have to publish wh
 
 [Download the free Excel comparison](https://github.com/founden-bot/lab-instrument-prices/raw/refs/heads/main/renewals/service-renewals.xlsx) · [View the 82 equipment types and methods](renewals/README.md)
 
-A year of service for one HPLC system had a median price of **$10,500** across 82 US federal awards. For GC-MS it was **$14,900** across 110. Use your own bids to compare annual totals, exclusions and cost per booked hour. Your entries stay in the workbook.
+A year of service for one HPLC system had a median price of **$10,500** across 82 US federal awards. For GC-MS it was **$14,900** across 110. Use your own bids to compare annual totals, exclusions and cost per booked hour. Compare 21 equipment pairs on the Two types tab. Your entries stay in the workbook.
 
 [Ask for a US service quote for HPLC and GC-MS](https://labweave.co/labs/instruments/quote?utm_source=github&utm_medium=dataset&utm_campaign=service_q1_2027#service:hplc-system,gc-ms) · [Check support dates](https://labweave.co/labs/instruments/end-of-support/planner?utm_source=github&utm_medium=dataset&utm_campaign=service_q1_2027) · [See a sample procurement report](https://labweave.co/labs/instruments/example?utm_source=github&utm_medium=dataset&utm_campaign=service_q1_2027)
 

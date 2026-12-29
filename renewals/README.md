@@ -18,7 +18,11 @@ Equipment | US awards | Middle half per year | Median | Request a quote
 [Q-TOF mass spectrometer](https://labweave.co/labs/instruments/service-contracts/qtof-mass-spectrometer?utm_source=github&utm_medium=dataset&utm_campaign=service_q1_2027) | 58 | $38,100 to $52,000 | $44,300 | [Ask GMI](https://labweave.co/labs/instruments/quote?utm_source=github&utm_medium=dataset&utm_campaign=service_q1_2027#service:qtof-mass-spectrometer)
 [Triple quadrupole mass spectrometer](https://labweave.co/labs/instruments/service-contracts/triple-quadrupole-mass-spectrometer?utm_source=github&utm_medium=dataset&utm_campaign=service_q1_2027) | 132 | $24,300 to $41,000 | $31,100 | [Ask GMI](https://labweave.co/labs/instruments/quote?utm_source=github&utm_medium=dataset&utm_campaign=service_q1_2027#service:triple-quadrupole-mass-spectrometer)
 
-[Ask about HPLC and GC-MS together](https://labweave.co/labs/instruments/quote?utm_source=github&utm_medium=dataset&utm_campaign=service_q1_2027#service:hplc-system,gc-ms). You can change the selection before submitting.
+## One company or two?
+
+Of the 8 companies with HPLC service awards and the 11 with GC-MS awards, **4 had awards for both**. These can be separate contracts. Before bundling, ask for a price for each line and a total for the pair. Check coverage for the exact models and your location.
+
+[Ask about HPLC and GC-MS together](https://labweave.co/labs/instruments/quote?utm_source=github&utm_medium=dataset&utm_campaign=service_q1_2027#service:hplc-system,gc-ms). You can change the selection before submitting. The **Two types** tab covers [all 21 pairs](service-pairs.csv) of the seven categories above. Each row opens the matching US service form or a free budget for one unit of each.
 
 ## Document the purchase
 
