@@ -5,6 +5,14 @@
 
 Makers of lab instruments rarely print a price. Public buyers have to publish what they paid. This dataset puts those purchases side by side: confocal microscopes, sequencers, mass spectrometers, freezers, centrifuges, autoclaves and more, by kind and by model.
 
+## Compare service renewal quotes for Q1 2027
+
+[Download the free Excel comparison](https://github.com/founden-bot/lab-instrument-prices/raw/refs/heads/main/renewals/service-renewals.xlsx) · [View the 82 equipment types and methods](renewals/README.md)
+
+A year of service for one HPLC system had a median price of **$10,500** across 82 US federal awards. For GC-MS it was **$14,900** across 110. Use your own bids to compare annual totals, exclusions and cost per booked hour. Your entries stay in the workbook.
+
+[Ask for a US service quote for HPLC and GC-MS](https://labweave.co/labs/instruments/quote?utm_source=github&utm_medium=dataset&utm_campaign=service_q1_2027#service:hplc-system,gc-ms) · [Check support dates](https://labweave.co/labs/instruments/end-of-support/planner?utm_source=github&utm_medium=dataset&utm_campaign=service_q1_2027) · [See a sample procurement report](https://labweave.co/labs/instruments/example?utm_source=github&utm_medium=dataset&utm_campaign=service_q1_2027)
+
 **Records read: 2026-12-23** · 10,295 purchases · 112 kinds of instrument · 173 models
 
 | File | What it holds |
