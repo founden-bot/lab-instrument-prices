@@ -2,13 +2,19 @@
 
 [Download the Excel worksheet](https://github.com/founden-bot/lab-instrument-prices/raw/refs/heads/main/renewals/service-renewals.xlsx) or [open the benchmark CSV](service-benchmarks.csv). Both are free. Permanent Zenodo DOI archive (CC BY 4.0): [10.5281/zenodo.25740312](https://doi.org/10.5281/zenodo.25740312).
 
+**Missing a second bid for a US lab?** [Email Labweave about a Q1 renewal](mailto:hello@labweave.co?subject=Q1%20renewal&body=Please%20send%20US%20service%20pricing%20options%20by%20email%20for%20%5Bnumber%5D%20%5Bmaker%20and%20model%5D%20in%20%5Bstate%5D.%20Our%20current%20coverage%20ends%20%5Bdate%5D.%20We%20need%20%5Bnumber%5D%20preventive%20visits%20and%20an%20on-site%20response%20within%20%5Btime%5D.%20Please%20separate%20parts%2C%20labor%2C%20travel%20and%20exclusions%2C%20with%20a%20price%20per%20unit%20and%20a%20total%20for%20the%20year.) or send this to hello@labweave.co with the subject **Q1 renewal**. Replace the brackets. Keep your spreadsheet, serial numbers and existing bids private.
+
+> Please send US service pricing options by email for [number] [maker and model] in [state]. Our current coverage ends [date]. We need [number] preventive visits and an on-site response within [time]. Please separate parts, labor, travel and exclusions, with a price per unit and a total for the year.
+
+We’ll reply by email within one working day with pricing options or questions about coverage. This is free. We ask before sharing your information with a supplier.
+
 ![US Federal Lab Instrument Service Contracts: Annual Cost Benchmarks (Q1 2027)](service-contracts-q1-2027.png)
 
 Before accepting a renewal, ask both providers what they include for parts, travel, visits and response times. Enter the number of units and the annual cost per unit for each offer on **Renewals**. The first tab totals the bids. For a shared facility, entering the expected billable hours also shows the service cost per booked hour. The difference is the renewal price minus the alternative, so positive means the renewal costs more. No macros or uploads.
 
 ## Get a second price
 
-For a US lab, the links open a service request with the equipment selected. Confirm the location and model with GMI. Nothing is sent until you submit the form.
+For a direct supplier quote in the US, use the links in the last column. The full form opens with the equipment selected. Confirm the location and model before submitting.
 
 Equipment | US awards | Middle half per year | Median | Request a quote
 ---|---:|---:|---:|---
