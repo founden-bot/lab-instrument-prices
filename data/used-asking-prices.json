@@ -29,10 +29,10 @@
   "model": "",
   "region": "EU",
   "currency": "EUR",
-  "offers": 21,
-  "lower_quarter": 2688,
-  "middle": 4499,
-  "upper_quarter": 7167,
+  "offers": 22,
+  "lower_quarter": 2912,
+  "middle": 4937,
+  "upper_quarter": 7615,
   "page": "https://labweave.co/labs/instruments/used/fluorescence-microscope"
  },
  {
@@ -986,6 +986,18 @@
  {
   "kind": "centrifuge",
   "instrument": "Centrifuge",
+  "model": "Beckman Avanti",
+  "region": "US",
+  "currency": "USD",
+  "offers": 37,
+  "lower_quarter": 5995,
+  "middle": 8499,
+  "upper_quarter": 11500,
+  "page": "https://labweave.co/labs/instruments/used/centrifuge"
+ },
+ {
+  "kind": "centrifuge",
+  "instrument": "Centrifuge",
   "model": "",
   "region": "EU",
   "currency": "EUR",
@@ -1166,13 +1178,25 @@
  {
   "kind": "gas-chromatograph",
   "instrument": "Gas chromatograph",
+  "model": "Agilent 7890 GC",
+  "region": "US",
+  "currency": "USD",
+  "offers": 5,
+  "lower_quarter": 16995,
+  "middle": 20500,
+  "upper_quarter": 22499,
+  "page": "https://labweave.co/labs/instruments/used/gas-chromatograph"
+ },
+ {
+  "kind": "gas-chromatograph",
+  "instrument": "Gas chromatograph",
   "model": "",
   "region": "EU",
   "currency": "EUR",
-  "offers": 26,
+  "offers": 27,
   "lower_quarter": 2986,
-  "middle": 5098,
-  "upper_quarter": 7841,
+  "middle": 5196,
+  "upper_quarter": 10034,
   "page": "https://labweave.co/labs/instruments/used/gas-chromatograph"
  },
  {
@@ -1373,10 +1397,10 @@
   "model": "",
   "region": "EU",
   "currency": "EUR",
-  "offers": 28,
+  "offers": 30,
   "lower_quarter": 2389,
-  "middle": 3774,
-  "upper_quarter": 7042,
+  "middle": 3750,
+  "upper_quarter": 6241,
   "page": "https://labweave.co/labs/instruments/used/tissue-homogenizer"
  },
  {

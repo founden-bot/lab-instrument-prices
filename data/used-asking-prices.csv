@@ -1,7 +1,7 @@
 kind,instrument,model,region,currency,offers,lower_quarter,middle,upper_quarter,page
 confocal-microscope,Confocal microscope,,EU,EUR,16,10452,14633,26876,https://labweave.co/labs/instruments/used/confocal-microscope
 fluorescence-microscope,Fluorescence microscope,,US,USD,14,7049,7748,11124,https://labweave.co/labs/instruments/used/fluorescence-microscope
-fluorescence-microscope,Fluorescence microscope,,EU,EUR,21,2688,4499,7167,https://labweave.co/labs/instruments/used/fluorescence-microscope
+fluorescence-microscope,Fluorescence microscope,,EU,EUR,22,2912,4937,7615,https://labweave.co/labs/instruments/used/fluorescence-microscope
 high-content-imager,High-content imager,,EU,EUR,5,15528,21501,23890,https://labweave.co/labs/instruments/used/high-content-imager
 flow-cytometer,Flow cytometer,,EU,EUR,31,5486,10995,14973,https://labweave.co/labs/instruments/used/flow-cytometer
 dna-sequencer,Short-read sequencer,,US,USD,5,5479,5495,6495,https://labweave.co/labs/instruments/used/dna-sequencer
@@ -81,6 +81,7 @@ growth-chamber,Growth or climate chamber,,US,USD,17,6900,7900,9800,https://labwe
 growth-chamber,Growth or climate chamber,,EU,EUR,13,4500,9556,14950,https://labweave.co/labs/instruments/used/growth-chamber
 anaerobic-chamber,Anaerobic or hypoxia chamber,,US,USD,5,4950,5800,12500,https://labweave.co/labs/instruments/used/anaerobic-chamber
 centrifuge,Centrifuge,,US,USD,300,3062,4813,7321,https://labweave.co/labs/instruments/used/centrifuge
+centrifuge,Centrifuge,Beckman Avanti,US,USD,37,5995,8499,11500,https://labweave.co/labs/instruments/used/centrifuge
 centrifuge,Centrifuge,,EU,EUR,71,1999,2750,3750,https://labweave.co/labs/instruments/used/centrifuge
 autoclave,Autoclave,,US,USD,20,4814,5700,9671,https://labweave.co/labs/instruments/used/autoclave
 autoclave,Autoclave,,EU,EUR,30,2343,4032,7113,https://labweave.co/labs/instruments/used/autoclave
@@ -96,7 +97,8 @@ glassware-washer,Laboratory glassware washer,,EU,EUR,10,3142,4689,5469,https://l
 water-purification-system,Lab water purification system,,US,USD,24,2575,4589,7124,https://labweave.co/labs/instruments/used/water-purification-system
 water-purification-system,Lab water purification system,,EU,EUR,23,2225,2750,3975,https://labweave.co/labs/instruments/used/water-purification-system
 gas-chromatograph,Gas chromatograph,,US,USD,31,8950,14995,21248,https://labweave.co/labs/instruments/used/gas-chromatograph
-gas-chromatograph,Gas chromatograph,,EU,EUR,26,2986,5098,7841,https://labweave.co/labs/instruments/used/gas-chromatograph
+gas-chromatograph,Gas chromatograph,Agilent 7890 GC,US,USD,5,16995,20500,22499,https://labweave.co/labs/instruments/used/gas-chromatograph
+gas-chromatograph,Gas chromatograph,,EU,EUR,27,2986,5196,10034,https://labweave.co/labs/instruments/used/gas-chromatograph
 ion-chromatograph,Ion chromatograph,,EU,EUR,8,7465,9678,13438,https://labweave.co/labs/instruments/used/ion-chromatograph
 fplc-system,Protein purification system,,US,USD,33,13995,21590,55995,https://labweave.co/labs/instruments/used/fplc-system
 fplc-system,Protein purification system,Cytiva AKTA,US,USD,16,27204,50170,64745,https://labweave.co/labs/instruments/used/fplc-system
@@ -113,7 +115,7 @@ scintillation-counter,Scintillation or gamma counter,,EU,EUR,5,2389,2389,9556,ht
 thermal-cycler,Thermal cycler,,US,USD,48,2193,2730,4175,https://labweave.co/labs/instruments/used/thermal-cycler
 thermal-cycler,Thermal cycler,,EU,EUR,15,3600,4810,8075,https://labweave.co/labs/instruments/used/thermal-cycler
 tissue-homogenizer,Tissue homogenizer,,US,USD,57,2540,7800,17000,https://labweave.co/labs/instruments/used/tissue-homogenizer
-tissue-homogenizer,Tissue homogenizer,,EU,EUR,28,2389,3774,7042,https://labweave.co/labs/instruments/used/tissue-homogenizer
+tissue-homogenizer,Tissue homogenizer,,EU,EUR,30,2389,3750,6241,https://labweave.co/labs/instruments/used/tissue-homogenizer
 microtome,Microtome,,US,USD,19,4498,7900,10085,https://labweave.co/labs/instruments/used/microtome
 microtome,Microtome,,EU,EUR,10,2389,3554,5375,https://labweave.co/labs/instruments/used/microtome
 stereo-microscope,Stereo microscope,,US,USD,11,2075,2250,2563,https://labweave.co/labs/instruments/used/stereo-microscope

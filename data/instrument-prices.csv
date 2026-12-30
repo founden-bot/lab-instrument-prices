@@ -42,7 +42,9 @@ Fluorescence microscope,Light microscopes,Thermo EVOS,price of a new one,United 
 Fluorescence microscope,Light microscopes,Keyence BZ-X800,price of a new one,United States,USD,24,73333,88263,122526,34300,196620,2026-12-23,https://labweave.co/labs/instruments/keyence-bz-x800
 Fluorescence microscope,Light microscopes,Nikon Eclipse Ti2,price of a new one,United States,USD,19,45105,80000,114612,23372,249943,2026-12-23,https://labweave.co/labs/instruments/nikon-eclipse-ti2
 Fluorescence microscope,Light microscopes,Zeiss Axio Observer,price of a new one,United States,USD,18,54951,79945,116917,34227,179295,2026-12-23,https://labweave.co/labs/instruments/zeiss-axio-observer
+Fluorescence microscope,Light microscopes,ECHO Revolve,price of a new one,United States,USD,15,36285,46145,48603,24486,99409,2026-12-23,https://labweave.co/labs/instruments/echo-revolve
 Fluorescence microscope,Light microscopes,Leica THUNDER,price of a new one,United States,USD,11,126738,162858,203104,66000,249995,2026-12-23,https://labweave.co/labs/instruments/leica-thunder
+Fluorescence microscope,Light microscopes,Leica M165 FC,price of a new one,United States,USD,10,45961,49445,62396,24975,84846,2026-12-23,https://labweave.co/labs/instruments/leica-m165-fc
 Fluorescence microscope,Light microscopes,Zeiss Axio Imager,price of a new one,United States,USD,9,84849,89854,97555,47570,127766,2026-12-23,https://labweave.co/labs/instruments/zeiss-axio-imager
 Fluorescence microscope,Light microscopes,Leica DMi8,price of a new one,United States,USD,6,59251,88412,110103,51567,127973,2026-12-23,https://labweave.co/labs/instruments/leica-dmi8
 High-content imager,Light microscopes,,price of a new one,United States,USD,14,543185,639030,884030,175000,1358471,2026-12-23,https://labweave.co/labs/instruments/high-content-imager
@@ -167,6 +169,7 @@ Real-time PCR system,Sequencers and genomics,Applied Biosystems 7500,price of a 
 Real-time PCR system,Sequencers and genomics,Applied Biosystems 7500,"service contract, per year",United States,USD,20,6363,12451,15699,4080,44046,2026-12-23,https://labweave.co/labs/instruments/applied-biosystems-7500
 Real-time PCR system,Sequencers and genomics,QuantStudio 6,price of a new one,United States,USD,21,51568,57000,64883,48000,117168,2026-12-23,https://labweave.co/labs/instruments/quantstudio-6
 Real-time PCR system,Sequencers and genomics,QuantStudio 6,"service contract, per year",United States,USD,13,4590,10065,11273,4119,31025,2026-12-23,https://labweave.co/labs/instruments/quantstudio-6
+Real-time PCR system,Sequencers and genomics,QuantStudio 3,price of a new one,United States,USD,19,24889,25780,27256,21280,57747,2026-12-23,https://labweave.co/labs/instruments/quantstudio-3
 Real-time PCR system,Sequencers and genomics,LightCycler,price of a new one,United States,USD,10,32400,43000,51407,32000,52876,2026-12-23,https://labweave.co/labs/instruments/lightcycler
 Digital PCR system,Sequencers and genomics,,price of a new one,United States,USD,122,52867,65567,103452,25880,329023,2026-12-23,https://labweave.co/labs/instruments/digital-pcr-system
 Digital PCR system,Sequencers and genomics,,price of a new one,Europe,EUR,9,87293,97329,130659,31200,173230,2026-12-23,https://labweave.co/labs/instruments/digital-pcr-system
@@ -175,6 +178,7 @@ Digital PCR system,Sequencers and genomics,QIAcuity,price of a new one,United St
 Digital PCR system,Sequencers and genomics,Bio-Rad QX200,price of a new one,United States,USD,25,100312,118925,141626,38931,329023,2026-12-23,https://labweave.co/labs/instruments/bio-rad-qx200
 Digital PCR system,Sequencers and genomics,Bio-Rad QX200,"service contract, per year",United States,USD,45,14363,17856,23340,5234,40213,2026-12-23,https://labweave.co/labs/instruments/bio-rad-qx200
 Digital PCR system,Sequencers and genomics,QuantStudio Absolute Q,price of a new one,United States,USD,13,60645,65076,96338,49500,173491,2026-12-23,https://labweave.co/labs/instruments/quantstudio-absolute-q
+Digital PCR system,Sequencers and genomics,Bio-Rad QX700,price of a new one,United States,USD,10,56235,59000,59000,49500,100007,2026-12-23,https://labweave.co/labs/instruments/bio-rad-qx700
 Automated DNA and RNA extractor,Sequencers and genomics,,price of a new one,United States,USD,203,33866,52252,68658,21664,180772,2026-12-23,https://labweave.co/labs/instruments/nucleic-acid-extractor
 Automated DNA and RNA extractor,Sequencers and genomics,,price of a new one,Europe,EUR,6,28763,40367,131002,22106,218518,2026-12-23,https://labweave.co/labs/instruments/nucleic-acid-extractor
 Automated DNA and RNA extractor,Sequencers and genomics,,"service contract, per year",United States,USD,31,7565,10698,13087,1495,23480,2026-12-23,https://labweave.co/labs/instruments/nucleic-acid-extractor
@@ -228,7 +232,7 @@ MALDI-TOF mass spectrometer,Mass spectrometers and chromatographs,,price of a ne
 MALDI-TOF mass spectrometer,Mass spectrometers and chromatographs,,"service contract, per year",United States,USD,51,24250,27956,33069,12850,62871,2026-12-23,https://labweave.co/labs/instruments/maldi-tof-mass-spectrometer
 MALDI-TOF mass spectrometer,Mass spectrometers and chromatographs,Bruker MALDI Biotyper,price of a new one,United States,USD,28,219677,230000,253232,115611,290916,2026-12-23,https://labweave.co/labs/instruments/bruker-maldi-biotyper
 MALDI-TOF mass spectrometer,Mass spectrometers and chromatographs,Bruker MALDI Biotyper,"service contract, per year",United States,USD,23,23260,25300,29315,14922,44857,2026-12-23,https://labweave.co/labs/instruments/bruker-maldi-biotyper
-GC-MS system,Mass spectrometers and chromatographs,,price of a new one,United States,USD,216,98575,128314,188602,38235,570453,2026-12-23,https://labweave.co/labs/instruments/gc-ms
+GC-MS system,Mass spectrometers and chromatographs,,price of a new one,United States,USD,214,98176,128314,187965,38235,570453,2026-12-23,https://labweave.co/labs/instruments/gc-ms
 GC-MS system,Mass spectrometers and chromatographs,,price of a new one,Europe,EUR,128,134214,201004,264127,36659,674117,2026-12-23,https://labweave.co/labs/instruments/gc-ms
 GC-MS system,Mass spectrometers and chromatographs,,"service contract, per year",United States,USD,110,10492,14912,19492,2256,51000,2026-12-23,https://labweave.co/labs/instruments/gc-ms
 GC-MS system,Mass spectrometers and chromatographs,Agilent GC-MS,price of a new one,United States,USD,61,88912,111376,133946,48986,216218,2026-12-23,https://labweave.co/labs/instruments/agilent-gc-ms
@@ -291,6 +295,7 @@ X-ray diffractometer,"NMR, X-ray and biophysics",Bruker D2 Phaser,price of a new
 SPR instrument,"NMR, X-ray and biophysics",,price of a new one,United States,USD,20,68084,247378,434247,34066,589100,2026-12-23,https://labweave.co/labs/instruments/spr-instrument
 SPR instrument,"NMR, X-ray and biophysics",,price of a new one,Europe,EUR,10,184644,271893,339269,62617,531231,2026-12-23,https://labweave.co/labs/instruments/spr-instrument
 SPR instrument,"NMR, X-ray and biophysics",,"service contract, per year",United States,USD,29,23125,27351,33675,10868,55955,2026-12-23,https://labweave.co/labs/instruments/spr-instrument
+SPR instrument,"NMR, X-ray and biophysics",Nicoya OpenSPR,price of a new one,United States,USD,5,35169,36836,39989,34066,74103,2026-12-23,https://labweave.co/labs/instruments/nicoya-openspr
 Biolayer interferometer,"NMR, X-ray and biophysics",,price of a new one,United States,USD,31,194149,264925,329430,101424,601763,2026-12-23,https://labweave.co/labs/instruments/bli-instrument
 Biolayer interferometer,"NMR, X-ray and biophysics",,"service contract, per year",United States,USD,19,14494,19739,24734,10150,50363,2026-12-23,https://labweave.co/labs/instruments/bli-instrument
 Biolayer interferometer,"NMR, X-ray and biophysics",Octet,price of a new one,United States,USD,28,200457,264925,345297,101424,601763,2026-12-23,https://labweave.co/labs/instruments/octet
@@ -409,6 +414,7 @@ Plate reader,Automation and assay instruments,EnVision,"service contract, per ye
 Plate reader,Automation and assay instruments,CLARIOstar,price of a new one,United States,USD,24,41344,46855,59722,35955,177418,2026-12-23,https://labweave.co/labs/instruments/clariostar
 Plate reader,Automation and assay instruments,Tecan Spark,price of a new one,United States,USD,19,28038,38699,57774,24912,98422,2026-12-23,https://labweave.co/labs/instruments/tecan-spark
 Plate reader,Automation and assay instruments,Varioskan,price of a new one,United States,USD,16,26915,32478,41025,20053,64058,2026-12-23,https://labweave.co/labs/instruments/varioskan
+Plate reader,Automation and assay instruments,GloMax,price of a new one,United States,USD,15,25867,30597,37643,20068,44575,2026-12-23,https://labweave.co/labs/instruments/glomax
 Multiplex immunoassay reader,Automation and assay instruments,,price of a new one,United States,USD,127,49480,64870,100858,20485,232899,2026-12-23,https://labweave.co/labs/instruments/multiplex-immunoassay-reader
 Multiplex immunoassay reader,Automation and assay instruments,,"service contract, per year",United States,USD,42,9912,14500,22375,5195,60000,2026-12-23,https://labweave.co/labs/instruments/multiplex-immunoassay-reader
 Multiplex immunoassay reader,Automation and assay instruments,Luminex 200,price of a new one,United States,USD,69,47799,65425,101615,21883,154836,2026-12-23,https://labweave.co/labs/instruments/luminex-200
@@ -470,19 +476,26 @@ Shaking incubator,"Freezers, incubators and centrifuges",,price of a new one,Eur
 Growth or climate chamber,"Freezers, incubators and centrifuges",,price of a new one,United States,USD,235,23291,34196,56065,8041,395960,2026-12-23,https://labweave.co/labs/instruments/growth-chamber
 Growth or climate chamber,"Freezers, incubators and centrifuges",,"price of a new one, each in orders of several",United States,USD,41,12067,15095,25081,8041,395960,2026-12-23,https://labweave.co/labs/instruments/growth-chamber
 Growth or climate chamber,"Freezers, incubators and centrifuges",,"service contract, per year",United States,USD,5,10660,12741,69916,6550,119457,2026-12-23,https://labweave.co/labs/instruments/growth-chamber
+Growth or climate chamber,"Freezers, incubators and centrifuges",Conviron PGR15,price of a new one,United States,USD,5,46077,53472,91060,45105,148970,2026-12-23,https://labweave.co/labs/instruments/conviron-pgr15
 Anaerobic or hypoxia chamber,"Freezers, incubators and centrifuges",,price of a new one,United States,USD,19,28381,35492,46312,22945,112978,2026-12-23,https://labweave.co/labs/instruments/anaerobic-chamber
 Anaerobic or hypoxia chamber,"Freezers, incubators and centrifuges",,"service contract, per year",United States,USD,5,10090,11950,11950,3300,11950,2026-12-23,https://labweave.co/labs/instruments/anaerobic-chamber
 Centrifuge,"Freezers, incubators and centrifuges",,price of a new one,United States,USD,233,24123,33876,44923,5341,130407,2026-12-23,https://labweave.co/labs/instruments/centrifuge
 Centrifuge,"Freezers, incubators and centrifuges",,"price of a new one, each in orders of several",United States,USD,15,10082,11642,15089,5341,44582,2026-12-23,https://labweave.co/labs/instruments/centrifuge
 Centrifuge,"Freezers, incubators and centrifuges",,"service contract, per year",United States,USD,17,2280,2602,8087,452,24484,2026-12-23,https://labweave.co/labs/instruments/centrifuge
+Centrifuge,"Freezers, incubators and centrifuges",Beckman Avanti,price of a new one,United States,USD,25,30421,35034,48318,21470,90081,2026-12-23,https://labweave.co/labs/instruments/beckman-avanti
+Centrifuge,"Freezers, incubators and centrifuges",Sorvall LYNX 4000,price of a new one,United States,USD,9,33618,35621,48206,23852,52330,2026-12-23,https://labweave.co/labs/instruments/sorvall-lynx-4000
+Centrifuge,"Freezers, incubators and centrifuges",Sorvall LYNX 6000,price of a new one,United States,USD,9,33407,38752,48565,29060,57527,2026-12-23,https://labweave.co/labs/instruments/sorvall-lynx-6000
 Autoclave,"Sterilizers, cabinets and washers",,price of a new one,United States,USD,166,30492,46994,67312,10264,145899,2026-12-23,https://labweave.co/labs/instruments/autoclave
 Autoclave,"Sterilizers, cabinets and washers",,"service contract, per year",United States,USD,76,8079,11579,16077,3044,112592,2026-12-23,https://labweave.co/labs/instruments/autoclave
+Autoclave,"Sterilizers, cabinets and washers",STERIS AMSCO 250LS,price of a new one,United States,USD,23,37023,43240,52496,30332,127973,2026-12-23,https://labweave.co/labs/instruments/steris-amsco-250ls
+Autoclave,"Sterilizers, cabinets and washers",STERIS AMSCO 630LS,price of a new one,United States,USD,5,59602,64577,91247,55688,91323,2026-12-23,https://labweave.co/labs/instruments/steris-amsco-630ls
 Biosafety cabinet,"Sterilizers, cabinets and washers",,price of a new one,United States,USD,80,14946,23287,36469,5397,146260,2026-12-23,https://labweave.co/labs/instruments/biosafety-cabinet
 Biosafety cabinet,"Sterilizers, cabinets and washers",,"price of a new one, each in orders of several",United States,USD,27,8661,10862,14632,5397,23570,2026-12-23,https://labweave.co/labs/instruments/biosafety-cabinet
 Glove box,"Sterilizers, cabinets and washers",,price of a new one,United States,USD,42,27151,35351,49940,12266,200114,2026-12-23,https://labweave.co/labs/instruments/glove-box
-Laboratory glassware washer,"Sterilizers, cabinets and washers",,price of a new one,United States,USD,42,26604,44522,56905,9381,220825,2026-12-23,https://labweave.co/labs/instruments/glassware-washer
+Laboratory glassware washer,"Sterilizers, cabinets and washers",,price of a new one,United States,USD,39,27057,44102,54725,9381,220825,2026-12-23,https://labweave.co/labs/instruments/glassware-washer
+Laboratory glassware washer,"Sterilizers, cabinets and washers",STERIS Reliance 400XLS,price of a new one,United States,USD,6,40159,45372,52948,37357,55088,2026-12-23,https://labweave.co/labs/instruments/steris-reliance-400xls
 Cage and rack washer,"Sterilizers, cabinets and washers",,price of a new one,United States,USD,22,172707,225732,298532,64351,449483,2026-12-23,https://labweave.co/labs/instruments/cage-washer
-Cage and rack washer,"Sterilizers, cabinets and washers",,"service contract, per year",United States,USD,18,8903,10281,13993,3920,27105,2026-12-23,https://labweave.co/labs/instruments/cage-washer
+Cage and rack washer,"Sterilizers, cabinets and washers",,"service contract, per year",United States,USD,16,8813,10002,12313,3920,27105,2026-12-23,https://labweave.co/labs/instruments/cage-washer
 Ventilated cage rack,"Sterilizers, cabinets and washers",,price of a new one,United States,USD,34,37510,69413,152215,16632,688578,2026-12-23,https://labweave.co/labs/instruments/animal-cage-system
 Aquatic housing system,"Sterilizers, cabinets and washers",,price of a new one,United States,USD,6,46952,49967,72845,25254,93140,2026-12-23,https://labweave.co/labs/instruments/aquatic-housing-system
 Lab water purification system,"Sterilizers, cabinets and washers",,price of a new one,United States,USD,68,20954,24949,30212,7500,58419,2026-12-23,https://labweave.co/labs/instruments/water-purification-system
@@ -491,34 +504,49 @@ Lab water purification system,"Sterilizers, cabinets and washers",,"service cont
 Gas chromatograph,Chemistry and sample preparation,,price of a new one,United States,USD,165,39964,55128,81048,20145,321493,2026-12-23,https://labweave.co/labs/instruments/gas-chromatograph
 Gas chromatograph,Chemistry and sample preparation,,price of a new one,Europe,EUR,36,48877,81830,102417,21650,407698,2026-12-23,https://labweave.co/labs/instruments/gas-chromatograph
 Gas chromatograph,Chemistry and sample preparation,,"service contract, per year",United States,USD,21,4988,13224,17342,1974,46145,2026-12-23,https://labweave.co/labs/instruments/gas-chromatograph
+Gas chromatograph,Chemistry and sample preparation,Agilent 8890 GC,price of a new one,United States,USD,39,43831,61612,75294,28664,204562,2026-12-23,https://labweave.co/labs/instruments/agilent-8890-gc
+Gas chromatograph,Chemistry and sample preparation,Agilent 7890 GC,price of a new one,United States,USD,5,49118,54860,59609,46531,76189,2026-12-23,https://labweave.co/labs/instruments/agilent-7890-gc
 Ion chromatograph,Chemistry and sample preparation,,price of a new one,United States,USD,78,56795,89345,104953,20804,198795,2026-12-23,https://labweave.co/labs/instruments/ion-chromatograph
 Ion chromatograph,Chemistry and sample preparation,,price of a new one,Europe,EUR,15,80928,133296,191418,27940,308847,2026-12-23,https://labweave.co/labs/instruments/ion-chromatograph
 Ion chromatograph,Chemistry and sample preparation,,"service contract, per year",United States,USD,42,9894,12811,19418,3711,37668,2026-12-23,https://labweave.co/labs/instruments/ion-chromatograph
+Ion chromatograph,Chemistry and sample preparation,Dionex ICS-6000,price of a new one,United States,USD,6,93379,96812,111049,65230,181497,2026-12-23,https://labweave.co/labs/instruments/dionex-ics-6000
+Ion chromatograph,Chemistry and sample preparation,Dionex ICS-6000,"service contract, per year",United States,USD,6,11166,13404,17094,8424,20443,2026-12-23,https://labweave.co/labs/instruments/dionex-ics-6000
+Ion chromatograph,Chemistry and sample preparation,Dionex Integrion,price of a new one,United States,USD,5,46998,51384,52080,44465,72307,2026-12-23,https://labweave.co/labs/instruments/dionex-integrion
 Protein purification system,Chemistry and sample preparation,,price of a new one,United States,USD,146,42612,67381,85608,20256,442611,2026-12-23,https://labweave.co/labs/instruments/fplc-system
 Protein purification system,Chemistry and sample preparation,,price of a new one,Europe,EUR,9,61980,82374,102646,43821,149773,2026-12-23,https://labweave.co/labs/instruments/fplc-system
 Protein purification system,Chemistry and sample preparation,,"service contract, per year",United States,USD,38,5882,8055,14508,3557,21766,2026-12-23,https://labweave.co/labs/instruments/fplc-system
 Protein purification system,Chemistry and sample preparation,Cytiva AKTA,price of a new one,United States,USD,98,44098,68077,87779,20256,206933,2026-12-23,https://labweave.co/labs/instruments/cytiva-akta
 Protein purification system,Chemistry and sample preparation,Cytiva AKTA,"service contract, per year",United States,USD,25,6143,10360,14700,4676,21766,2026-12-23,https://labweave.co/labs/instruments/cytiva-akta
+Protein purification system,Chemistry and sample preparation,Bio-Rad NGC,price of a new one,United States,USD,7,53767,69800,77933,30487,81191,2026-12-23,https://labweave.co/labs/instruments/bio-rad-ngc
 Flash and preparative chromatography system,Chemistry and sample preparation,,price of a new one,United States,USD,26,32190,37398,74512,25889,315293,2026-12-23,https://labweave.co/labs/instruments/flash-chromatography-system
 Flash and preparative chromatography system,Chemistry and sample preparation,,price of a new one,Europe,EUR,8,34604,51913,67579,20319,115754,2026-12-23,https://labweave.co/labs/instruments/flash-chromatography-system
+Flash and preparative chromatography system,Chemistry and sample preparation,CombiFlash NextGen 300+,price of a new one,United States,USD,6,31881,36040,99387,30486,133615,2026-12-23,https://labweave.co/labs/instruments/combiflash-nextgen-300-plus
 Atomic absorption spectrometer,Chemistry and sample preparation,,price of a new one,United States,USD,15,39206,46342,52836,24992,72252,2026-12-23,https://labweave.co/labs/instruments/atomic-absorption-spectrometer
 Mercury analyzer,Chemistry and sample preparation,,price of a new one,United States,USD,50,35660,44434,47865,25432,77900,2026-12-23,https://labweave.co/labs/instruments/mercury-analyzer
 Total organic carbon analyzer,Chemistry and sample preparation,,price of a new one,United States,USD,59,36837,44738,55078,20299,152561,2026-12-23,https://labweave.co/labs/instruments/toc-analyzer
 Total organic carbon analyzer,Chemistry and sample preparation,,price of a new one,Europe,EUR,6,50882,58791,67973,43256,84854,2026-12-23,https://labweave.co/labs/instruments/toc-analyzer
 Total organic carbon analyzer,Chemistry and sample preparation,,"service contract, per year",United States,USD,6,6382,7668,10313,3552,15030,2026-12-23,https://labweave.co/labs/instruments/toc-analyzer
 Nutrient and discrete analyzer,Chemistry and sample preparation,,price of a new one,United States,USD,35,41074,61865,67722,29018,135445,2026-12-23,https://labweave.co/labs/instruments/nutrient-analyzer
+Nutrient and discrete analyzer,Chemistry and sample preparation,SEAL AA500,price of a new one,United States,USD,5,54670,62222,64601,45304,65447,2026-12-23,https://labweave.co/labs/instruments/seal-aa500
 Microwave digestion system,Chemistry and sample preparation,,price of a new one,United States,USD,50,30056,44236,69573,14261,131506,2026-12-23,https://labweave.co/labs/instruments/microwave-digester
 Solvent extraction system,Chemistry and sample preparation,,price of a new one,United States,USD,21,44658,50952,67227,30747,147453,2026-12-23,https://labweave.co/labs/instruments/extraction-system
+Solvent extraction system,Chemistry and sample preparation,Dionex ASE 350,price of a new one,United States,USD,8,46033,51793,55288,30747,76072,2026-12-23,https://labweave.co/labs/instruments/dionex-ase-350
 Titrator,Chemistry and sample preparation,,price of a new one,United States,USD,61,32896,50147,69745,20966,128288,2026-12-23,https://labweave.co/labs/instruments/titrator
 Titrator,Chemistry and sample preparation,,"service contract, per year",United States,USD,5,7320,9244,13800,5719,24503,2026-12-23,https://labweave.co/labs/instruments/titrator
+Titrator,Chemistry and sample preparation,Mettler Toledo Excellence titrator,price of a new one,United States,USD,11,35116,52918,84711,25599,114056,2026-12-23,https://labweave.co/labs/instruments/mettler-toledo-excellence-titrator
 Scintillation or gamma counter,Chemistry and sample preparation,,price of a new one,United States,USD,46,44050,56284,76651,20381,185162,2026-12-23,https://labweave.co/labs/instruments/scintillation-counter
 Scintillation or gamma counter,Chemistry and sample preparation,,price of a new one,Europe,EUR,6,82275,107039,153572,71400,181432,2026-12-23,https://labweave.co/labs/instruments/scintillation-counter
 Scintillation or gamma counter,Chemistry and sample preparation,,"service contract, per year",United States,USD,10,7512,9549,13620,2748,20929,2026-12-23,https://labweave.co/labs/instruments/scintillation-counter
+Scintillation or gamma counter,Chemistry and sample preparation,Wizard2 gamma counter,price of a new one,United States,USD,7,46793,54124,59609,42602,66858,2026-12-23,https://labweave.co/labs/instruments/wizard2-gamma-counter
+Scintillation or gamma counter,Chemistry and sample preparation,Tri-Carb,price of a new one,United States,USD,7,39229,47111,61807,29030,87196,2026-12-23,https://labweave.co/labs/instruments/tri-carb
 DNA or peptide synthesizer,Chemistry and sample preparation,,price of a new one,United States,USD,15,80974,95700,126833,57890,374505,2026-12-23,https://labweave.co/labs/instruments/dna-synthesizer
 DNA or peptide synthesizer,Chemistry and sample preparation,,"service contract, per year",United States,USD,10,10042,10994,12998,7118,31300,2026-12-23,https://labweave.co/labs/instruments/dna-synthesizer
 Tissue homogenizer,Chemistry and sample preparation,,price of a new one,United States,USD,62,24941,32136,61390,11331,226657,2026-12-23,https://labweave.co/labs/instruments/tissue-homogenizer
 Tissue homogenizer,Chemistry and sample preparation,,price of a new one,Europe,EUR,5,23481,27915,42971,22897,78017,2026-12-23,https://labweave.co/labs/instruments/tissue-homogenizer
 Tissue homogenizer,Chemistry and sample preparation,,"service contract, per year",United States,USD,11,12413,17255,18070,10045,113410,2026-12-23,https://labweave.co/labs/instruments/tissue-homogenizer
+Tissue homogenizer,Chemistry and sample preparation,Covaris ME220,price of a new one,United States,USD,7,57967,61059,62632,54985,66064,2026-12-23,https://labweave.co/labs/instruments/covaris-me220
+Tissue homogenizer,Chemistry and sample preparation,Covaris R230,price of a new one,United States,USD,6,100658,107156,122273,92453,226657,2026-12-23,https://labweave.co/labs/instruments/covaris-r230
+Tissue homogenizer,Chemistry and sample preparation,Covaris R230,"service contract, per year",United States,USD,9,14478,17255,17970,10045,18170,2026-12-23,https://labweave.co/labs/instruments/covaris-r230
 Laboratory oven,Chemistry and sample preparation,,price of a new one,United States,USD,24,24265,31596,56074,6253,143057,2026-12-23,https://labweave.co/labs/instruments/lab-oven
 Laboratory oven,Chemistry and sample preparation,,"price of a new one, each in orders of several",United States,USD,5,11505,19946,20995,6253,28094,2026-12-23,https://labweave.co/labs/instruments/lab-oven
 Laboratory gas generator,Chemistry and sample preparation,,price of a new one,United States,USD,72,21742,24650,31228,14022,130103,2026-12-23,https://labweave.co/labs/instruments/gas-generator

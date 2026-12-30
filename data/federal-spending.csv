@@ -1,11 +1,11 @@
 group,name,fiscal_year,purchases,total_usd
 all,All federal agencies,2020,1216,144199959
 all,All federal agencies,2021,1210,152113512
-all,All federal agencies,2022,1098,122175328
-all,All federal agencies,2023,1121,160863826
-all,All federal agencies,2024,956,133433176
+all,All federal agencies,2022,1097,122100702
+all,All federal agencies,2023,1120,160752126
+all,All federal agencies,2024,954,133308086
 all,All federal agencies,2025,673,86514724
-all,All federal agencies,2026,916,139058565
+all,All federal agencies,2026,915,138855974
 quarter,October to December,2023,48,3488897
 quarter,October to December,2024,80,18628127
 quarter,October to December,2025,80,10545788
@@ -14,15 +14,15 @@ quarter,January to March,2023,113,17220971
 quarter,January to March,2024,126,13329454
 quarter,January to March,2025,72,7141691
 quarter,January to March,2026,79,9304760
-quarter,April to June,2023,258,36071303
+quarter,April to June,2023,257,35959603
 quarter,April to June,2024,170,21299812
 quarter,April to June,2025,113,15919084
 quarter,April to June,2026,198,27372861
 quarter,July to September,2023,702,104082655
-quarter,July to September,2024,580,80175783
+quarter,July to September,2024,578,80050693
 quarter,July to September,2025,408,52908161
-quarter,July to September,2026,621,99924755
-agency,National Institutes of Health,2023,257,41167360
+quarter,July to September,2026,620,99722164
+agency,National Institutes of Health,2023,256,41055660
 agency,National Institutes of Health,2024,191,35714394
 agency,National Institutes of Health,2025,95,18171489
 agency,National Institutes of Health,2026,111,24528097
@@ -31,7 +31,7 @@ agency,Agricultural Research Service,2024,181,12925205
 agency,Agricultural Research Service,2025,94,8312830
 agency,Agricultural Research Service,2026,125,9797152
 agency,Defense Logistics Agency,2023,80,5974140
-agency,Defense Logistics Agency,2024,77,6079958
+agency,Defense Logistics Agency,2024,76,6054148
 agency,Defense Logistics Agency,2025,161,18345316
 agency,Defense Logistics Agency,2026,241,32420032
 agency,Department of Veterans Affairs,2023,115,15485360
@@ -39,9 +39,9 @@ agency,Department of Veterans Affairs,2024,60,6255184
 agency,Department of Veterans Affairs,2025,47,4064858
 agency,Department of Veterans Affairs,2026,46,6118850
 agency,Food and Drug Administration,2023,86,17216123
-agency,Food and Drug Administration,2024,61,9333032
+agency,Food and Drug Administration,2024,60,9233752
 agency,Food and Drug Administration,2025,20,3146815
-agency,Food and Drug Administration,2026,74,13515213
+agency,Food and Drug Administration,2026,73,13312622
 agency,Environmental Protection Agency,2023,62,7702559
 agency,Environmental Protection Agency,2024,62,7067212
 agency,Environmental Protection Agency,2025,35,3650062
@@ -250,14 +250,14 @@ instrument,Fluorescence microscope,2023,44,3067644
 instrument,Fluorescence microscope,2024,31,2344502
 instrument,Fluorescence microscope,2025,25,1322488
 instrument,Fluorescence microscope,2026,16,1135759
-instrument,GC-MS system,2023,32,5035924
-instrument,GC-MS system,2024,32,5295094
-instrument,GC-MS system,2025,20,3081061
-instrument,GC-MS system,2026,29,5529922
 instrument,Gel and blot imager,2023,25,1294327
 instrument,Gel and blot imager,2024,29,1182711
 instrument,Gel and blot imager,2025,13,498933
 instrument,Gel and blot imager,2026,45,2297955
+instrument,GC-MS system,2023,32,5035924
+instrument,GC-MS system,2024,31,5195814
+instrument,GC-MS system,2025,20,3081061
+instrument,GC-MS system,2026,28,5327331
 instrument,HPLC system,2023,34,3658444
 instrument,HPLC system,2024,31,2664803
 instrument,HPLC system,2025,13,1148857
@@ -430,14 +430,14 @@ instrument,Confocal microscope,2023,4,2628525
 instrument,Confocal microscope,2024,6,3671688
 instrument,Confocal microscope,2025,2,870070
 instrument,Confocal microscope,2026,11,9022547
-instrument,Laboratory glassware washer,2023,7,433116
-instrument,Laboratory glassware washer,2024,7,392661
-instrument,Laboratory glassware washer,2025,1,21939
-instrument,Laboratory glassware washer,2026,8,362176
 instrument,Total organic carbon analyzer,2023,9,445139
 instrument,Total organic carbon analyzer,2024,4,199524
 instrument,Total organic carbon analyzer,2025,4,294161
 instrument,Total organic carbon analyzer,2026,6,322044
+instrument,Laboratory glassware washer,2023,6,321416
+instrument,Laboratory glassware washer,2024,6,366851
+instrument,Laboratory glassware washer,2025,1,21939
+instrument,Laboratory glassware washer,2026,8,362176
 instrument,Mercury analyzer,2023,5,221554
 instrument,Mercury analyzer,2024,5,215140
 instrument,Mercury analyzer,2025,6,273569
@@ -743,9 +743,9 @@ instrument,Preclinical PET or SPECT scanner,2024,0,0
 instrument,Preclinical PET or SPECT scanner,2025,0,0
 instrument,Preclinical PET or SPECT scanner,2026,1,349500
 listed company,Thermo Fisher Scientific,2023,133,22575209
-listed company,Thermo Fisher Scientific,2024,106,20231104
+listed company,Thermo Fisher Scientific,2024,105,20131824
 listed company,Thermo Fisher Scientific,2025,94,11771949
-listed company,Thermo Fisher Scientific,2026,91,15637441
+listed company,Thermo Fisher Scientific,2026,90,15434850
 listed company,Agilent,2023,112,13737526
 listed company,Agilent,2024,78,9190032
 listed company,Agilent,2025,59,6910811

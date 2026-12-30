@@ -17,22 +17,22 @@
   "group": "all",
   "name": "All federal agencies",
   "fiscal_year": 2022,
-  "purchases": 1098,
-  "total_usd": 122175328
+  "purchases": 1097,
+  "total_usd": 122100702
  },
  {
   "group": "all",
   "name": "All federal agencies",
   "fiscal_year": 2023,
-  "purchases": 1121,
-  "total_usd": 160863826
+  "purchases": 1120,
+  "total_usd": 160752126
  },
  {
   "group": "all",
   "name": "All federal agencies",
   "fiscal_year": 2024,
-  "purchases": 956,
-  "total_usd": 133433176
+  "purchases": 954,
+  "total_usd": 133308086
  },
  {
   "group": "all",
@@ -45,8 +45,8 @@
   "group": "all",
   "name": "All federal agencies",
   "fiscal_year": 2026,
-  "purchases": 916,
-  "total_usd": 139058565
+  "purchases": 915,
+  "total_usd": 138855974
  },
  {
   "group": "quarter",
@@ -108,8 +108,8 @@
   "group": "quarter",
   "name": "April to June",
   "fiscal_year": 2023,
-  "purchases": 258,
-  "total_usd": 36071303
+  "purchases": 257,
+  "total_usd": 35959603
  },
  {
   "group": "quarter",
@@ -143,8 +143,8 @@
   "group": "quarter",
   "name": "July to September",
   "fiscal_year": 2024,
-  "purchases": 580,
-  "total_usd": 80175783
+  "purchases": 578,
+  "total_usd": 80050693
  },
  {
   "group": "quarter",
@@ -157,15 +157,15 @@
   "group": "quarter",
   "name": "July to September",
   "fiscal_year": 2026,
-  "purchases": 621,
-  "total_usd": 99924755
+  "purchases": 620,
+  "total_usd": 99722164
  },
  {
   "group": "agency",
   "name": "National Institutes of Health",
   "fiscal_year": 2023,
-  "purchases": 257,
-  "total_usd": 41167360
+  "purchases": 256,
+  "total_usd": 41055660
  },
  {
   "group": "agency",
@@ -227,8 +227,8 @@
   "group": "agency",
   "name": "Defense Logistics Agency",
   "fiscal_year": 2024,
-  "purchases": 77,
-  "total_usd": 6079958
+  "purchases": 76,
+  "total_usd": 6054148
  },
  {
   "group": "agency",
@@ -283,8 +283,8 @@
   "group": "agency",
   "name": "Food and Drug Administration",
   "fiscal_year": 2024,
-  "purchases": 61,
-  "total_usd": 9333032
+  "purchases": 60,
+  "total_usd": 9233752
  },
  {
   "group": "agency",
@@ -297,8 +297,8 @@
   "group": "agency",
   "name": "Food and Drug Administration",
   "fiscal_year": 2026,
-  "purchases": 74,
-  "total_usd": 13515213
+  "purchases": 73,
+  "total_usd": 13312622
  },
  {
   "group": "agency",
@@ -1758,34 +1758,6 @@
  },
  {
   "group": "instrument",
-  "name": "GC-MS system",
-  "fiscal_year": 2023,
-  "purchases": 32,
-  "total_usd": 5035924
- },
- {
-  "group": "instrument",
-  "name": "GC-MS system",
-  "fiscal_year": 2024,
-  "purchases": 32,
-  "total_usd": 5295094
- },
- {
-  "group": "instrument",
-  "name": "GC-MS system",
-  "fiscal_year": 2025,
-  "purchases": 20,
-  "total_usd": 3081061
- },
- {
-  "group": "instrument",
-  "name": "GC-MS system",
-  "fiscal_year": 2026,
-  "purchases": 29,
-  "total_usd": 5529922
- },
- {
-  "group": "instrument",
   "name": "Gel and blot imager",
   "fiscal_year": 2023,
   "purchases": 25,
@@ -1811,6 +1783,34 @@
   "fiscal_year": 2026,
   "purchases": 45,
   "total_usd": 2297955
+ },
+ {
+  "group": "instrument",
+  "name": "GC-MS system",
+  "fiscal_year": 2023,
+  "purchases": 32,
+  "total_usd": 5035924
+ },
+ {
+  "group": "instrument",
+  "name": "GC-MS system",
+  "fiscal_year": 2024,
+  "purchases": 31,
+  "total_usd": 5195814
+ },
+ {
+  "group": "instrument",
+  "name": "GC-MS system",
+  "fiscal_year": 2025,
+  "purchases": 20,
+  "total_usd": 3081061
+ },
+ {
+  "group": "instrument",
+  "name": "GC-MS system",
+  "fiscal_year": 2026,
+  "purchases": 28,
+  "total_usd": 5327331
  },
  {
   "group": "instrument",
@@ -3018,34 +3018,6 @@
  },
  {
   "group": "instrument",
-  "name": "Laboratory glassware washer",
-  "fiscal_year": 2023,
-  "purchases": 7,
-  "total_usd": 433116
- },
- {
-  "group": "instrument",
-  "name": "Laboratory glassware washer",
-  "fiscal_year": 2024,
-  "purchases": 7,
-  "total_usd": 392661
- },
- {
-  "group": "instrument",
-  "name": "Laboratory glassware washer",
-  "fiscal_year": 2025,
-  "purchases": 1,
-  "total_usd": 21939
- },
- {
-  "group": "instrument",
-  "name": "Laboratory glassware washer",
-  "fiscal_year": 2026,
-  "purchases": 8,
-  "total_usd": 362176
- },
- {
-  "group": "instrument",
   "name": "Total organic carbon analyzer",
   "fiscal_year": 2023,
   "purchases": 9,
@@ -3071,6 +3043,34 @@
   "fiscal_year": 2026,
   "purchases": 6,
   "total_usd": 322044
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory glassware washer",
+  "fiscal_year": 2023,
+  "purchases": 6,
+  "total_usd": 321416
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory glassware washer",
+  "fiscal_year": 2024,
+  "purchases": 6,
+  "total_usd": 366851
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory glassware washer",
+  "fiscal_year": 2025,
+  "purchases": 1,
+  "total_usd": 21939
+ },
+ {
+  "group": "instrument",
+  "name": "Laboratory glassware washer",
+  "fiscal_year": 2026,
+  "purchases": 8,
+  "total_usd": 362176
  },
  {
   "group": "instrument",
@@ -5211,8 +5211,8 @@
   "group": "listed company",
   "name": "Thermo Fisher Scientific",
   "fiscal_year": 2024,
-  "purchases": 106,
-  "total_usd": 20231104
+  "purchases": 105,
+  "total_usd": 20131824
  },
  {
   "group": "listed company",
@@ -5225,8 +5225,8 @@
   "group": "listed company",
   "name": "Thermo Fisher Scientific",
   "fiscal_year": 2026,
-  "purchases": 91,
-  "total_usd": 15637441
+  "purchases": 90,
+  "total_usd": 15434850
  },
  {
   "group": "listed company",

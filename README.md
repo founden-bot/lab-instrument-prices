@@ -13,7 +13,15 @@ A year of service for one HPLC system had a median price of **$10,500** across 8
 
 [Ask for a US service quote for HPLC and GC-MS](https://labweave.co/labs/instruments/quote?utm_source=github&utm_medium=dataset&utm_campaign=service_q1_2027#service:hplc-system,gc-ms) · [Check support dates](https://labweave.co/labs/instruments/end-of-support/planner?utm_source=github&utm_medium=dataset&utm_campaign=service_q1_2027) · [See a sample procurement report](https://labweave.co/labs/instruments/example?utm_source=github&utm_medium=dataset&utm_campaign=service_q1_2027)
 
-**Records read: 2026-12-23** · 10,295 purchases · 112 kinds of instrument · 173 models
+**Records read: 2026-12-23** · 10,290 purchases · 112 kinds of instrument · 199 models
+
+## Compare new equipment quotes
+
+[USD Excel sheet](https://github.com/founden-bot/lab-instrument-prices/raw/refs/heads/main/equipment-quotes-usd.xlsx) · [EUR Excel sheet](https://github.com/founden-bot/lab-instrument-prices/raw/refs/heads/main/equipment-quotes-eur.xlsx) · [Look up a purchase price](https://labweave.co/labs/instruments?utm_source=github&utm_medium=dataset&utm_campaign=equipment_bids)
+
+Enter two or three offers in the Bids tab. The sheet adds installation, years of paid service and other annual costs. Change the period in B9 to see when a lower purchase price stops saving money. Enter zero for service only if you expect no charge.
+
+The Prices tab lists median public purchases per unit. It uses multi-unit orders where smaller purchases are missing and those orders better reflect the cost of one unit. Service medians come from separate US contracts. The links open public price records or an email quote form without carrying any bid amounts.
 
 | File | What it holds |
 |---|---|
@@ -83,7 +91,7 @@ The number of records is in brackets. An empty cell means fewer than 5. US price
 | [Q-TOF mass spectrometer](https://labweave.co/labs/instruments/qtof-mass-spectrometer) | $474,000 (40) | €527,000 (57) | $44,300 (58) |
 | [Triple quadrupole mass spectrometer](https://labweave.co/labs/instruments/triple-quadrupole-mass-spectrometer) | $392,000 (144) | €353,000 (146) | $31,100 (132) |
 | [MALDI-TOF mass spectrometer](https://labweave.co/labs/instruments/maldi-tof-mass-spectrometer) | $241,000 (42) | €266,000 (37) | $28,000 (51) |
-| [GC-MS system](https://labweave.co/labs/instruments/gc-ms) | $128,000 (216) | €201,000 (128) | $14,900 (110) |
+| [GC-MS system](https://labweave.co/labs/instruments/gc-ms) | $128,000 (214) | €201,000 (128) | $14,900 (110) |
 | [ICP-MS system](https://labweave.co/labs/instruments/icp-ms) | $246,000 (73) | €256,000 (82) | $19,500 (101) |
 | [ICP-OES system](https://labweave.co/labs/instruments/icp-oes) | $100,000 (65) | €87,200 (12) | $12,700 (54) |
 | [Isotope ratio mass spectrometer](https://labweave.co/labs/instruments/isotope-ratio-mass-spectrometer) | $198,000 (16) | €338,000 (24) | $21,700 (12) |
@@ -170,8 +178,8 @@ The number of records is in brackets. An empty cell means fewer than 5. US price
 | [Autoclave](https://labweave.co/labs/instruments/autoclave) | $47,000 (166) |  | $11,600 (76) |
 | [Biosafety cabinet](https://labweave.co/labs/instruments/biosafety-cabinet) | $10,900 each (27 orders of several) |  |  |
 | [Glove box](https://labweave.co/labs/instruments/glove-box) | $35,400 (42) |  |  |
-| [Laboratory glassware washer](https://labweave.co/labs/instruments/glassware-washer) | $44,500 (42) |  |  |
-| [Cage and rack washer](https://labweave.co/labs/instruments/cage-washer) | $226,000 (22) |  | $10,300 (18) |
+| [Laboratory glassware washer](https://labweave.co/labs/instruments/glassware-washer) | $44,100 (39) |  |  |
+| [Cage and rack washer](https://labweave.co/labs/instruments/cage-washer) | $226,000 (22) |  | $10,000 (16) |
 | [Ventilated cage rack](https://labweave.co/labs/instruments/animal-cage-system) | $69,400 (34) |  |  |
 | [Aquatic housing system](https://labweave.co/labs/instruments/aquatic-housing-system) | $50,000 (6) |  |  |
 | [Lab water purification system](https://labweave.co/labs/instruments/water-purification-system) | $18,700 each (15 orders of several) |  | $6,890 (25) |
@@ -224,6 +232,7 @@ The number of records is in brackets. An empty cell means fewer than 5. US price
 | [LI-COR Odyssey](https://labweave.co/labs/instruments/li-cor-odyssey) | $56,100 (46) |  |  |
 | [iBright](https://labweave.co/labs/instruments/ibright) | $33,800 (46) |  |  |
 | [Sakura Tissue-Tek VIP](https://labweave.co/labs/instruments/sakura-tissue-tek-vip) | $66,700 (42) |  |  |
+| [Agilent 8890 GC](https://labweave.co/labs/instruments/agilent-8890-gc) | $61,600 (39) |  |  |
 | [GridION](https://labweave.co/labs/instruments/gridion) | $71,000 (36) |  | $12,500 (12) |
 | [Agilent Bioanalyzer](https://labweave.co/labs/instruments/agilent-bioanalyzer) | $26,400 (35) |  |  |
 | [SCIEX 6500+](https://labweave.co/labs/instruments/sciex-6500-plus) | $398,000 (34) |  | $33,500 (34) |
@@ -241,16 +250,15 @@ The number of records is in brackets. An empty cell means fewer than 5. US price
 | [Waters ACQUITY](https://labweave.co/labs/instruments/waters-acquity) | $87,300 (26) |  | $12,800 (16) |
 | [MESO QuickPlex SQ 120](https://labweave.co/labs/instruments/meso-quickplex-sq-120) | $64,000 (26) |  | $18,500 (16) |
 | [iSeq 100](https://labweave.co/labs/instruments/iseq-100) | $22,300 (25) |  |  |
-| [Bio-Rad QX200](https://labweave.co/labs/instruments/bio-rad-qx200) | $119,000 (25) |  | $17,900 (45) |
 
 ## What used ones are offered for
 
-The middle asking price of the 2,852 used and refurbished instruments that 11 dealers listed in their own shops when the lists were read (from 2026-12-24 on). An asking price isn't a paid one. Used ones are also older and often smaller than the new ones above, so don't divide one table by the other.
+The middle asking price of the 2,858 used and refurbished instruments that 11 dealers listed in their own shops when the lists were read (from 2026-12-28 on). An asking price isn't a paid one. Used ones are also older and often smaller than the new ones above, so don't divide one table by the other.
 
 | Instrument | United States | Europe |
 |---|---|---|
 | [Confocal microscope](https://labweave.co/labs/instruments/used/confocal-microscope) |  | €14,600 (16) |
-| [Fluorescence microscope](https://labweave.co/labs/instruments/used/fluorescence-microscope) | $7,750 (14) | €4,500 (21) |
+| [Fluorescence microscope](https://labweave.co/labs/instruments/used/fluorescence-microscope) | $7,750 (14) | €4,940 (22) |
 | [High-content imager](https://labweave.co/labs/instruments/used/high-content-imager) |  | €21,500 (5) |
 | [Flow cytometer](https://labweave.co/labs/instruments/used/flow-cytometer) |  | €11,000 (31) |
 | [Short-read sequencer](https://labweave.co/labs/instruments/used/dna-sequencer) | $5,500 (5) | €12,700 (21) |
@@ -297,7 +305,7 @@ The middle asking price of the 2,852 used and refurbished instruments that 11 de
 | [Glove box](https://labweave.co/labs/instruments/used/glove-box) | $6,530 (6) |  |
 | [Laboratory glassware washer](https://labweave.co/labs/instruments/used/glassware-washer) | $6,500 (14) | €4,690 (10) |
 | [Lab water purification system](https://labweave.co/labs/instruments/used/water-purification-system) | $4,590 (24) | €2,750 (23) |
-| [Gas chromatograph](https://labweave.co/labs/instruments/used/gas-chromatograph) | $15,000 (31) | €5,100 (26) |
+| [Gas chromatograph](https://labweave.co/labs/instruments/used/gas-chromatograph) | $15,000 (31) | €5,200 (27) |
 | [Ion chromatograph](https://labweave.co/labs/instruments/used/ion-chromatograph) |  | €9,680 (8) |
 | [Protein purification system](https://labweave.co/labs/instruments/used/fplc-system) | $21,600 (33) | €7,500 (27) |
 | [Flash and preparative chromatography system](https://labweave.co/labs/instruments/used/flash-chromatography-system) | $17,500 (7) | €11,900 (9) |
@@ -307,7 +315,7 @@ The middle asking price of the 2,852 used and refurbished instruments that 11 de
 | [Titrator](https://labweave.co/labs/instruments/used/titrator) |  | €6,330 (5) |
 | [Scintillation or gamma counter](https://labweave.co/labs/instruments/used/scintillation-counter) |  | €2,390 (5) |
 | [Thermal cycler](https://labweave.co/labs/instruments/used/thermal-cycler) | $2,730 (48) | €4,810 (15) |
-| [Tissue homogenizer](https://labweave.co/labs/instruments/used/tissue-homogenizer) | $7,800 (57) | €3,770 (28) |
+| [Tissue homogenizer](https://labweave.co/labs/instruments/used/tissue-homogenizer) | $7,800 (57) | €3,750 (30) |
 | [Microtome](https://labweave.co/labs/instruments/used/microtome) | $7,900 (19) | €3,550 (10) |
 | [Stereo microscope](https://labweave.co/labs/instruments/used/stereo-microscope) | $2,250 (11) |  |
 | [Laboratory furnace](https://labweave.co/labs/instruments/used/lab-furnace) |  | €5,460 (12) |
@@ -338,28 +346,42 @@ Which version costs what, what the years after the purchase add, and when a used
 - [What a flash chromatography system costs](https://labweave.co/blog/flash-chromatography-system-cost)
 - [What a flow cytometer costs](https://labweave.co/blog/flow-cytometer-cost)
 - [What a fluorescence microscope costs](https://labweave.co/blog/fluorescence-microscope-cost)
+- [What a fume hood costs](https://labweave.co/blog/fume-hood-cost)
 - [What a gas chromatograph costs](https://labweave.co/blog/gas-chromatograph-cost)
 - [What a glove box costs](https://labweave.co/blog/glove-box-cost)
+- [What a high-content screening system costs](https://labweave.co/blog/high-content-imager-cost)
 - [What a lab autoclave costs](https://labweave.co/blog/lab-autoclave-cost)
 - [What a lab centrifuge costs](https://labweave.co/blog/lab-centrifuge-cost)
+- [What a lab glassware washer costs](https://labweave.co/blog/glassware-washer-cost)
+- [What a lab oven costs](https://labweave.co/blog/lab-oven-cost)
+- [What a lab refrigerator costs](https://labweave.co/blog/lab-refrigerator-cost)
 - [What a liquid handling robot costs](https://labweave.co/blog/liquid-handling-robot-cost)
+- [What a liquid nitrogen freezer costs](https://labweave.co/blog/liquid-nitrogen-freezer-cost)
 - [What a Luminex or MSD reader costs](https://labweave.co/blog/luminex-msd-machine-cost)
 - [What a lyophilizer costs](https://labweave.co/blog/lyophilizer-cost)
 - [What a mass spectrometer costs](https://labweave.co/blog/mass-spectrometer-cost)
+- [What a mercury analyzer costs](https://labweave.co/blog/mercury-analyzer-cost)
+- [What a microwave digestion system costs](https://labweave.co/blog/microwave-digestion-system-cost)
 - [What a Milli-Q water system costs](https://labweave.co/blog/milli-q-water-system-cost)
 - [What a nitrogen generator costs](https://labweave.co/blog/nitrogen-generator-cost)
 - [What a PCR machine costs](https://labweave.co/blog/qpcr-machine-cost)
 - [What a plant growth chamber costs](https://labweave.co/blog/growth-chamber-cost)
 - [What a plate reader costs](https://labweave.co/blog/plate-reader-cost)
 - [What a Raman spectrometer costs](https://labweave.co/blog/raman-spectrometer-cost)
+- [What a rheometer costs](https://labweave.co/blog/rheometer-cost)
+- [What a rotary evaporator costs](https://labweave.co/blog/rotary-evaporator-cost)
 - [What a scintillation or gamma counter costs](https://labweave.co/blog/scintillation-counter-cost)
 - [What a Seahorse assay costs, and the analyzer](https://labweave.co/blog/seahorse-assay-cost)
 - [What a shaking incubator costs](https://labweave.co/blog/shaking-incubator-cost)
 - [What a slide scanner costs](https://labweave.co/blog/slide-scanner-cost)
+- [What a spectrofluorometer costs](https://labweave.co/blog/spectrofluorometer-cost)
 - [What a spectrophotometer costs](https://labweave.co/blog/spectrophotometer-cost)
+- [What a sputtering or ALD system costs](https://labweave.co/blog/sputtering-ald-system-cost)
+- [What a stereo microscope costs](https://labweave.co/blog/stereo-microscope-cost)
 - [What a TapeStation or Bioanalyzer costs](https://labweave.co/blog/tapestation-bioanalyzer-cost)
 - [What a tensile testing machine costs](https://labweave.co/blog/tensile-testing-machine-cost)
 - [What a tissue homogenizer costs](https://labweave.co/blog/tissue-homogenizer-cost)
+- [What a titrator costs](https://labweave.co/blog/titrator-cost)
 - [What a used -80 freezer costs](https://labweave.co/blog/used-ultra-low-freezer-price)
 - [What a used ÄKTA costs](https://labweave.co/blog/used-akta-price)
 - [What a used autoclave costs](https://labweave.co/blog/used-autoclave-price)
@@ -382,6 +404,7 @@ Which version costs what, what the years after the purchase add, and when a used
 - [What a used rotary evaporator costs](https://labweave.co/blog/used-rotary-evaporator-price)
 - [What a Zetasizer costs](https://labweave.co/blog/zetasizer-particle-size-analyzer-cost)
 - [What an ÄKTA costs](https://labweave.co/blog/akta-fplc-cost)
+- [What an anaerobic chamber costs](https://labweave.co/blog/anaerobic-chamber-cost)
 - [What an atomic force microscope costs](https://labweave.co/blog/atomic-force-microscope-cost)
 - [What an electron microscope costs](https://labweave.co/blog/electron-microscope-cost)
 - [What an FTIR machine costs](https://labweave.co/blog/ftir-spectrometer-cost)
@@ -389,9 +412,12 @@ Which version costs what, what the years after the purchase add, and when a used
 - [What an ICP machine costs](https://labweave.co/blog/icp-ms-machine-cost)
 - [What an Incucyte or a Cytation costs](https://labweave.co/blog/incucyte-cytation-cost)
 - [What an ion chromatography system costs](https://labweave.co/blog/ion-chromatography-system-cost)
+- [What an isotope ratio mass spectrometer costs](https://labweave.co/blog/isotope-ratio-mass-spectrometer-cost)
 - [What an IVIS costs](https://labweave.co/blog/ivis-imaging-system-cost)
+- [What an LC-MS machine costs](https://labweave.co/blog/lc-ms-machine-price)
 - [What an NMR machine costs](https://labweave.co/blog/nmr-machine-cost)
 - [What an Octet or a Biacore costs](https://labweave.co/blog/octet-biacore-cost)
+- [What an optical profilometer costs](https://labweave.co/blog/optical-profilometer-cost)
 - [What an XRD machine costs](https://labweave.co/blog/xrd-machine-cost)
 - [What an XRF spectrometer costs](https://labweave.co/blog/xrf-spectrometer-cost)
 - [What GC-MS costs, per sample and for the machine](https://labweave.co/blog/gc-ms-cost)
@@ -424,11 +450,11 @@ Of 1,442 open calls for lab instruments in Europe that led to a purchase, **934 
 |---|---|---|
 | 2020 | 1,216 | 144 million |
 | 2021 | 1,210 | 152 million |
-| 2022 | 1,098 | 122 million |
-| 2023 | 1,121 | 161 million |
-| 2024 | 956 | 133 million |
+| 2022 | 1,097 | 122 million |
+| 2023 | 1,120 | 161 million |
+| 2024 | 954 | 133 million |
 | 2025 | 673 | 87 million |
-| 2026 | 916 | 139 million |
+| 2026 | 915 | 139 million |
 
 A fiscal year runs from October to September. The file also has each agency, kind of instrument and listed company. [The same numbers with the names behind them](https://labweave.co/labs/instruments/federal-spending).
 
