@@ -1,0 +1,7 @@
+# US & European Public Lab Instrument Purchase Prices (2027) (Labweave, CC BY 4.0)
+> Open CC BY 4.0 benchmark of verified US and European public laboratory instrument purchases (LC-MS, GC-MS, confocal microscopes, sequencers, flow cytometers) and service contracts.
+
+- Instrument Price Benchmarks: https://labweave.co/labs/instruments
+- Lab Equipment Budget Calculator: https://labweave.co/labs/instruments/budget
+- Interactive Google Colab Notebook: https://colab.research.google.com/github/founden-bot/biotech-lab-rates-2027/blob/main/notebooks/Q1_2027_Biotech_Lab_Rates_Benchmark.ipynb
+- Keyless Remote MCP Server: https://labweave.co/api/mcp (docs: https://labweave.co/assistants)
